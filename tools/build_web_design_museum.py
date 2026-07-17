@@ -20,6 +20,8 @@ STYLE_SALON_JS = WORKSPACE / "tools" / "web_design_museum_style_salon.js"
 STYLE_SALON_CSS = WORKSPACE / "tools" / "web_design_museum_style_salon.css"
 PRODUCT_DIRECTIONS_JS = WORKSPACE / "tools" / "web_design_museum_product_directions.js"
 PRODUCT_DIRECTIONS_CSS = WORKSPACE / "tools" / "web_design_museum_product_directions.css"
+VISUAL_DECISION_LAB_JS = WORKSPACE / "tools" / "web_design_museum_visual_decision_lab.js"
+VISUAL_DECISION_LAB_CSS = WORKSPACE / "tools" / "web_design_museum_visual_decision_lab.css"
 
 
 MOJIBAKE = {
@@ -567,6 +569,8 @@ def main() -> None:
     style_css = STYLE_SALON_CSS.read_text(encoding="utf-8")
     product_js = PRODUCT_DIRECTIONS_JS.read_text(encoding="utf-8")
     product_css = PRODUCT_DIRECTIONS_CSS.read_text(encoding="utf-8")
+    visual_lab_js = VISUAL_DECISION_LAB_JS.read_text(encoding="utf-8")
+    visual_lab_css = VISUAL_DECISION_LAB_CSS.read_text(encoding="utf-8")
     legacy_start = html.index("    function componentKind(c){")
     legacy_end = html.index("    function renderComponents()", legacy_start)
     html = html[:legacy_start] + atlas_js.rstrip() + "\n" + html[legacy_end:]
@@ -576,7 +580,10 @@ def main() -> None:
     legacy_product_start = html.index("    const paletteByProduct=new Map")
     legacy_product_end = html.index("    const pages=DATA.datasets['landing.csv']", legacy_product_start)
     html = html[:legacy_product_start] + product_js.rstrip() + "\n" + html[legacy_product_end:]
-    html = html.replace("</style>", atlas_css.rstrip() + "\n" + style_css.rstrip() + "\n" + product_css.rstrip() + "\n  </style>", 1)
+    legacy_lab_start = html.index("    function chartSVG(c,i)")
+    legacy_lab_end = html.index("    const slideNotes=DATA.notes.filter", legacy_lab_start)
+    html = html[:legacy_lab_start] + visual_lab_js.rstrip() + "\n" + html[legacy_lab_end:]
+    html = html.replace("</style>", atlas_css.rstrip() + "\n" + style_css.rstrip() + "\n" + product_css.rstrip() + "\n" + visual_lab_css.rstrip() + "\n  </style>", 1)
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     OUTPUT_HTML.write_text(html, encoding="utf-8", newline="\n")
     report = {

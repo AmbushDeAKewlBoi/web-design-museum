@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "total": 1707,
+  "charts": 25,
+  "icons": 105,
+  "knowledge": 1555,
+  "stacks": 22,
+  "failures": [],
+  "htmlSha256": "63351eb5841c18b89e065dd7a4d3175a3c8118faa855882a6b95e67182265c78",
+  "url": "http://127.0.0.1:63749/?atlas-smoke=1&style-smoke=1&product-smoke=1&vdl-smoke=1#styles",
+  "completedAt": "2026-07-17T17:25:55.339636+00:00",
+  "matrix": {
+    "desktop": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "styleCards": 84,
+      "componentCards": 166,
+      "productCards": 192,
+      "chartCards": 25,
+      "iconCards": 105,
+      "knowledgeTiles": 1555,
+      "stackCards": 22,
+      "styleColumns": 2,
+      "componentColumns": 4,
+      "productColumns": 3,
+      "chartColumns": 5,
+      "iconColumns": 15,
+      "knowledgeColumns": 36,
+      "stackColumns": 4,
+      "horizontalOverflow": 0,
+      "drawerOpen": false
+    },
+    "mobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "styleCards": 84,
+      "componentCards": 166,
+      "productCards": 192,
+      "chartCards": 25,
+      "iconCards": 105,
+      "knowledgeTiles": 1555,
+      "stackCards": 22,
+      "styleColumns": 1,
+      "productColumns": 3,
+      "chartColumns": 1,
+      "iconColumns": 5,
+      "stackColumns": 1,
+      "horizontalOverflow": 0,
+      "openedStyleId": "style-080",
+      "touchClosed": true,
+      "openedProductId": "product-192",
+      "productTouchClosed": true
+    },
+    "keyboard": {
+      "focusedStyleId": "style-001",
+      "openedStyleId": "style-001",
+      "activation": "focused native button",
+      "closeControl": "keyboard-focusable"
+    },
+    "reducedMotion": {
+      "rootClass": "motion-off",
+      "continuousAnimationPlayState": "paused",
+      "mediaQuery": true
+    },
+    "consoleErrors": 0
+  },
+  "consoleErrorMessages": []
+}
