@@ -18,6 +18,8 @@ COMPONENT_ATLAS_JS = WORKSPACE / "tools" / "web_design_museum_component_atlas.js
 COMPONENT_ATLAS_CSS = WORKSPACE / "tools" / "web_design_museum_component_atlas.css"
 STYLE_SALON_JS = WORKSPACE / "tools" / "web_design_museum_style_salon.js"
 STYLE_SALON_CSS = WORKSPACE / "tools" / "web_design_museum_style_salon.css"
+PRODUCT_DIRECTIONS_JS = WORKSPACE / "tools" / "web_design_museum_product_directions.js"
+PRODUCT_DIRECTIONS_CSS = WORKSPACE / "tools" / "web_design_museum_product_directions.css"
 
 
 MOJIBAKE = {
@@ -563,13 +565,18 @@ def main() -> None:
     atlas_css = COMPONENT_ATLAS_CSS.read_text(encoding="utf-8")
     style_js = STYLE_SALON_JS.read_text(encoding="utf-8")
     style_css = STYLE_SALON_CSS.read_text(encoding="utf-8")
+    product_js = PRODUCT_DIRECTIONS_JS.read_text(encoding="utf-8")
+    product_css = PRODUCT_DIRECTIONS_CSS.read_text(encoding="utf-8")
     legacy_start = html.index("    function componentKind(c){")
     legacy_end = html.index("    function renderComponents()", legacy_start)
     html = html[:legacy_start] + atlas_js.rstrip() + "\n" + html[legacy_end:]
     legacy_style_start = html.index("    const styles=DATA.datasets['styles.csv']")
     legacy_style_end = html.index("    function paletteVars(p)", legacy_style_start)
     html = html[:legacy_style_start] + style_js.rstrip() + "\n" + html[legacy_style_end:]
-    html = html.replace("</style>", atlas_css.rstrip() + "\n" + style_css.rstrip() + "\n  </style>", 1)
+    legacy_product_start = html.index("    const paletteByProduct=new Map")
+    legacy_product_end = html.index("    const pages=DATA.datasets['landing.csv']", legacy_product_start)
+    html = html[:legacy_product_start] + product_js.rstrip() + "\n" + html[legacy_product_end:]
+    html = html.replace("</style>", atlas_css.rstrip() + "\n" + style_css.rstrip() + "\n" + product_css.rstrip() + "\n  </style>", 1)
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     OUTPUT_HTML.write_text(html, encoding="utf-8", newline="\n")
     report = {

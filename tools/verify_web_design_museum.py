@@ -440,6 +440,78 @@ def main() -> None:
         and len(style_smoke_entries) == 84
         and len({entry.get("domFingerprint") for entry in style_smoke_entries}) == 84
     )
+    product_rows = payload["datasets"].get("products.csv", [])
+    source_product_fields = list(product_rows[0]) if product_rows else []
+    product_data_keys = {f'product-{int(row["No"]):03d}' for row in product_rows}
+    product_static_renderer = all(
+        marker in html
+        for marker in (
+            "const PRODUCT_SOURCE_FIELDS=Object.freeze",
+            "const PRODUCT_SPECIMEN_LIST=Object.freeze(products.map(productEntry))",
+            "const PRODUCT_SPECIMEN_REGISTRY=Object.freeze",
+            "const PRODUCT_SPECIMEN_RENDERERS=Object.freeze",
+            "function productEntry(source)",
+            "function productRegistryAudit()",
+            "function productSpecForRow(source)",
+            "function productVisual(source,mode)",
+            "function productInspectorHTML(spec)",
+            "function openProductSpecimen(spec,trigger)",
+            "async function runProductDirectionsSmoke()",
+            "window.runProductDirectionsSmoke=runProductDirectionsSmoke",
+            "data-product-source-no=",
+            "data-product-renderer=",
+            "data-product-composition=",
+            "data-product-marker=",
+            "data-product-fingerprint=",
+            "data-product-field=",
+        )
+    )
+    no_product_fallback = all(
+        marker not in html
+        for marker in (
+            "function productArchetype(p)",
+            "function productMarkup(a,p)",
+        )
+    ) and all(
+        marker in html
+        for marker in (
+            "throw new Error('Unregistered Product Directions record: '+id)",
+            "throw new Error('Missing Product Directions renderer: '+spec.renderer)",
+        )
+    )
+    declared_product_fields_match = (
+        f"const PRODUCT_SOURCE_FIELDS=Object.freeze({json.dumps(source_product_fields, separators=(',', ':'))})" in html
+    )
+    incomplete_source_product_rows = sorted(
+        f'product-{int(row["No"]):03d}'
+        for row in product_rows
+        if set(row) != set(source_product_fields) or any(not str(row[field]).strip() for field in source_product_fields)
+    )
+    product_smoke_report_path = OUTPUT_REPORT.with_name("product-smoke-report.json")
+    try:
+        product_smoke_report = json.loads(product_smoke_report_path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        product_smoke_report = {}
+    product_smoke_registry = product_smoke_report.get("registry", {})
+    product_smoke_entries = product_smoke_report.get("entries", [])
+    product_smoke_ids = {entry.get("id") for entry in product_smoke_entries}
+    current_product_smoke = (
+        product_smoke_report.get("passed") is True
+        and product_smoke_report.get("total") == len(product_rows) == 192
+        and product_smoke_report.get("passes") == len(product_rows)
+        and product_smoke_report.get("failures") == []
+        and product_smoke_report.get("duplicateDomFingerprints") == []
+        and product_smoke_report.get("htmlSha256") == html_sha256
+        and product_smoke_registry.get("dataCount") == 192
+        and product_smoke_registry.get("registryCount") == 192
+        and product_smoke_registry.get("rendererCount") == 192
+        and len(product_smoke_entries) == 192
+        and product_smoke_ids == product_data_keys
+        and len({entry.get("renderer") for entry in product_smoke_entries}) == 192
+        and len({entry.get("composition") for entry in product_smoke_entries}) == 192
+        and len({entry.get("signature") for entry in product_smoke_entries}) == 192
+        and len({entry.get("domFingerprint") for entry in product_smoke_entries}) == 192
+    )
     dedicated_dataset_names = {"styles.csv", "colors.csv", "typography.csv", "products.csv", "landing.csv", "charts.csv", "icons.csv", "motion.csv", "google-fonts.csv"}
     knowledge_tile_count = sum(len(rows) for name, rows in payload["datasets"].items() if name not in dedicated_dataset_names)
     visual_catalogs = {
@@ -633,6 +705,54 @@ def main() -> None:
             },
         ),
         check(
+            "Product Directions has exactly 192 source-bound registry specimens and renderers",
+            len(product_rows) == 192
+            and len(product_data_keys) == 192
+            and product_static_renderer
+            and no_product_fallback,
+            {
+                "dataRecords": len(product_rows),
+                "registryMarkersPresent": product_static_renderer,
+                "legacyFallbackPresent": any(
+                    marker in html
+                    for marker in ("function productArchetype(p)", "function productMarkup(a,p)")
+                ),
+            },
+        ),
+        check(
+            "Every authored products.csv field is complete and exposed by every product detail",
+            declared_product_fields_match
+            and not incomplete_source_product_rows
+            and "spec.metadata[field]" in html
+            and all(field in html for field in source_product_fields),
+            {
+                "sourceFieldCount": len(source_product_fields),
+                "declaredFieldsMatch": declared_product_fields_match,
+                "incompleteSourceRows": incomplete_source_product_rows,
+            },
+        ),
+        check(
+            "Every Product Directions card and detail carries source id, renderer, composition, marker, and fingerprint",
+            all(
+                marker in html
+                for marker in (
+                    'data-product-id="',
+                    'data-product-source-no="',
+                    'data-product-source-id="',
+                    'data-product-renderer="',
+                    'data-product-composition="',
+                    'data-product-marker="',
+                    'data-product-fingerprint="',
+                    "openProductSpecimen(PRODUCT_SPECIMEN_REGISTRY[button.dataset.productId],button)",
+                )
+            ),
+            {
+                "cardBinding": "button.dataset.productId" in html,
+                "detailBinding": 'data-product-source-id="' in html,
+                "fingerprintBinding": 'data-product-fingerprint="' in html,
+            },
+        ),
+        check(
             "Generated museum JavaScript parses",
             javascript_parse["passed"],
             javascript_parse["details"],
@@ -660,6 +780,19 @@ def main() -> None:
                 "passes": style_smoke_report.get("passes"),
                 "failures": style_smoke_report.get("failures"),
                 "duplicateDomFingerprints": style_smoke_report.get("duplicateDomFingerprints"),
+            },
+        ),
+        check(
+            "Current generated HTML has a passing all-192 Product Directions browser smoke report",
+            current_product_smoke,
+            {
+                "report": product_smoke_report_path.relative_to(WORKSPACE).as_posix(),
+                "expectedHtmlSha256": html_sha256,
+                "reportedHtmlSha256": product_smoke_report.get("htmlSha256"),
+                "total": product_smoke_report.get("total"),
+                "passes": product_smoke_report.get("passes"),
+                "failures": product_smoke_report.get("failures"),
+                "duplicateDomFingerprints": product_smoke_report.get("duplicateDomFingerprints"),
             },
         ),
         check("Free-for-dev offering snapshot is complete", c["freeResources"] == 1257 and c["freeCategories"] == 57, {"resources": c["freeResources"], "categories": c["freeCategories"]}),

@@ -691,9 +691,9 @@
       "domFingerprint": "phone>m-neu>m-neu-readout>m-neu-dial>m-neu-slider>m-neu-actions"
     }
   ],
-  "htmlSha256": "a829c4555f4dd54e5338d43af62739b85e758605dd4ac6eeb91a199f44930808",
-  "url": "http://127.0.0.1:51936/?atlas-smoke=1&style-smoke=1#styles",
-  "completedAt": "2026-07-17T15:36:27.941732+00:00",
+  "htmlSha256": "47bc42c78540a9e9287bddc529cc3c215666c48189564712a17dda87050cc37f",
+  "url": "http://127.0.0.1:51426/?atlas-smoke=1&style-smoke=1&product-smoke=1#styles",
+  "completedAt": "2026-07-17T15:59:21.204870+00:00",
   "matrix": {
     "desktop": {
       "viewport": [
@@ -702,8 +702,10 @@
       ],
       "styleCards": 84,
       "componentCards": 166,
+      "productCards": 192,
       "styleColumns": 2,
       "componentColumns": 4,
+      "productColumns": 3,
       "horizontalOverflow": 0,
       "drawerOpen": false
     },
@@ -714,10 +716,14 @@
       ],
       "styleCards": 84,
       "componentCards": 166,
+      "productCards": 192,
       "styleColumns": 1,
+      "productColumns": 3,
       "horizontalOverflow": 0,
       "openedStyleId": "style-080",
-      "touchClosed": true
+      "touchClosed": true,
+      "openedProductId": "product-192",
+      "productTouchClosed": true
     },
     "keyboard": {
       "focusedStyleId": "style-001",
