@@ -3,40 +3,55 @@
   "total": 166,
   "passes": 166,
   "failures": [],
-  "htmlSha256": "c41c1d72e953e9a63f35255c50e6fa40a67f71f85ad72efda537efb41649e7a7",
-  "url": "http://127.0.0.1:8766/?atlas-smoke=1#components",
-  "completedAt": "2026-07-17T07:38:42.9966279-04:00",
   "registry": {
+    "passed": true,
     "dataRecords": 166,
     "registryEntries": 166,
     "missing": [],
     "orphans": [],
     "duplicateSignatures": [],
-    "invalid": [],
-    "passed": true
+    "invalid": []
   },
+  "htmlSha256": "a829c4555f4dd54e5338d43af62739b85e758605dd4ac6eeb91a199f44930808",
+  "url": "http://127.0.0.1:51936/?atlas-smoke=1&style-smoke=1#styles",
+  "completedAt": "2026-07-17T15:36:27.941732+00:00",
   "matrix": {
     "desktop": {
-      "viewport": [1440, 900],
-      "columns": 4,
-      "horizontalOverflow": 0
+      "viewport": [
+        1440,
+        900
+      ],
+      "styleCards": 84,
+      "componentCards": 166,
+      "styleColumns": 2,
+      "componentColumns": 4,
+      "horizontalOverflow": 0,
+      "drawerOpen": false
     },
     "mobile": {
-      "viewport": [390, 844],
-      "columns": 1,
+      "viewport": [
+        390,
+        844
+      ],
+      "styleCards": 84,
+      "componentCards": 166,
+      "styleColumns": 1,
       "horizontalOverflow": 0,
-      "touchFaqState": "index-1"
+      "openedStyleId": "style-080",
+      "touchClosed": true
     },
     "keyboard": {
-      "autoScaleInput": "typed",
-      "smoothCaretInput": "typed",
-      "interactiveKeyboard": "typed"
+      "focusedStyleId": "style-001",
+      "openedStyleId": "style-001",
+      "activation": "focused native button",
+      "closeControl": "keyboard-focusable"
     },
     "reducedMotion": {
       "rootClass": "motion-off",
       "continuousAnimationPlayState": "paused",
-      "solarSelectionState": "index-1"
+      "mediaQuery": true
     },
     "consoleErrors": 0
-  }
+  },
+  "consoleErrorMessages": []
 }

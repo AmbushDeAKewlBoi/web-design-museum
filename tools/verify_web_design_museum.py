@@ -7,6 +7,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+from collections import Counter
 from pathlib import Path
 
 from build_web_design_museum import OUTPUT_HTML, OUTPUT_REPORT, VAULT, WORKSPACE, read_file
@@ -45,6 +46,69 @@ def extract_component_registry(html: str) -> dict:
             parsed[field] = value_match.group(1) if value_match else ""
         entries[match.group("key")] = parsed
     return {"entries": entries, "error": ""}
+
+
+def extract_style_registry(html: str) -> dict:
+    block_match = re.search(
+        r"const STYLE_SPECIMEN_REGISTRY=Object\.freeze\(\{(?P<body>.*?)^\s{4}\}\);",
+        html,
+        flags=re.MULTILINE | re.DOTALL,
+    )
+    if not block_match:
+        return {"entries": {}, "renderers": set(), "sourceFields": [], "metadataFields": [], "error": "registry block missing"}
+    entry_pattern = re.compile(
+        r'^\s+"(?P<key>style-\d{3})":styleEntry\(\{(?P<body>.+)\}\),?$',
+        flags=re.MULTILINE,
+    )
+    fields = ("sourceNo", "sourceName", "renderer", "composition", "signature", "marker")
+    entries = {}
+    for match in entry_pattern.finditer(block_match.group("body")):
+        body = match.group("body")
+        parsed = {}
+        for field in fields:
+            value_match = re.search(rf'{field}:"([^"]+)"', body)
+            parsed[field] = value_match.group(1) if value_match else ""
+        contract_match = re.search(r"contract:\{(?P<body>[^{}]+)\}", body)
+        contract = {}
+        if contract_match:
+            contract = dict(re.findall(r'([a-zA-Z]+):"([^"]+)"', contract_match.group("body")))
+        parsed["contract"] = contract
+        entries[match.group("key")] = parsed
+
+    renderer_block = re.search(
+        r"const STYLE_SPECIMEN_RENDERERS=Object\.freeze\(\{(?P<body>.*?)^\s{4}\}\);",
+        html,
+        flags=re.MULTILINE | re.DOTALL,
+    )
+    renderers = set(
+        re.findall(r'^\s+"([^"]+)":spec=>', renderer_block.group("body"), flags=re.MULTILINE)
+    ) if renderer_block else set()
+    source_fields_match = re.search(
+        r"const STYLE_SOURCE_FIELDS=Object\.freeze\((\[.*?\])\);",
+        html,
+    )
+    try:
+        source_fields = json.loads(source_fields_match.group(1)) if source_fields_match else []
+    except json.JSONDecodeError:
+        source_fields = []
+    metadata_fields = []
+    for fields_match in re.finditer(r"fields:Object\.freeze\((\[.*?\])\)", html):
+        try:
+            metadata_fields.extend(json.loads(fields_match.group(1)))
+        except json.JSONDecodeError:
+            continue
+    error = ""
+    if not renderer_block:
+        error = "renderer block missing"
+    elif not entries:
+        error = "registry entries missing"
+    return {
+        "entries": entries,
+        "renderers": renderers,
+        "sourceFields": source_fields,
+        "metadataFields": metadata_fields,
+        "error": error,
+    }
 
 
 def check_generated_javascript(html: str) -> dict:
@@ -242,6 +306,140 @@ def main() -> None:
         and component_smoke_report.get("failures") == []
         and component_smoke_report.get("htmlSha256") == html_sha256
     )
+    style_rows = payload["datasets"].get("styles.csv", [])
+    style_data_by_id = {
+        f'style-{int(row["No"]):03d}': row
+        for row in style_rows
+    }
+    style_registry_parse = extract_style_registry(html)
+    style_registry_entries = style_registry_parse["entries"]
+    style_registry_keys = set(style_registry_entries)
+    style_data_keys = set(style_data_by_id)
+    missing_style_entries = sorted(style_data_keys - style_registry_keys)
+    orphaned_style_entries = sorted(style_registry_keys - style_data_keys)
+    style_name_mismatches = sorted((
+        {
+            "id": key,
+            "dataName": style_data_by_id[key]["Style Category"],
+            "registryName": style_registry_entries[key]["sourceName"],
+        }
+        for key in style_data_keys & style_registry_keys
+        if style_data_by_id[key]["Style Category"] != style_registry_entries[key]["sourceName"]
+        or style_data_by_id[key]["No"] != style_registry_entries[key]["sourceNo"]
+    ), key=lambda item: item["id"])
+    style_renderer_names = [entry["renderer"] for entry in style_registry_entries.values()]
+    style_compositions = [entry["composition"] for entry in style_registry_entries.values()]
+    style_signatures = [entry["signature"] for entry in style_registry_entries.values()]
+    style_markers = [entry["marker"] for entry in style_registry_entries.values()]
+
+    def duplicates(values: list[str]) -> list[str]:
+        return sorted(value for value, count in Counter(values).items() if not value or count > 1)
+
+    expected_contract_fields = {
+        "layout", "hierarchy", "shape", "type", "material",
+        "imagery", "rhythm", "contrast", "motion", "density",
+    }
+    invalid_style_entries = sorted(
+        key
+        for key, entry in style_registry_entries.items()
+        if any(not entry[field] for field in ("sourceNo", "sourceName", "renderer", "composition", "signature", "marker"))
+        or set(entry["contract"]) != expected_contract_fields
+        or any(not value for value in entry["contract"].values())
+    )
+    duplicate_style_signatures = duplicates(style_signatures)
+    duplicate_style_compositions = duplicates(style_compositions)
+    duplicate_style_renderers = duplicates(style_renderer_names)
+    duplicate_style_markers = duplicates(style_markers)
+    duplicate_style_structures = []
+    structural_owners = {}
+    for key, entry in style_registry_entries.items():
+        structural_variant = tuple(entry["contract"].get(field, "") for field in sorted(expected_contract_fields))
+        if structural_variant in structural_owners:
+            duplicate_style_structures.append(
+                {"keys": [structural_owners[structural_variant], key], "contract": dict(entry["contract"])}
+            )
+        else:
+            structural_owners[structural_variant] = key
+    suspicious_style_pairs = []
+    style_entry_items = list(style_registry_entries.items())
+    for index, (left_key, left_entry) in enumerate(style_entry_items):
+        for right_key, right_entry in style_entry_items[index + 1:]:
+            shared = [
+                field for field in expected_contract_fields
+                if left_entry["contract"].get(field) == right_entry["contract"].get(field)
+            ]
+            if len(shared) >= 8:
+                suspicious_style_pairs.append(
+                    {
+                        "keys": [left_key, right_key],
+                        "sharedDimensions": sorted(shared),
+                        "differenceCount": len(expected_contract_fields) - len(shared),
+                    }
+                )
+    source_style_fields = list(style_rows[0]) if style_rows else []
+    metadata_field_counts = Counter(style_registry_parse["metadataFields"])
+    missing_metadata_fields = sorted(set(source_style_fields) - set(metadata_field_counts))
+    orphaned_metadata_fields = sorted(set(metadata_field_counts) - set(source_style_fields))
+    duplicate_metadata_fields = sorted(field for field, count in metadata_field_counts.items() if count > 1)
+    incomplete_source_style_rows = sorted(
+        f'style-{int(row["No"]):03d}'
+        for row in style_rows
+        if set(row) != set(source_style_fields) or any(not str(row[field]).strip() for field in source_style_fields)
+    )
+    interactive_style_renderer = all(
+        marker in html
+        for marker in (
+            "const STYLE_SPECIMEN_REGISTRY=Object.freeze",
+            "const STYLE_SPECIMEN_RENDERERS=Object.freeze",
+            "function styleEntry(config)",
+            "function styleRegistryAudit()",
+            "function styleSpecForRow(source)",
+            "function styleVisual(source,mode)",
+            "function openStyleSpecimen(spec,trigger)",
+            "function styleMetadataHTML(spec)",
+            "function styleContractHTML(spec)",
+            "async function runStyleSalonSmoke()",
+            "window.runStyleSalonSmoke=runStyleSalonSmoke",
+            "data-style-marker=",
+            "data-style-fingerprint=",
+            "data-style-source-id=",
+            "data-style-field=",
+        )
+    )
+    no_style_fallback = all(
+        marker not in html
+        for marker in (
+            "function styleScene(s)",
+            "function styleVars(s)",
+            "function styleSceneMarkup(scene,s)",
+        )
+    ) and all(
+        marker in html
+        for marker in (
+            "throw new Error('Unregistered Style Salon record: '+id)",
+            "throw new Error('Missing Style Salon renderer: '+spec.renderer)",
+        )
+    )
+    style_smoke_report_path = OUTPUT_REPORT.with_name("style-smoke-report.json")
+    try:
+        style_smoke_report = json.loads(style_smoke_report_path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        style_smoke_report = {}
+    style_smoke_registry = style_smoke_report.get("registry", {})
+    style_smoke_entries = style_smoke_report.get("entries", [])
+    current_style_smoke = (
+        style_smoke_report.get("passed") is True
+        and style_smoke_report.get("total") == len(style_rows) == 84
+        and style_smoke_report.get("passes") == len(style_rows)
+        and style_smoke_report.get("failures") == []
+        and style_smoke_report.get("duplicateDomFingerprints") == []
+        and style_smoke_report.get("htmlSha256") == html_sha256
+        and style_smoke_registry.get("dataCount") == 84
+        and style_smoke_registry.get("registryCount") == 84
+        and style_smoke_registry.get("rendererCount") == 84
+        and len(style_smoke_entries) == 84
+        and len({entry.get("domFingerprint") for entry in style_smoke_entries}) == 84
+    )
     dedicated_dataset_names = {"styles.csv", "colors.csv", "typography.csv", "products.csv", "landing.csv", "charts.csv", "icons.csv", "motion.csv", "google-fonts.csv"}
     knowledge_tile_count = sum(len(rows) for name, rows in payload["datasets"].items() if name not in dedicated_dataset_names)
     visual_catalogs = {
@@ -249,7 +447,7 @@ def main() -> None:
         "UI motion recipe stages": (len(payload["datasets"].get("motion.csv", [])), "recipeGrid", "recipes.map"),
         "AnimMaster public preview reels": (len(payload["animationPreviews"]), "reelGrid", "items.map"),
         "Component live miniatures": (len(payload["components"]), "componentGrid", "componentVisual(c)"),
-        "Rendered style compositions": (len(payload["datasets"].get("styles.csv", [])), "styleList", "styleVisual(s)"),
+        "Rendered style compositions": (len(style_rows), "styleList", "STYLE_SPECIMEN_REGISTRY"),
         "Color-system surfaces": (len(payload["datasets"].get("colors.csv", [])), "paletteGrid", "palettes.map"),
         "Typography-pairing specimens": (len(payload["datasets"].get("typography.csv", [])), "typeWall", "types.map"),
         "Google-font specimens": (len(payload["datasets"].get("google-fonts.csv", [])), "fontGrid", "fonts.map"),
@@ -340,6 +538,101 @@ def main() -> None:
             {"duplicateSignatures": duplicate_signatures, "duplicateVariants": duplicate_variants},
         ),
         check(
+            "Style Salon has exactly 84 explicit source-bound registry entries and renderers",
+            len(style_rows) == 84
+            and len(style_data_keys) == 84
+            and len(style_registry_entries) == 84
+            and len(style_registry_parse["renderers"]) == 84
+            and interactive_style_renderer,
+            {
+                "dataRecords": len(style_rows),
+                "registryEntries": len(style_registry_entries),
+                "rendererEntries": len(style_registry_parse["renderers"]),
+                "parseError": style_registry_parse["error"],
+                "rendererPresent": interactive_style_renderer,
+            },
+        ),
+        check(
+            "Every Style Salon source row resolves one-to-one with no missing or orphaned entry",
+            not missing_style_entries
+            and not orphaned_style_entries
+            and not style_name_mismatches,
+            {
+                "missing": missing_style_entries,
+                "orphans": orphaned_style_entries,
+                "sourceMismatches": style_name_mismatches,
+            },
+        ),
+        check(
+            "Every Style Salon entry declares a complete renderer, composition, signature, marker, and ten-part visual contract",
+            not invalid_style_entries
+            and set(style_renderer_names) == style_registry_parse["renderers"]
+            and no_style_fallback,
+            {
+                "invalidEntries": invalid_style_entries,
+                "missingRendererDefinitions": sorted(set(style_renderer_names) - style_registry_parse["renderers"]),
+                "orphanRendererDefinitions": sorted(style_registry_parse["renderers"] - set(style_renderer_names)),
+                "legacyFallbackPresent": any(
+                    marker in html
+                    for marker in ("function styleScene(s)", "function styleVars(s)", "function styleSceneMarkup(scene,s)")
+                ),
+            },
+        ),
+        check(
+            "Style Salon signatures and structural variants are unique with no suspicious superficial near-duplicates",
+            not duplicate_style_signatures
+            and not duplicate_style_compositions
+            and not duplicate_style_renderers
+            and not duplicate_style_markers
+            and not duplicate_style_structures
+            and not suspicious_style_pairs,
+            {
+                "duplicateSignatures": duplicate_style_signatures,
+                "duplicateCompositions": duplicate_style_compositions,
+                "duplicateRenderers": duplicate_style_renderers,
+                "duplicateMarkers": duplicate_style_markers,
+                "duplicateStructuralVariants": duplicate_style_structures,
+                "suspiciousNearDuplicates": suspicious_style_pairs,
+            },
+        ),
+        check(
+            "Every authored styles.csv field is complete and exposed by every style detail",
+            style_registry_parse["sourceFields"] == source_style_fields
+            and not missing_metadata_fields
+            and not orphaned_metadata_fields
+            and not duplicate_metadata_fields
+            and not incomplete_source_style_rows
+            and "spec.metadata[field]" in html,
+            {
+                "sourceFieldCount": len(source_style_fields),
+                "declaredFieldCount": len(style_registry_parse["sourceFields"]),
+                "detailFieldCount": len(metadata_field_counts),
+                "missingDetailFields": missing_metadata_fields,
+                "orphanDetailFields": orphaned_metadata_fields,
+                "duplicateDetailFields": duplicate_metadata_fields,
+                "incompleteSourceRows": incomplete_source_style_rows,
+            },
+        ),
+        check(
+            "Every Style Salon card and detail carries its source id, marker, and rendered fingerprint",
+            all(
+                marker in html
+                for marker in (
+                    'data-style-id="',
+                    'data-style-source-no="',
+                    'data-style-source-id="',
+                    'data-style-marker="',
+                    'data-style-fingerprint="',
+                    "openStyleSpecimen(STYLE_SPECIMEN_REGISTRY[button.dataset.styleId],button)",
+                )
+            ),
+            {
+                "cardBinding": "button.dataset.styleId" in html,
+                "detailBinding": 'data-style-source-id="' in html,
+                "fingerprintBinding": 'data-style-fingerprint="' in html,
+            },
+        ),
+        check(
             "Generated museum JavaScript parses",
             javascript_parse["passed"],
             javascript_parse["details"],
@@ -354,6 +647,19 @@ def main() -> None:
                 "total": component_smoke_report.get("total"),
                 "passes": component_smoke_report.get("passes"),
                 "failures": component_smoke_report.get("failures"),
+            },
+        ),
+        check(
+            "Current generated HTML has a passing all-84 Style Salon browser smoke report",
+            current_style_smoke,
+            {
+                "report": style_smoke_report_path.relative_to(WORKSPACE).as_posix(),
+                "expectedHtmlSha256": html_sha256,
+                "reportedHtmlSha256": style_smoke_report.get("htmlSha256"),
+                "total": style_smoke_report.get("total"),
+                "passes": style_smoke_report.get("passes"),
+                "failures": style_smoke_report.get("failures"),
+                "duplicateDomFingerprints": style_smoke_report.get("duplicateDomFingerprints"),
             },
         ),
         check("Free-for-dev offering snapshot is complete", c["freeResources"] == 1257 and c["freeCategories"] == 57, {"resources": c["freeResources"], "categories": c["freeCategories"]}),

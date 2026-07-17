@@ -1,0 +1,736 @@
+{
+  "passed": true,
+  "total": 84,
+  "passes": 84,
+  "failures": [],
+  "duplicateDomFingerprints": [],
+  "registry": {
+    "dataCount": 84,
+    "registryCount": 84,
+    "rendererCount": 84,
+    "missing": [],
+    "orphans": [],
+    "missingRenderers": [],
+    "orphanRenderers": [],
+    "duplicateSignatures": [],
+    "duplicateCompositions": [],
+    "duplicateRenderers": [],
+    "invalidContracts": []
+  },
+  "entries": [
+    {
+      "id": "style-001",
+      "marker": "swiss-index-01",
+      "fingerprint": "swiss-01-red-rule-open-grid",
+      "renderer": "swiss-poster-grid",
+      "composition": "asymmetric-twelve-column-poster",
+      "domFingerprint": "swiss>swiss-rule>swiss-index"
+    },
+    {
+      "id": "style-002",
+      "marker": "neumorphic-dial-well",
+      "fingerprint": "neu-02-dual-shadow-dial-well",
+      "renderer": "neumorphic-control-deck",
+      "composition": "embossed-wellness-control-console",
+      "domFingerprint": "neumorphic>neu-dial>neu-slider>neu-actions"
+    },
+    {
+      "id": "style-003",
+      "marker": "frosted-pane-stack",
+      "fingerprint": "glass-03-three-pane-depth",
+      "renderer": "frosted-layer-workspace",
+      "composition": "overlapping-frosted-workspace-panes",
+      "domFingerprint": "glass-workspace>glass-orbs>glass-pane-a>glass-pane-b>glass-pane-c"
+    },
+    {
+      "id": "style-004",
+      "marker": "raw-border-manifesto",
+      "fingerprint": "brutal-04-raw-primary-broadsheet",
+      "renderer": "raw-html-broadsheet",
+      "composition": "broken-asymmetric-primary-broadsheet",
+      "domFingerprint": "brutal-sheet>brutal-links>brutal-block"
+    },
+    {
+      "id": "style-005",
+      "marker": "lit-product-plinth",
+      "fingerprint": "hyperreal-05-plinth-reflection-light",
+      "renderer": "hyperreal-product-plinth",
+      "composition": "perspective-lit-object-showcase",
+      "domFingerprint": "hyperreal>spotlight>product-object>plinth>reflection"
+    },
+    {
+      "id": "style-006",
+      "marker": "vibrant-block-stack",
+      "fingerprint": "vibrant-06-color-block-mosaic",
+      "renderer": "vibrant-block-mosaic",
+      "composition": "interlocking-duotone-content-blocks",
+      "domFingerprint": "vibrant>vibrant-word>vibrant-a>vibrant-b>vibrant-c>vibrant-d"
+    },
+    {
+      "id": "style-007",
+      "marker": "oled-zero-pixel-panel",
+      "fingerprint": "oled-07-true-black-energy-console",
+      "renderer": "oled-night-console",
+      "composition": "true-black-luminous-night-console",
+      "domFingerprint": "oled>oled-trace>oled-metrics"
+    },
+    {
+      "id": "style-008",
+      "marker": "visible-focus-service-form",
+      "fingerprint": "access-08-focus-labelled-controls",
+      "renderer": "accessible-service-form",
+      "composition": "high-contrast-semantic-service-panel",
+      "domFingerprint": "accessible>access-actions>access-focus"
+    },
+    {
+      "id": "style-009",
+      "marker": "clay-squish-controls",
+      "fingerprint": "clay-09-bubbly-toy-stack",
+      "renderer": "clay-playroom",
+      "composition": "chunky-toy-onboarding-playroom",
+      "domFingerprint": "clay>clay-mascot>clay-buttons"
+    },
+    {
+      "id": "style-010",
+      "marker": "aurora-light-ribbons",
+      "fingerprint": "aurora-10-horizon-light-ribbons",
+      "renderer": "aurora-horizon",
+      "composition": "luminous-northern-lights-hero",
+      "domFingerprint": "aurora>aurora-ribbons>aurora-horizon"
+    },
+    {
+      "id": "style-011",
+      "marker": "retro-radar-grid",
+      "fingerprint": "retro-11-crt-radar-sun-grid",
+      "renderer": "retro-future-command",
+      "composition": "crt-radar-stargrid-command-screen",
+      "domFingerprint": "retro>retro-radar>retro-sun>retro-grid"
+    },
+    {
+      "id": "style-012",
+      "marker": "flat-icon-navigation",
+      "fingerprint": "flat-12-icon-tile-board",
+      "renderer": "flat-icon-board",
+      "composition": "two-dimensional-icon-navigation-board",
+      "domFingerprint": "flat-board>flat-icons>flat-footer"
+    },
+    {
+      "id": "style-013",
+      "marker": "skeuo-physical-console",
+      "fingerprint": "skeuo-13-metal-knob-leather-deck",
+      "renderer": "skeuo-studio-deck",
+      "composition": "leather-and-metal-audio-console",
+      "domFingerprint": "skeuo>skeuo-meter>skeuo-knobs>skeuo-slot"
+    },
+    {
+      "id": "style-014",
+      "marker": "liquid-glass-lenses",
+      "fingerprint": "liquid-14-lens-morph-caustic",
+      "renderer": "liquid-lens-gallery",
+      "composition": "morphing-iridescent-liquid-lenses",
+      "domFingerprint": "liquid>liquid-lens-a>liquid-lens-b>liquid-lens-c"
+    },
+    {
+      "id": "style-015",
+      "marker": "motion-sequence-timeline",
+      "fingerprint": "motion-15-orbit-timeline-frames",
+      "renderer": "motion-sequence-stage",
+      "composition": "timeline-led-animated-scene-sequence",
+      "domFingerprint": "motion-stage>motion-orbit>motion-timeline>motion-frames"
+    },
+    {
+      "id": "style-016",
+      "marker": "micro-feedback-matrix",
+      "fingerprint": "micro-16-toggle-toast-button-states",
+      "renderer": "micro-state-lab",
+      "composition": "component-feedback-state-matrix",
+      "domFingerprint": "micro-lab>micro-grid>micro-note"
+    },
+    {
+      "id": "style-017",
+      "marker": "inclusive-mode-hub",
+      "fingerprint": "inclusive-17-language-voice-contrast",
+      "renderer": "inclusive-multimodal-hub",
+      "composition": "multimodal-access-preference-hub",
+      "domFingerprint": "inclusive>inclusive-modes>inclusive-caption"
+    },
+    {
+      "id": "style-018",
+      "marker": "ambient-no-chrome",
+      "fingerprint": "zero-18-ambient-wave-context",
+      "renderer": "ambient-zero-field",
+      "composition": "ambient-context-without-chrome",
+      "domFingerprint": "zero>zero-halo>zero-wave>zero-context"
+    },
+    {
+      "id": "style-019",
+      "marker": "soft-ui-contrast-deck",
+      "fingerprint": "soft-evo-19-raised-inset-dashboard",
+      "renderer": "soft-ui-accessible-dashboard",
+      "composition": "contrast-corrected-soft-dashboard",
+      "domFingerprint": "soft-evo>soft-metric>soft-chart>soft-actions"
+    },
+    {
+      "id": "style-020",
+      "marker": "hero-product-frame",
+      "fingerprint": "hero-20-headline-product-theatre",
+      "renderer": "hero-product-theatre",
+      "composition": "headline-product-cta-hero",
+      "domFingerprint": "hero-centric>hero-copy>hero-product"
+    },
+    {
+      "id": "style-021",
+      "marker": "conversion-single-cta",
+      "fingerprint": "conversion-21-form-proof-urgency",
+      "renderer": "conversion-checkout-panel",
+      "composition": "single-goal-form-with-trust-rail",
+      "domFingerprint": "conversion>conversion-offer>conversion-form>conversion-trust"
+    },
+    {
+      "id": "style-022",
+      "marker": "feature-showcase-grid",
+      "fingerprint": "features-22-demonstration-matrix",
+      "renderer": "feature-story-matrix",
+      "composition": "multi-section-feature-demonstration-grid",
+      "domFingerprint": "features>feature-a>feature-b>feature-c>feature-d"
+    },
+    {
+      "id": "style-023",
+      "marker": "minimal-direct-statement",
+      "fingerprint": "direct-23-one-message-one-action",
+      "renderer": "direct-one-message",
+      "composition": "single-column-message-and-action",
+      "domFingerprint": "direct>direct-message>direct-action"
+    },
+    {
+      "id": "style-024",
+      "marker": "testimonial-proof-wall",
+      "fingerprint": "proof-24-quotes-logos-metrics",
+      "renderer": "social-proof-wall",
+      "composition": "testimonial-logo-metric-proof-wall",
+      "domFingerprint": "proof>proof-metric>proof-quote>proof-avatars>proof-logos"
+    },
+    {
+      "id": "style-025",
+      "marker": "guided-product-window",
+      "fingerprint": "demo-25-app-window-hotspots",
+      "renderer": "interactive-demo-window",
+      "composition": "guided-app-window-with-hotspots",
+      "domFingerprint": "demo>demo-chrome>demo-sidebar>demo-main>demo-hotspots>demo-steps"
+    },
+    {
+      "id": "style-026",
+      "marker": "authority-credential-seal",
+      "fingerprint": "trust-26-seal-credentials-comparison",
+      "renderer": "authority-evidence-dossier",
+      "composition": "credential-seal-and-evidence-dossier",
+      "domFingerprint": "authority>authority-seal>authority-copy>authority-bars>authority-badges"
+    },
+    {
+      "id": "style-027",
+      "marker": "narrative-journey-path",
+      "fingerprint": "story-27-chapter-path-scenes",
+      "renderer": "narrative-chapter-path",
+      "composition": "vertical-chapter-journey-with-scenes",
+      "domFingerprint": "story>story-path>story-one>story-two>story-three"
+    },
+    {
+      "id": "style-028",
+      "marker": "analyst-dense-workbench",
+      "fingerprint": "dense-28-kpi-table-chart-grid",
+      "renderer": "dense-analyst-grid",
+      "composition": "maximum-visibility-analyst-workbench",
+      "domFingerprint": "dense>dense-filters>dense-kpis>dense-chart>dense-table>dense-side"
+    },
+    {
+      "id": "style-029",
+      "marker": "annotated-heat-matrix",
+      "fingerprint": "heat-29-matrix-symbol-legend",
+      "renderer": "heatmap-matrix-lab",
+      "composition": "annotated-intensity-matrix-and-legend",
+      "domFingerprint": "heatmap>heat-grid>heat-legend>heat-callout>heat-axis"
+    },
+    {
+      "id": "style-030",
+      "marker": "executive-summary-kpis",
+      "fingerprint": "exec-30-three-kpi-brief",
+      "renderer": "executive-kpi-brief",
+      "composition": "three-metric-strategic-summary",
+      "domFingerprint": "executive>exec-kpis>exec-trend>exec-note"
+    },
+    {
+      "id": "style-031",
+      "marker": "live-operations-wall",
+      "fingerprint": "realtime-31-wave-alert-status",
+      "renderer": "realtime-ops-wall",
+      "composition": "streaming-status-and-alert-operations-wall",
+      "domFingerprint": "realtime>realtime-head>realtime-wave>realtime-alerts>realtime-ticker"
+    },
+    {
+      "id": "style-032",
+      "marker": "drilldown-context-tree",
+      "fingerprint": "drill-32-tree-breadcrumb-detail",
+      "renderer": "drilldown-tree-explorer",
+      "composition": "breadcrumb-tree-to-detail-explorer",
+      "domFingerprint": "drill>drill-crumb>drill-tree>drill-detail>drill-context"
+    },
+    {
+      "id": "style-033",
+      "marker": "side-by-side-comparison",
+      "fingerprint": "compare-33-mirrored-ab-delta",
+      "renderer": "comparison-split-lab",
+      "composition": "mirrored-a-b-performance-comparison",
+      "domFingerprint": "compare>compare-a>compare-delta>compare-b>compare-base"
+    },
+    {
+      "id": "style-034",
+      "marker": "forecast-confidence-fan",
+      "fingerprint": "predict-34-confidence-fan-scenarios",
+      "renderer": "forecast-scenario-lab",
+      "composition": "forecast-line-confidence-fan-scenarios",
+      "domFingerprint": "forecast>forecast-chart>forecast-copy>forecast-scenarios"
+    },
+    {
+      "id": "style-035",
+      "marker": "behavior-journey-funnel",
+      "fingerprint": "behavior-35-funnel-path-cohort",
+      "renderer": "behavior-funnel-map",
+      "composition": "funnel-to-journey-cohort-map",
+      "domFingerprint": "behavior>funnel>journey>cohort"
+    },
+    {
+      "id": "style-036",
+      "marker": "financial-audit-ledger",
+      "fingerprint": "finance-36-ledger-candle-cashflow",
+      "renderer": "financial-ledger-terminal",
+      "composition": "ledger-candlestick-cashflow-console",
+      "domFingerprint": "finance>finance-balance>finance-delta>candles>ledger"
+    },
+    {
+      "id": "style-037",
+      "marker": "sales-deal-pipeline",
+      "fingerprint": "sales-37-pipeline-board-leaderboard",
+      "renderer": "sales-pipeline-room",
+      "composition": "deal-pipeline-leaderboard-forecast-room",
+      "domFingerprint": "sales>sales-quota>pipeline>leaderboard"
+    },
+    {
+      "id": "style-038",
+      "marker": "neo-brutal-sticker-workspace",
+      "fingerprint": "neobrutal-38-sticker-hard-shadow",
+      "renderer": "neo-brutal-sticker-app",
+      "composition": "playful-outlined-sticker-workspace",
+      "domFingerprint": "neo-brutal>neo-head>neo-card>neo-sticker>neo-button"
+    },
+    {
+      "id": "style-039",
+      "marker": "bento-box-asymmetric-grid",
+      "fingerprint": "bento-box-39-varied-tile-board",
+      "renderer": "bento-box-product-board",
+      "composition": "asymmetric-varied-card-product-board",
+      "domFingerprint": "bento-box>bento-main>bento-small-a>bento-small-b>bento-wide"
+    },
+    {
+      "id": "style-040",
+      "marker": "y2k-chrome-bubble",
+      "fingerprint": "y2k-40-chrome-bubble-tabs",
+      "renderer": "y2k-chrome-club",
+      "composition": "bubblegum-chrome-media-club",
+      "domFingerprint": "y2k>y2k-star>y2k-title>y2k-disc>y2k-tabs>y2k-badge"
+    },
+    {
+      "id": "style-041",
+      "marker": "cyberpunk-city-terminal",
+      "fingerprint": "cyber-41-city-glitch-terminal",
+      "renderer": "cyberpunk-city-terminal",
+      "composition": "glitched-city-network-terminal",
+      "domFingerprint": "cyber-city>cyber-head>cyber-code>cyber-skyline>cyber-warning"
+    },
+    {
+      "id": "style-042",
+      "marker": "biophilic-leaf-garden",
+      "fingerprint": "bio-42-leaf-wellness-garden",
+      "renderer": "biophilic-wellness-garden",
+      "composition": "botanical-wellness-leaf-composition",
+      "domFingerprint": "biophilic>leaf-a>leaf-b>leaf-c>bio-copy>bio-action"
+    },
+    {
+      "id": "style-043",
+      "marker": "ai-agent-workbench",
+      "fingerprint": "ai-43-stream-plan-composer",
+      "renderer": "ai-agent-workbench",
+      "composition": "conversation-stream-and-agent-plan",
+      "domFingerprint": "ai>ai-thread>ai-plan>ai-composer"
+    },
+    {
+      "id": "style-044",
+      "marker": "memphis-shape-party",
+      "fingerprint": "memphis-44-squiggle-triangle-party",
+      "renderer": "memphis-shape-party",
+      "composition": "postmodern-geometric-event-poster",
+      "domFingerprint": "memphis>memphis-title>mem-circle>mem-triangle>mem-squiggle>mem-dots>mem-ticket"
+    },
+    {
+      "id": "style-045",
+      "marker": "vaporwave-sunset-plaza",
+      "fingerprint": "vapor-45-sunset-grid-statue",
+      "renderer": "vaporwave-sunset-plaza",
+      "composition": "synth-sunset-checkerboard-plaza",
+      "domFingerprint": "vapor>vapor-sun>vapor-grid>vapor-bust>vapor-title>vapor-jp"
+    },
+    {
+      "id": "style-046",
+      "marker": "dimensional-card-space",
+      "fingerprint": "depth-46-overlap-z-card-space",
+      "renderer": "layered-card-space",
+      "composition": "overlapping-elevated-card-space",
+      "domFingerprint": "layers>layer-back>layer-mid>layer-front>layer-chip"
+    },
+    {
+      "id": "style-047",
+      "marker": "oversized-minimal-wordmark",
+      "fingerprint": "xminimal-47-cropped-word-one-link",
+      "renderer": "oversized-wordmark-field",
+      "composition": "cropped-monumental-type-and-one-link",
+      "domFingerprint": "xminimal>x-word>x-link>x-index"
+    },
+    {
+      "id": "style-048",
+      "marker": "kinetic-letter-machine",
+      "fingerprint": "kinetic-48-marquee-letter-machine",
+      "renderer": "kinetic-type-machine",
+      "composition": "layered-moving-letter-machine",
+      "domFingerprint": "kinetic-type>kinetic-top>kinetic-center>kinetic-side>kinetic-bottom>kinetic-letter"
+    },
+    {
+      "id": "style-049",
+      "marker": "parallax-chapter-landscape",
+      "fingerprint": "parallax-49-depth-chapter-landscape",
+      "renderer": "parallax-landscape-chapters",
+      "composition": "layered-cinematic-scroll-landscape",
+      "domFingerprint": "parallax>para-sky>para-mountain>para-hill>para-road>para-figure>para-caption"
+    },
+    {
+      "id": "style-050",
+      "marker": "swiss-modern-module-grid",
+      "fingerprint": "swiss2-50-rational-module-grid",
+      "renderer": "swiss-modular-system",
+      "composition": "dense-rational-modular-information-grid",
+      "domFingerprint": "swiss2>swiss2-head>swiss2-a>swiss2-b>swiss2-c>swiss2-d>swiss2-dot"
+    },
+    {
+      "id": "style-051",
+      "marker": "scifi-radar-telemetry",
+      "fingerprint": "fui-51-radar-wire-telemetry",
+      "renderer": "scifi-fui-radar",
+      "composition": "circular-target-and-corner-telemetry",
+      "domFingerprint": "fui>fui-corners>fui-radar>fui-left>fui-right>fui-bottom"
+    },
+    {
+      "id": "style-052",
+      "marker": "pixel-quest-world",
+      "fingerprint": "pixel-52-sprite-world-menu",
+      "renderer": "pixel-quest-screen",
+      "composition": "eight-bit-game-menu-and-world",
+      "domFingerprint": "pixel>pixel-head>pixel-world>pixel-menu>pixel-score"
+    },
+    {
+      "id": "style-053",
+      "marker": "rounded-feature-bento",
+      "fingerprint": "bento-53-rounded-feature-story",
+      "renderer": "apple-bento-story",
+      "composition": "rounded-feature-story-bento",
+      "domFingerprint": "bento-soft>bento-hero>bento-orb>bento-feature>bento-chart>bento-mini"
+    },
+    {
+      "id": "style-055",
+      "marker": "spatial-gaze-room",
+      "fingerprint": "spatial-55-gaze-floating-panels",
+      "renderer": "spatial-gaze-room",
+      "composition": "floating-glass-panels-in-environment",
+      "domFingerprint": "spatial>spatial-environment>spatial-main>spatial-left>spatial-right>gaze-ring"
+    },
+    {
+      "id": "style-056",
+      "marker": "eink-reading-sheet",
+      "fingerprint": "eink-56-paper-column-pagination",
+      "renderer": "eink-reading-sheet",
+      "composition": "matte-newspaper-reader-sheet",
+      "domFingerprint": "eink>eink-mast>eink-photo>eink-article>eink-page"
+    },
+    {
+      "id": "style-057",
+      "marker": "genz-chaos-collage",
+      "fingerprint": "chaos-57-sticker-tape-collage",
+      "renderer": "chaos-collage-feed",
+      "composition": "overlapping-sticker-internet-collage",
+      "domFingerprint": "chaos>chaos-head>chaos-photo>chaos-note>chaos-star>chaos-tape>chaos-chat"
+    },
+    {
+      "id": "style-058",
+      "marker": "living-cell-network",
+      "fingerprint": "biomimetic-58-cell-network-breath",
+      "renderer": "biomimetic-cell-network",
+      "composition": "generative-cellular-living-interface",
+      "domFingerprint": "cells-live>cell-a>cell-b>cell-c>cell-d>cell-nucleus>cell-link"
+    },
+    {
+      "id": "style-059",
+      "marker": "raw-process-zine",
+      "fingerprint": "raw-59-scan-scribble-torn-zine",
+      "renderer": "raw-process-zine",
+      "composition": "scanned-process-notes-and-torn-zine",
+      "domFingerprint": "raw-zine>raw-title>raw-scan>raw-note>raw-tape>raw-x>raw-date"
+    },
+    {
+      "id": "style-060",
+      "marker": "deformable-jelly-controls",
+      "fingerprint": "tactile-60-jelly-stretch-controls",
+      "renderer": "deformable-jelly-controls",
+      "composition": "squishy-button-and-stretch-slider-lab",
+      "domFingerprint": "jelly>jelly-title>jelly-button>jelly-slider>jelly-drops"
+    },
+    {
+      "id": "style-061",
+      "marker": "earth-material-board",
+      "fingerprint": "nature-61-earth-wood-material-board",
+      "renderer": "earth-material-editorial",
+      "composition": "terracotta-artisan-material-study",
+      "domFingerprint": "earth>earth-sun>earth-vessel>earth-wood>earth-copy"
+    },
+    {
+      "id": "style-062",
+      "marker": "cursor-tool-canvas",
+      "fingerprint": "cursor-62-tool-target-magnetic",
+      "renderer": "cursor-tool-canvas",
+      "composition": "pointer-as-tool-interaction-canvas",
+      "domFingerprint": "cursor-canvas>cursor-title>cursor-target-a>cursor-target-b>cursor-ring>cursor-trail"
+    },
+    {
+      "id": "style-063",
+      "marker": "voice-multimodal-console",
+      "fingerprint": "voice-63-wave-transcript-modes",
+      "renderer": "voice-multimodal-console",
+      "composition": "central-waveform-transcript-and-mode-chips",
+      "domFingerprint": "voice>voice-state>voice-wave>voice-transcript>voice-modes>voice-answer"
+    },
+    {
+      "id": "style-064",
+      "marker": "product-360-configurator",
+      "fingerprint": "product3d-64-object-ring-swatches",
+      "renderer": "product-360-configurator",
+      "composition": "rotatable-object-with-configurator-rail",
+      "domFingerprint": "product360>product360-object>product360-ring>product360-options>product360-copy"
+    },
+    {
+      "id": "style-065",
+      "marker": "prismatic-mesh-field",
+      "fingerprint": "mesh-65-prismatic-color-nodes",
+      "renderer": "prismatic-mesh-poster",
+      "composition": "multi-node-prismatic-mesh-field",
+      "domFingerprint": "mesh>mesh-field>mesh-copy>mesh-coordinate"
+    },
+    {
+      "id": "style-066",
+      "marker": "magazine-article-spread",
+      "fingerprint": "editorial-66-dropcap-columns-pullquote",
+      "renderer": "magazine-article-spread",
+      "composition": "asymmetric-column-spread-with-pullquote",
+      "domFingerprint": "magazine>mag-kicker>mag-head>mag-photo>mag-body>mag-quote>mag-page"
+    },
+    {
+      "id": "style-067",
+      "marker": "rgb-split-signal",
+      "fingerprint": "rgb-67-split-type-lens",
+      "renderer": "rgb-split-signal",
+      "composition": "misregistered-type-and-lens-signal",
+      "domFingerprint": "rgb>rgb-frame>rgb-title>rgb-lens>rgb-cal>rgb-copy"
+    },
+    {
+      "id": "style-068",
+      "marker": "analog-memory-board",
+      "fingerprint": "analog-68-polaroid-cassette-grain",
+      "renderer": "analog-memory-board",
+      "composition": "polaroid-cassette-lightleak-memory-board",
+      "domFingerprint": "analog>analog-polaroid>analog-cassette>analog-film>analog-note>light-leak"
+    },
+    {
+      "id": "style-069",
+      "marker": "mobile-bauhaus-poster",
+      "fingerprint": "mobile69-bauhaus-circle-bar-poster",
+      "renderer": "mobile-bauhaus-poster",
+      "composition": "phone-sized-constructivist-poster",
+      "domFingerprint": "phone>m-bauhaus>m-b-circle>m-b-bar>m-b-triangle>m-b-action"
+    },
+    {
+      "id": "style-070",
+      "marker": "mobile-monochrome-editorial",
+      "fingerprint": "mobile70-mono-fashion-type",
+      "renderer": "mobile-monochrome-editorial",
+      "composition": "phone-sized-austere-fashion-editorial",
+      "domFingerprint": "phone>m-mono>m-mono-photo>m-mono-link"
+    },
+    {
+      "id": "style-071",
+      "marker": "mobile-cinema-player",
+      "fingerprint": "mobile71-cinema-glass-player",
+      "renderer": "mobile-cinema-dark",
+      "composition": "phone-sized-cinematic-glass-player",
+      "domFingerprint": "phone>m-cinema>m-cinema-still>m-cinema-copy>m-cinema-player"
+    },
+    {
+      "id": "style-072",
+      "marker": "mobile-saas-kpi-bento",
+      "fingerprint": "mobile72-saas-blue-bento",
+      "renderer": "mobile-saas-boutique",
+      "composition": "phone-sized-electric-blue-kpi-bento",
+      "domFingerprint": "phone>m-saas>m-saas-head>m-saas-kpi>m-saas-chart>m-saas-cards"
+    },
+    {
+      "id": "style-073",
+      "marker": "mobile-terminal-cli",
+      "fingerprint": "mobile73-cli-ascii-map",
+      "renderer": "mobile-terminal-field",
+      "composition": "phone-sized-command-line-field-terminal",
+      "domFingerprint": "phone>m-terminal>m-term-head>m-term-lines>m-term-foot"
+    },
+    {
+      "id": "style-074",
+      "marker": "mobile-kinetic-marquee",
+      "fingerprint": "mobile74-acid-marquee-zine",
+      "renderer": "mobile-kinetic-brutal",
+      "composition": "phone-sized-acid-marquee-zine",
+      "domFingerprint": "phone>m-kinetic>m-k-marquee>m-k-title>m-k-ticket>m-k-arrow"
+    },
+    {
+      "id": "style-075",
+      "marker": "mobile-flat-touch-board",
+      "fingerprint": "mobile75-flat-icon-touch",
+      "renderer": "mobile-flat-touch",
+      "composition": "phone-sized-flat-icon-task-board",
+      "domFingerprint": "phone>m-flat>m-flat-hero>m-flat-icons>m-flat-nav"
+    },
+    {
+      "id": "style-076",
+      "marker": "mobile-md3-tonal-dashboard",
+      "fingerprint": "mobile76-md3-tonal-fab",
+      "renderer": "mobile-material-you",
+      "composition": "phone-sized-tonal-md3-dashboard",
+      "domFingerprint": "phone>m-md3>m-md3-appbar>m-md3-hero>m-md3-tonal>m-md3-fab>m-md3-nav"
+    },
+    {
+      "id": "style-077",
+      "marker": "mobile-neo-sticker-board",
+      "fingerprint": "mobile77-neo-sticker-collab",
+      "renderer": "mobile-neo-brutal",
+      "composition": "phone-sized-sticker-collab-board",
+      "domFingerprint": "phone>m-neo>m-neo-head>m-neo-card>m-neo-sticker>m-neo-button"
+    },
+    {
+      "id": "style-078",
+      "marker": "mobile-bold-type-poster",
+      "fingerprint": "mobile78-broadsheet-vermillion-type",
+      "renderer": "mobile-type-poster",
+      "composition": "phone-sized-broadsheet-type-poster",
+      "domFingerprint": "phone>m-type>m-type-head>m-type-rule>m-type-link"
+    },
+    {
+      "id": "style-079",
+      "marker": "mobile-academia-reader",
+      "fingerprint": "mobile79-parchment-arch-dropcap",
+      "renderer": "mobile-academia-library",
+      "composition": "phone-sized-arched-scholarly-reader",
+      "domFingerprint": "phone>m-academia>m-acad-arch>m-acad-crest>m-acad-body>m-acad-page"
+    },
+    {
+      "id": "style-080",
+      "marker": "mobile-cyber-hud",
+      "fingerprint": "mobile80-chamfer-radar-decker",
+      "renderer": "mobile-cyber-hud",
+      "composition": "phone-sized-chamfered-decker-hud",
+      "domFingerprint": "phone>m-cyber>m-cy-head>m-cy-radar>m-cy-grid>m-cy-stats>m-cy-command"
+    },
+    {
+      "id": "style-081",
+      "marker": "mobile-bitcoin-wallet",
+      "fingerprint": "mobile81-bitcoin-orbit-wallet",
+      "renderer": "mobile-bitcoin-wallet",
+      "composition": "phone-sized-digital-gold-wallet",
+      "domFingerprint": "phone>m-bitcoin>m-btc-head>m-btc-balance>m-btc-coin>m-btc-actions>m-btc-tx"
+    },
+    {
+      "id": "style-082",
+      "marker": "mobile-clay-mascot",
+      "fingerprint": "mobile82-clay-mascot-stack",
+      "renderer": "mobile-clay-play",
+      "composition": "phone-sized-squishy-mascot-dashboard",
+      "domFingerprint": "phone>m-clay>m-clay-cloud>m-clay-face>m-clay-actions"
+    },
+    {
+      "id": "style-083",
+      "marker": "mobile-enterprise-operations",
+      "fingerprint": "mobile83-enterprise-task-chart",
+      "renderer": "mobile-enterprise-saas",
+      "composition": "phone-sized-professional-operations-app",
+      "domFingerprint": "phone>m-enterprise>m-ent-head>m-ent-kpis>m-ent-chart>m-ent-list>m-ent-nav"
+    },
+    {
+      "id": "style-084",
+      "marker": "mobile-sketch-notebook",
+      "fingerprint": "mobile84-sketch-postit-tape",
+      "renderer": "mobile-sketch-notebook",
+      "composition": "phone-sized-wobbly-notebook-board",
+      "domFingerprint": "phone>m-sketch>m-sketch-title>m-sketch-note>m-sketch-postit>m-sketch-arrow>m-sketch-tape"
+    },
+    {
+      "id": "style-085",
+      "marker": "mobile-neumorphic-controller",
+      "fingerprint": "mobile85-neu-dial-slider",
+      "renderer": "mobile-neumorphic-controls",
+      "composition": "phone-sized-soft-hardware-controller",
+      "domFingerprint": "phone>m-neu>m-neu-readout>m-neu-dial>m-neu-slider>m-neu-actions"
+    }
+  ],
+  "htmlSha256": "a829c4555f4dd54e5338d43af62739b85e758605dd4ac6eeb91a199f44930808",
+  "url": "http://127.0.0.1:51936/?atlas-smoke=1&style-smoke=1#styles",
+  "completedAt": "2026-07-17T15:36:27.941732+00:00",
+  "matrix": {
+    "desktop": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "styleCards": 84,
+      "componentCards": 166,
+      "styleColumns": 2,
+      "componentColumns": 4,
+      "horizontalOverflow": 0,
+      "drawerOpen": false
+    },
+    "mobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "styleCards": 84,
+      "componentCards": 166,
+      "styleColumns": 1,
+      "horizontalOverflow": 0,
+      "openedStyleId": "style-080",
+      "touchClosed": true
+    },
+    "keyboard": {
+      "focusedStyleId": "style-001",
+      "openedStyleId": "style-001",
+      "activation": "focused native button",
+      "closeControl": "keyboard-focusable"
+    },
+    "reducedMotion": {
+      "rootClass": "motion-off",
+      "continuousAnimationPlayState": "paused",
+      "mediaQuery": true
+    },
+    "consoleErrors": 0
+  },
+  "consoleErrorMessages": []
+}

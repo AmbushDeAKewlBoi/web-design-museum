@@ -1,8 +1,8 @@
 {
   "passed": true,
   "museum": "outputs/web-design-museum/index.html",
-  "museumBytes": 9522637,
-  "museumSha256": "c41c1d72e953e9a63f35255c50e6fa40a67f71f85ad72efda537efb41649e7a7",
+  "museumBytes": 9694892,
+  "museumSha256": "a829c4555f4dd54e5338d43af62739b85e758605dd4ac6eeb91a199f44930808",
   "vaultFiles": 324,
   "embeddedFiles": 324,
   "checks": [
@@ -139,6 +139,70 @@
       }
     },
     {
+      "name": "Style Salon has exactly 84 explicit source-bound registry entries and renderers",
+      "passed": true,
+      "details": {
+        "dataRecords": 84,
+        "registryEntries": 84,
+        "rendererEntries": 84,
+        "parseError": "",
+        "rendererPresent": true
+      }
+    },
+    {
+      "name": "Every Style Salon source row resolves one-to-one with no missing or orphaned entry",
+      "passed": true,
+      "details": {
+        "missing": [],
+        "orphans": [],
+        "sourceMismatches": []
+      }
+    },
+    {
+      "name": "Every Style Salon entry declares a complete renderer, composition, signature, marker, and ten-part visual contract",
+      "passed": true,
+      "details": {
+        "invalidEntries": [],
+        "missingRendererDefinitions": [],
+        "orphanRendererDefinitions": [],
+        "legacyFallbackPresent": false
+      }
+    },
+    {
+      "name": "Style Salon signatures and structural variants are unique with no suspicious superficial near-duplicates",
+      "passed": true,
+      "details": {
+        "duplicateSignatures": [],
+        "duplicateCompositions": [],
+        "duplicateRenderers": [],
+        "duplicateMarkers": [],
+        "duplicateStructuralVariants": [],
+        "suspiciousNearDuplicates": []
+      }
+    },
+    {
+      "name": "Every authored styles.csv field is complete and exposed by every style detail",
+      "passed": true,
+      "details": {
+        "sourceFieldCount": 22,
+        "declaredFieldCount": 22,
+        "detailFieldCount": 22,
+        "missingDetailFields": [],
+        "orphanDetailFields": [],
+        "duplicateDetailFields": [],
+        "incompleteSourceRows": []
+      }
+    },
+    {
+      "name": "Every Style Salon card and detail carries its source id, marker, and rendered fingerprint",
+      "passed": true,
+      "details": {
+        "cardBinding": true,
+        "detailBinding": true,
+        "fingerprintBinding": true
+      }
+    },
+    {
       "name": "Generated museum JavaScript parses",
       "passed": true,
       "details": ""
@@ -148,11 +212,24 @@
       "passed": true,
       "details": {
         "report": "outputs/web-design-museum/component-smoke-report.json",
-        "expectedHtmlSha256": "c41c1d72e953e9a63f35255c50e6fa40a67f71f85ad72efda537efb41649e7a7",
-        "reportedHtmlSha256": "c41c1d72e953e9a63f35255c50e6fa40a67f71f85ad72efda537efb41649e7a7",
+        "expectedHtmlSha256": "a829c4555f4dd54e5338d43af62739b85e758605dd4ac6eeb91a199f44930808",
+        "reportedHtmlSha256": "a829c4555f4dd54e5338d43af62739b85e758605dd4ac6eeb91a199f44930808",
         "total": 166,
         "passes": 166,
         "failures": []
+      }
+    },
+    {
+      "name": "Current generated HTML has a passing all-84 Style Salon browser smoke report",
+      "passed": true,
+      "details": {
+        "report": "outputs/web-design-museum/style-smoke-report.json",
+        "expectedHtmlSha256": "a829c4555f4dd54e5338d43af62739b85e758605dd4ac6eeb91a199f44930808",
+        "reportedHtmlSha256": "a829c4555f4dd54e5338d43af62739b85e758605dd4ac6eeb91a199f44930808",
+        "total": 84,
+        "passes": 84,
+        "failures": [],
+        "duplicateDomFingerprints": []
       }
     },
     {
