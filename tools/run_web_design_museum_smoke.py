@@ -254,7 +254,7 @@ def wait_for(client: DevToolsSocket, expression: str, timeout: float = 30) -> ob
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run the Web Design Museum component and style browser smoke suites.")
+    parser = argparse.ArgumentParser(description="Run the Web Design Museum component, style, and product browser smoke suites.")
     parser.add_argument("--chrome", help="Path to Chrome or Edge.")
     parser.add_argument("--timeout", type=float, default=90, help="Seconds to wait for the all-entry suites.")
     args = parser.parse_args()
@@ -274,7 +274,7 @@ def main() -> None:
     server_port = server.server_address[1]
     devtools_port = free_port()
     base_url = f"http://127.0.0.1:{server_port}/"
-    smoke_url = f"{base_url}?atlas-smoke=1&style-smoke=1#styles"
+    smoke_url = f"{base_url}?atlas-smoke=1&style-smoke=1&product-smoke=1#styles"
 
     with tempfile.TemporaryDirectory(prefix="web-design-museum-chrome-", ignore_cleanup_errors=True) as profile:
         process = subprocess.Popen(
@@ -313,20 +313,23 @@ def main() -> None:
             wait_for(client, "document.readyState === 'complete'", timeout=30)
             wait_for(
                 client,
-                "Boolean(window.__componentAtlasSmokeReport && window.__styleSalonSmokeReport)",
+                "Boolean(window.__componentAtlasSmokeReport && window.__styleSalonSmokeReport && window.__productDirectionsSmokeReport)",
                 timeout=args.timeout,
             )
             component_report = client.evaluate("window.__componentAtlasSmokeReport")
             style_report = client.evaluate("window.__styleSalonSmokeReport")
+            product_report = client.evaluate("window.__productDirectionsSmokeReport")
             desktop = client.evaluate(
                 """(() => {
-                  const styleList=document.querySelector('#styleList'),componentGrid=document.querySelector('#componentGrid');
+                  const styleList=document.querySelector('#styleList'),componentGrid=document.querySelector('#componentGrid'),productGrid=document.querySelector('#productGrid');
                   return {
                     viewport:[innerWidth,innerHeight],
                     styleCards:document.querySelectorAll('.style-card').length,
                     componentCards:document.querySelectorAll('.component-card').length,
+                    productCards:document.querySelectorAll('.product-card').length,
                     styleColumns:getComputedStyle(styleList).gridTemplateColumns.split(' ').filter(Boolean).length,
                     componentColumns:getComputedStyle(componentGrid).gridTemplateColumns.split(' ').filter(Boolean).length,
+                    productColumns:getComputedStyle(productGrid).gridTemplateColumns.split(' ').filter(Boolean).length,
                     horizontalOverflow:Math.max(0,document.documentElement.scrollWidth-innerWidth),
                     drawerOpen:document.querySelector('#drawer').classList.contains('open')
                   };
@@ -367,7 +370,7 @@ def main() -> None:
             client.command("Page.navigate", {"url": mobile_url})
             wait_for(
                 client,
-                "location.search === '?mobile-test=1' && document.readyState === 'complete' && document.querySelectorAll('.style-card').length === 84",
+                "location.search === '?mobile-test=1' && document.readyState === 'complete' && document.querySelectorAll('.style-card').length === 84 && document.querySelectorAll('.product-card').length === 192",
                 timeout=30,
             )
             wait_for(client, "matchMedia('(prefers-reduced-motion: reduce)').matches", timeout=30)
@@ -392,7 +395,9 @@ def main() -> None:
                   viewport:[innerWidth,innerHeight],
                   styleCards:document.querySelectorAll('.style-card').length,
                   componentCards:document.querySelectorAll('.component-card').length,
+                  productCards:document.querySelectorAll('.product-card').length,
                   styleColumns:getComputedStyle(document.querySelector('#styleList')).gridTemplateColumns.split(' ').filter(Boolean).length,
+                  productColumns:getComputedStyle(document.querySelector('#productGrid')).gridTemplateColumns.split(' ').filter(Boolean).length,
                   horizontalOverflow:Math.max(0,document.documentElement.scrollWidth-innerWidth),
                   openedStyleId:document.querySelector('#drawerBody .style-inspector')?.dataset.styleSourceId || null
                 }))()"""
@@ -413,6 +418,34 @@ def main() -> None:
             touch(client, close_rect["x"], close_rect["y"])
             wait_for(client, "!document.querySelector('#drawer').classList.contains('open')")
             mobile["touchClosed"] = True
+            client.evaluate(
+                """(() => {
+                  const card=document.querySelector('.product-card[data-product-id="product-192"]');
+                  card.scrollIntoView({block:'center'});
+                  return true;
+                })()"""
+            )
+            time.sleep(.1)
+            product_rect = client.evaluate(
+                """(() => {
+                  const rect=document.querySelector('.product-card[data-product-id="product-192"]').getBoundingClientRect();
+                  return {x:rect.left+rect.width/2,y:rect.top+Math.min(rect.height/2,170)};
+                })()"""
+            )
+            touch(client, product_rect["x"], product_rect["y"])
+            wait_for(client, "document.querySelector('#drawer').classList.contains('open')")
+            mobile["openedProductId"] = client.evaluate(
+                "document.querySelector('#drawerBody .product-inspector')?.dataset.productSourceId || null"
+            )
+            close_rect = client.evaluate(
+                """(() => {
+                  const rect=document.querySelector('[data-close][aria-label="Close detail"]').getBoundingClientRect();
+                  return {x:rect.left+rect.width/2,y:rect.top+rect.height/2};
+                })()"""
+            )
+            touch(client, close_rect["x"], close_rect["y"])
+            wait_for(client, "!document.querySelector('#drawer').classList.contains('open')")
+            mobile["productTouchClosed"] = True
 
             console_errors = list(dict.fromkeys(error for error in client.console_errors if error))
             completed_at = datetime.now(timezone.utc).isoformat()
@@ -437,19 +470,31 @@ def main() -> None:
                 and style_report.get("duplicateDomFingerprints") == []
                 and len(style_report.get("entries", [])) == 84
             )
+            product_passed = (
+                product_report.get("passed") is True
+                and product_report.get("total") == 192
+                and product_report.get("passes") == 192
+                and product_report.get("failures") == []
+                and product_report.get("duplicateDomFingerprints") == []
+                and len(product_report.get("entries", [])) == 192
+            )
             matrix_passed = (
                 desktop["styleCards"] == 84
                 and desktop["componentCards"] == 166
+                and desktop["productCards"] == 192
                 and desktop["horizontalOverflow"] == 0
                 and desktop["drawerOpen"] is False
                 and keyboard["focusedStyleId"] is not None
                 and keyboard["focusedStyleId"] == keyboard["openedStyleId"]
                 and mobile["styleCards"] == 84
                 and mobile["componentCards"] == 166
+                and mobile["productCards"] == 192
                 and mobile["styleColumns"] == 1
                 and mobile["horizontalOverflow"] == 0
                 and mobile["openedStyleId"] == "style-080"
+                and mobile["openedProductId"] == "product-192"
                 and mobile["touchClosed"] is True
+                and mobile["productTouchClosed"] is True
                 and reduced_motion["rootClass"] == "motion-off"
                 and reduced_motion["continuousAnimationPlayState"] == "paused"
                 and reduced_motion["mediaQuery"] is True
@@ -471,8 +516,16 @@ def main() -> None:
                 "matrix": matrix,
                 "consoleErrorMessages": console_errors,
             })
+            product_report.update({
+                "passed": product_passed and matrix_passed,
+                "htmlSha256": html_sha256,
+                "url": smoke_url,
+                "completedAt": completed_at,
+                "matrix": matrix,
+                "consoleErrorMessages": console_errors,
+            })
             browser_report = {
-                "passed": component_report["passed"] and style_report["passed"],
+                "passed": component_report["passed"] and style_report["passed"] and product_report["passed"],
                 "htmlSha256": html_sha256,
                 "url": smoke_url,
                 "completedAt": completed_at,
@@ -487,12 +540,19 @@ def main() -> None:
                     "failures": style_report.get("failures"),
                     "duplicateDomFingerprints": style_report.get("duplicateDomFingerprints"),
                 },
+                "productSuite": {
+                    "total": product_report.get("total"),
+                    "passes": product_report.get("passes"),
+                    "failures": product_report.get("failures"),
+                    "duplicateDomFingerprints": product_report.get("duplicateDomFingerprints"),
+                },
                 "matrix": matrix,
                 "consoleErrorMessages": console_errors,
             }
             reports = {
                 OUTPUT_DIR / "component-smoke-report.json": component_report,
                 OUTPUT_DIR / "style-smoke-report.json": style_report,
+                OUTPUT_DIR / "product-smoke-report.json": product_report,
                 OUTPUT_DIR / "browser-smoke-report.json": browser_report,
             }
             for path, report in reports.items():
