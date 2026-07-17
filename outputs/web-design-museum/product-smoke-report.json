@@ -2701,9 +2701,9 @@
       "domFingerprint": "<div class=\"product-screen product-specimen\" data-product-id=\"product-192\" data-product-source-no=\"192\" data-product-renderer=\"product-render-192-ticketing-box-office\" data-product-composition=\"commerce-map-high-row-192\" data-product-marker=\"pd-192-commerce-map\" data-product-fingerprint=\"ticketing-box-office__commerce__map__high__vibrant-and-block-based-motion-driven__event-grid-seat-map\" data-product-lens=\"commerce\" data-product-surface=\"map\" data-product-density=\"high\" data-product-mode=\"smoke\" style=\"\"><div class=\"product-canvas\"><span class=\"pd-top\"><i class=\"pd-brand\"></i><b>Ticketing / Box Office</b><em>192</em></span><span class=\"pd-rail\"><i data-active=\"true\">Ticketing</i><i data-active=\"false\">Box</i><i data-active=\"false\">Office</i></span><span class=\"pd-map\"><i class=\"pd-route\"></i><i class=\"pd-pin a\"></i><i class=\"pd-pin b\"></i><i class=\"pd-pin c\"></i></span><span class=\"pd-panel pd-list\"><i><b>Ticketing</b><em></em></i><i><b>Box</b><em></em></i><i><b>Office</b><em></em></i></span><span class=\"pd-status\"><i></i><b>map</b><b>high</b></span></div><span class=\"product-source-badge\">192 / 192</span></div>"
     }
   ],
-  "htmlSha256": "47bc42c78540a9e9287bddc529cc3c215666c48189564712a17dda87050cc37f",
-  "url": "http://127.0.0.1:51426/?atlas-smoke=1&style-smoke=1&product-smoke=1#styles",
-  "completedAt": "2026-07-17T15:59:21.204870+00:00",
+  "htmlSha256": "63351eb5841c18b89e065dd7a4d3175a3c8118faa855882a6b95e67182265c78",
+  "url": "http://127.0.0.1:63749/?atlas-smoke=1&style-smoke=1&product-smoke=1&vdl-smoke=1#styles",
+  "completedAt": "2026-07-17T17:25:55.339636+00:00",
   "matrix": {
     "desktop": {
       "viewport": [
@@ -2713,9 +2713,17 @@
       "styleCards": 84,
       "componentCards": 166,
       "productCards": 192,
+      "chartCards": 25,
+      "iconCards": 105,
+      "knowledgeTiles": 1555,
+      "stackCards": 22,
       "styleColumns": 2,
       "componentColumns": 4,
       "productColumns": 3,
+      "chartColumns": 5,
+      "iconColumns": 15,
+      "knowledgeColumns": 36,
+      "stackColumns": 4,
       "horizontalOverflow": 0,
       "drawerOpen": false
     },
@@ -2727,8 +2735,15 @@
       "styleCards": 84,
       "componentCards": 166,
       "productCards": 192,
+      "chartCards": 25,
+      "iconCards": 105,
+      "knowledgeTiles": 1555,
+      "stackCards": 22,
       "styleColumns": 1,
       "productColumns": 3,
+      "chartColumns": 1,
+      "iconColumns": 5,
+      "stackColumns": 1,
       "horizontalOverflow": 0,
       "openedStyleId": "style-080",
       "touchClosed": true,

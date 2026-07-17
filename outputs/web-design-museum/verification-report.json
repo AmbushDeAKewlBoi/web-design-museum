@@ -1,8 +1,8 @@
 {
   "passed": true,
   "museum": "outputs/web-design-museum/index.html",
-  "museumBytes": 9723897,
-  "museumSha256": "47bc42c78540a9e9287bddc529cc3c215666c48189564712a17dda87050cc37f",
+  "museumBytes": 9754030,
+  "museumSha256": "63351eb5841c18b89e065dd7a4d3175a3c8118faa855882a6b95e67182265c78",
   "vaultFiles": 324,
   "embeddedFiles": 324,
   "checks": [
@@ -230,6 +230,52 @@
       }
     },
     {
+      "name": "Visual Decision Lab preserves 25 chart choices, 105 icons, knowledge tiles, and 22 stack surfaces",
+      "passed": true,
+      "details": {
+        "charts": 25,
+        "icons": 105,
+        "knowledgeTiles": 1555,
+        "stacks": 22,
+        "rendererPresent": true
+      }
+    },
+    {
+      "name": "Every Visual Decision Lab chart and icon exposes complete source metadata fields",
+      "passed": true,
+      "details": {
+        "chartFieldCount": 14,
+        "iconFieldCount": 9,
+        "declaredChartFieldsMatch": true,
+        "declaredIconFieldsMatch": true,
+        "incompleteCharts": [],
+        "incompleteIcons": []
+      }
+    },
+    {
+      "name": "Every Visual Decision Lab icon row resolves to an explicit stroke specimen with no generic fallback",
+      "passed": true,
+      "details": {
+        "missing": [],
+        "orphans": [],
+        "legacyPlusFallbackPresent": false
+      }
+    },
+    {
+      "name": "Current generated HTML has a passing Visual Decision Lab browser smoke report",
+      "passed": true,
+      "details": {
+        "report": "outputs/web-design-museum/visual-lab-smoke-report.json",
+        "expectedHtmlSha256": "63351eb5841c18b89e065dd7a4d3175a3c8118faa855882a6b95e67182265c78",
+        "reportedHtmlSha256": "63351eb5841c18b89e065dd7a4d3175a3c8118faa855882a6b95e67182265c78",
+        "charts": 25,
+        "icons": 105,
+        "knowledge": 1555,
+        "stacks": 22,
+        "failures": []
+      }
+    },
+    {
       "name": "Generated museum JavaScript parses",
       "passed": true,
       "details": ""
@@ -239,8 +285,8 @@
       "passed": true,
       "details": {
         "report": "outputs/web-design-museum/component-smoke-report.json",
-        "expectedHtmlSha256": "47bc42c78540a9e9287bddc529cc3c215666c48189564712a17dda87050cc37f",
-        "reportedHtmlSha256": "47bc42c78540a9e9287bddc529cc3c215666c48189564712a17dda87050cc37f",
+        "expectedHtmlSha256": "63351eb5841c18b89e065dd7a4d3175a3c8118faa855882a6b95e67182265c78",
+        "reportedHtmlSha256": "63351eb5841c18b89e065dd7a4d3175a3c8118faa855882a6b95e67182265c78",
         "total": 166,
         "passes": 166,
         "failures": []
@@ -251,8 +297,8 @@
       "passed": true,
       "details": {
         "report": "outputs/web-design-museum/style-smoke-report.json",
-        "expectedHtmlSha256": "47bc42c78540a9e9287bddc529cc3c215666c48189564712a17dda87050cc37f",
-        "reportedHtmlSha256": "47bc42c78540a9e9287bddc529cc3c215666c48189564712a17dda87050cc37f",
+        "expectedHtmlSha256": "63351eb5841c18b89e065dd7a4d3175a3c8118faa855882a6b95e67182265c78",
+        "reportedHtmlSha256": "63351eb5841c18b89e065dd7a4d3175a3c8118faa855882a6b95e67182265c78",
         "total": 84,
         "passes": 84,
         "failures": [],
@@ -264,8 +310,8 @@
       "passed": true,
       "details": {
         "report": "outputs/web-design-museum/product-smoke-report.json",
-        "expectedHtmlSha256": "47bc42c78540a9e9287bddc529cc3c215666c48189564712a17dda87050cc37f",
-        "reportedHtmlSha256": "47bc42c78540a9e9287bddc529cc3c215666c48189564712a17dda87050cc37f",
+        "expectedHtmlSha256": "63351eb5841c18b89e065dd7a4d3175a3c8118faa855882a6b95e67182265c78",
+        "reportedHtmlSha256": "63351eb5841c18b89e065dd7a4d3175a3c8118faa855882a6b95e67182265c78",
         "total": 192,
         "passes": 192,
         "failures": [],

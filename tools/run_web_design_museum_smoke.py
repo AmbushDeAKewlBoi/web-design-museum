@@ -254,7 +254,7 @@ def wait_for(client: DevToolsSocket, expression: str, timeout: float = 30) -> ob
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run the Web Design Museum component, style, and product browser smoke suites.")
+    parser = argparse.ArgumentParser(description="Run the Web Design Museum component, style, product, and Visual Decision Lab browser smoke suites.")
     parser.add_argument("--chrome", help="Path to Chrome or Edge.")
     parser.add_argument("--timeout", type=float, default=90, help="Seconds to wait for the all-entry suites.")
     args = parser.parse_args()
@@ -274,7 +274,7 @@ def main() -> None:
     server_port = server.server_address[1]
     devtools_port = free_port()
     base_url = f"http://127.0.0.1:{server_port}/"
-    smoke_url = f"{base_url}?atlas-smoke=1&style-smoke=1&product-smoke=1#styles"
+    smoke_url = f"{base_url}?atlas-smoke=1&style-smoke=1&product-smoke=1&vdl-smoke=1#styles"
 
     with tempfile.TemporaryDirectory(prefix="web-design-museum-chrome-", ignore_cleanup_errors=True) as profile:
         process = subprocess.Popen(
@@ -313,23 +313,32 @@ def main() -> None:
             wait_for(client, "document.readyState === 'complete'", timeout=30)
             wait_for(
                 client,
-                "Boolean(window.__componentAtlasSmokeReport && window.__styleSalonSmokeReport && window.__productDirectionsSmokeReport)",
+                "Boolean(window.__componentAtlasSmokeReport && window.__styleSalonSmokeReport && window.__productDirectionsSmokeReport && window.__visualDecisionLabSmokeReport)",
                 timeout=args.timeout,
             )
             component_report = client.evaluate("window.__componentAtlasSmokeReport")
             style_report = client.evaluate("window.__styleSalonSmokeReport")
             product_report = client.evaluate("window.__productDirectionsSmokeReport")
+            visual_lab_report = client.evaluate("window.__visualDecisionLabSmokeReport")
             desktop = client.evaluate(
                 """(() => {
-                  const styleList=document.querySelector('#styleList'),componentGrid=document.querySelector('#componentGrid'),productGrid=document.querySelector('#productGrid');
+                  const styleList=document.querySelector('#styleList'),componentGrid=document.querySelector('#componentGrid'),productGrid=document.querySelector('#productGrid'),chartGallery=document.querySelector('#chartGallery'),iconGallery=document.querySelector('#iconGallery'),knowledgeWall=document.querySelector('#knowledgeWall'),stackCloud=document.querySelector('#stackCloud');
                   return {
                     viewport:[innerWidth,innerHeight],
                     styleCards:document.querySelectorAll('.style-card').length,
                     componentCards:document.querySelectorAll('.component-card').length,
                     productCards:document.querySelectorAll('.product-card').length,
+                    chartCards:document.querySelectorAll('.chart-card').length,
+                    iconCards:document.querySelectorAll('.icon-card').length,
+                    knowledgeTiles:document.querySelectorAll('.knowledge-tile').length,
+                    stackCards:document.querySelectorAll('.stack-chip').length,
                     styleColumns:getComputedStyle(styleList).gridTemplateColumns.split(' ').filter(Boolean).length,
                     componentColumns:getComputedStyle(componentGrid).gridTemplateColumns.split(' ').filter(Boolean).length,
                     productColumns:getComputedStyle(productGrid).gridTemplateColumns.split(' ').filter(Boolean).length,
+                    chartColumns:getComputedStyle(chartGallery).gridTemplateColumns.split(' ').filter(Boolean).length,
+                    iconColumns:getComputedStyle(iconGallery).gridTemplateColumns.split(' ').filter(Boolean).length,
+                    knowledgeColumns:getComputedStyle(knowledgeWall).gridTemplateColumns.split(' ').filter(Boolean).length,
+                    stackColumns:getComputedStyle(stackCloud).gridTemplateColumns.split(' ').filter(Boolean).length,
                     horizontalOverflow:Math.max(0,document.documentElement.scrollWidth-innerWidth),
                     drawerOpen:document.querySelector('#drawer').classList.contains('open')
                   };
@@ -370,7 +379,7 @@ def main() -> None:
             client.command("Page.navigate", {"url": mobile_url})
             wait_for(
                 client,
-                "location.search === '?mobile-test=1' && document.readyState === 'complete' && document.querySelectorAll('.style-card').length === 84 && document.querySelectorAll('.product-card').length === 192",
+                "location.search === '?mobile-test=1' && document.readyState === 'complete' && document.querySelectorAll('.style-card').length === 84 && document.querySelectorAll('.product-card').length === 192 && document.querySelectorAll('.chart-card').length === 25 && document.querySelectorAll('.icon-card').length === 105",
                 timeout=30,
             )
             wait_for(client, "matchMedia('(prefers-reduced-motion: reduce)').matches", timeout=30)
@@ -396,8 +405,15 @@ def main() -> None:
                   styleCards:document.querySelectorAll('.style-card').length,
                   componentCards:document.querySelectorAll('.component-card').length,
                   productCards:document.querySelectorAll('.product-card').length,
+                  chartCards:document.querySelectorAll('.chart-card').length,
+                  iconCards:document.querySelectorAll('.icon-card').length,
+                  knowledgeTiles:document.querySelectorAll('.knowledge-tile').length,
+                  stackCards:document.querySelectorAll('.stack-chip').length,
                   styleColumns:getComputedStyle(document.querySelector('#styleList')).gridTemplateColumns.split(' ').filter(Boolean).length,
                   productColumns:getComputedStyle(document.querySelector('#productGrid')).gridTemplateColumns.split(' ').filter(Boolean).length,
+                  chartColumns:getComputedStyle(document.querySelector('#chartGallery')).gridTemplateColumns.split(' ').filter(Boolean).length,
+                  iconColumns:getComputedStyle(document.querySelector('#iconGallery')).gridTemplateColumns.split(' ').filter(Boolean).length,
+                  stackColumns:getComputedStyle(document.querySelector('#stackCloud')).gridTemplateColumns.split(' ').filter(Boolean).length,
                   horizontalOverflow:Math.max(0,document.documentElement.scrollWidth-innerWidth),
                   openedStyleId:document.querySelector('#drawerBody .style-inspector')?.dataset.styleSourceId || null
                 }))()"""
@@ -478,10 +494,22 @@ def main() -> None:
                 and product_report.get("duplicateDomFingerprints") == []
                 and len(product_report.get("entries", [])) == 192
             )
+            visual_lab_passed = (
+                visual_lab_report.get("passed") is True
+                and visual_lab_report.get("charts") == 25
+                and visual_lab_report.get("icons") == 105
+                and visual_lab_report.get("knowledge", 0) > 0
+                and visual_lab_report.get("stacks") == 22
+                and visual_lab_report.get("failures") == []
+            )
             matrix_passed = (
                 desktop["styleCards"] == 84
                 and desktop["componentCards"] == 166
                 and desktop["productCards"] == 192
+                and desktop["chartCards"] == 25
+                and desktop["iconCards"] == 105
+                and desktop["knowledgeTiles"] == visual_lab_report.get("knowledge")
+                and desktop["stackCards"] == 22
                 and desktop["horizontalOverflow"] == 0
                 and desktop["drawerOpen"] is False
                 and keyboard["focusedStyleId"] is not None
@@ -489,7 +517,12 @@ def main() -> None:
                 and mobile["styleCards"] == 84
                 and mobile["componentCards"] == 166
                 and mobile["productCards"] == 192
+                and mobile["chartCards"] == 25
+                and mobile["iconCards"] == 105
+                and mobile["knowledgeTiles"] == visual_lab_report.get("knowledge")
+                and mobile["stackCards"] == 22
                 and mobile["styleColumns"] == 1
+                and mobile["chartColumns"] == 1
                 and mobile["horizontalOverflow"] == 0
                 and mobile["openedStyleId"] == "style-080"
                 and mobile["openedProductId"] == "product-192"
@@ -524,8 +557,16 @@ def main() -> None:
                 "matrix": matrix,
                 "consoleErrorMessages": console_errors,
             })
+            visual_lab_report.update({
+                "passed": visual_lab_passed and matrix_passed,
+                "htmlSha256": html_sha256,
+                "url": smoke_url,
+                "completedAt": completed_at,
+                "matrix": matrix,
+                "consoleErrorMessages": console_errors,
+            })
             browser_report = {
-                "passed": component_report["passed"] and style_report["passed"] and product_report["passed"],
+                "passed": component_report["passed"] and style_report["passed"] and product_report["passed"] and visual_lab_report["passed"],
                 "htmlSha256": html_sha256,
                 "url": smoke_url,
                 "completedAt": completed_at,
@@ -546,6 +587,13 @@ def main() -> None:
                     "failures": product_report.get("failures"),
                     "duplicateDomFingerprints": product_report.get("duplicateDomFingerprints"),
                 },
+                "visualDecisionLabSuite": {
+                    "charts": visual_lab_report.get("charts"),
+                    "icons": visual_lab_report.get("icons"),
+                    "knowledge": visual_lab_report.get("knowledge"),
+                    "stacks": visual_lab_report.get("stacks"),
+                    "failures": visual_lab_report.get("failures"),
+                },
                 "matrix": matrix,
                 "consoleErrorMessages": console_errors,
             }
@@ -553,6 +601,7 @@ def main() -> None:
                 OUTPUT_DIR / "component-smoke-report.json": component_report,
                 OUTPUT_DIR / "style-smoke-report.json": style_report,
                 OUTPUT_DIR / "product-smoke-report.json": product_report,
+                OUTPUT_DIR / "visual-lab-smoke-report.json": visual_lab_report,
                 OUTPUT_DIR / "browser-smoke-report.json": browser_report,
             }
             for path, report in reports.items():

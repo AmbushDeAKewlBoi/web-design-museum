@@ -512,8 +512,74 @@ def main() -> None:
         and len({entry.get("signature") for entry in product_smoke_entries}) == 192
         and len({entry.get("domFingerprint") for entry in product_smoke_entries}) == 192
     )
+    chart_rows = payload["datasets"].get("charts.csv", [])
+    icon_rows = payload["datasets"].get("icons.csv", [])
+    stack_dataset_names = sorted(name for name in payload["datasets"] if name.startswith("stacks/"))
     dedicated_dataset_names = {"styles.csv", "colors.csv", "typography.csv", "products.csv", "landing.csv", "charts.csv", "icons.csv", "motion.csv", "google-fonts.csv"}
     knowledge_tile_count = sum(len(rows) for name, rows in payload["datasets"].items() if name not in dedicated_dataset_names)
+    source_chart_fields = list(chart_rows[0]) if chart_rows else []
+    source_icon_fields = list(icon_rows[0]) if icon_rows else []
+    visual_lab_static_renderer = all(
+        marker in html
+        for marker in (
+            "const VDL_SOURCE_PATHS=Object.freeze",
+            "const VDL_CHART_SOURCE_FIELDS=Object.freeze",
+            "const VDL_ICON_SOURCE_FIELDS=Object.freeze",
+            "const VDL_CHART_RENDERERS=Object.freeze",
+            "const ICON_PATHS=Object.freeze",
+            "function openChartSpecimen",
+            "function openIconSpecimen",
+            "function runVisualDecisionLabSmoke",
+            "window.runVisualDecisionLabSmoke=runVisualDecisionLabSmoke",
+            "data-vdl-chart-specimen",
+            "data-vdl-icon-specimen",
+            "data-source-path=",
+            "Complete source metadata",
+            "Practical usage guidance",
+            "UI UX Pro Max/Chart Selection.md",
+            "UI UX Pro Max/Icon Catalog.md",
+            "UI UX Pro Max/UX Guidelines.md",
+            "UI UX Pro Max/Application Interface Guidelines.md",
+            "UI UX Pro Max/Stack Guidance Index.md",
+            "Foundations/Accessible Motion.md",
+            "throw new Error('Unregistered Visual Decision Lab chart: '+i)",
+            "throw new Error('Unregistered Visual Decision Lab icon: '+name)",
+        )
+    )
+    declared_chart_fields_match = (
+        f"const VDL_CHART_SOURCE_FIELDS=Object.freeze({json.dumps(source_chart_fields, separators=(',', ':'))})" in html
+    )
+    declared_icon_fields_match = (
+        f"const VDL_ICON_SOURCE_FIELDS=Object.freeze({json.dumps(source_icon_fields, separators=(',', ':'))})" in html
+    )
+    icon_registry_entries = set(re.findall(r'^\s+"([^"]+)":\'<', html, flags=re.MULTILINE))
+    icon_source_names = {row.get("Icon Name", "") for row in icon_rows}
+    missing_icon_registry_entries = sorted(icon_source_names - icon_registry_entries)
+    orphaned_icon_registry_entries = sorted(icon_registry_entries - icon_source_names)
+    incomplete_chart_rows = sorted(
+        f"chart-{index + 1:03d}"
+        for index, row in enumerate(chart_rows)
+        if set(row) != set(source_chart_fields) or any(not str(row[field]).strip() for field in source_chart_fields)
+    )
+    incomplete_icon_rows = sorted(
+        f"icon-{index + 1:03d}"
+        for index, row in enumerate(icon_rows)
+        if set(row) != set(source_icon_fields) or any(not str(row[field]).strip() for field in source_icon_fields)
+    )
+    visual_smoke_report_path = OUTPUT_REPORT.with_name("visual-lab-smoke-report.json")
+    try:
+        visual_smoke_report = json.loads(visual_smoke_report_path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        visual_smoke_report = {}
+    current_visual_smoke = (
+        visual_smoke_report.get("passed") is True
+        and visual_smoke_report.get("charts") == len(chart_rows) == 25
+        and visual_smoke_report.get("icons") == len(icon_rows) == 105
+        and visual_smoke_report.get("knowledge") == knowledge_tile_count
+        and visual_smoke_report.get("stacks") == len(stack_dataset_names) == 22
+        and visual_smoke_report.get("failures") == []
+        and visual_smoke_report.get("htmlSha256") == html_sha256
+    )
     visual_catalogs = {
         "AnimMaster family stages": (len(payload["families"]), "motionGrid", "DATA.families.map"),
         "UI motion recipe stages": (len(payload["datasets"].get("motion.csv", [])), "recipeGrid", "recipes.map"),
@@ -750,6 +816,64 @@ def main() -> None:
                 "cardBinding": "button.dataset.productId" in html,
                 "detailBinding": 'data-product-source-id="' in html,
                 "fingerprintBinding": 'data-product-fingerprint="' in html,
+            },
+        ),
+        check(
+            "Visual Decision Lab preserves 25 chart choices, 105 icons, knowledge tiles, and 22 stack surfaces",
+            len(chart_rows) == 25
+            and len(icon_rows) == 105
+            and knowledge_tile_count > 0
+            and len(stack_dataset_names) == 22
+            and visual_lab_static_renderer,
+            {
+                "charts": len(chart_rows),
+                "icons": len(icon_rows),
+                "knowledgeTiles": knowledge_tile_count,
+                "stacks": len(stack_dataset_names),
+                "rendererPresent": visual_lab_static_renderer,
+            },
+        ),
+        check(
+            "Every Visual Decision Lab chart and icon exposes complete source metadata fields",
+            declared_chart_fields_match
+            and declared_icon_fields_match
+            and not incomplete_chart_rows
+            and not incomplete_icon_rows
+            and "VDL_CHART_SOURCE_FIELDS" in html
+            and "VDL_ICON_SOURCE_FIELDS" in html,
+            {
+                "chartFieldCount": len(source_chart_fields),
+                "iconFieldCount": len(source_icon_fields),
+                "declaredChartFieldsMatch": declared_chart_fields_match,
+                "declaredIconFieldsMatch": declared_icon_fields_match,
+                "incompleteCharts": incomplete_chart_rows,
+                "incompleteIcons": incomplete_icon_rows,
+            },
+        ),
+        check(
+            "Every Visual Decision Lab icon row resolves to an explicit stroke specimen with no generic fallback",
+            not missing_icon_registry_entries
+            and not orphaned_icon_registry_entries
+            and "let body='<path d=\"M6 12h12M12 6v12\"/>'" not in html
+            and "function iconSVG(name){const body=ICON_PATHS[name];if(!body)throw" in html,
+            {
+                "missing": missing_icon_registry_entries,
+                "orphans": orphaned_icon_registry_entries,
+                "legacyPlusFallbackPresent": "let body='<path d=\"M6 12h12M12 6v12\"/>'" in html,
+            },
+        ),
+        check(
+            "Current generated HTML has a passing Visual Decision Lab browser smoke report",
+            current_visual_smoke,
+            {
+                "report": visual_smoke_report_path.relative_to(WORKSPACE).as_posix(),
+                "expectedHtmlSha256": html_sha256,
+                "reportedHtmlSha256": visual_smoke_report.get("htmlSha256"),
+                "charts": visual_smoke_report.get("charts"),
+                "icons": visual_smoke_report.get("icons"),
+                "knowledge": visual_smoke_report.get("knowledge"),
+                "stacks": visual_smoke_report.get("stacks"),
+                "failures": visual_smoke_report.get("failures"),
             },
         ),
         check(
