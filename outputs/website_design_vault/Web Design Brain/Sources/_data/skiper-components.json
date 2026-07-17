@@ -1,0 +1,3715 @@
+[
+  {
+    "url": "https://skiper-ui.com/v1/skiper1",
+    "slug": "skiper1",
+    "title": "Anime js scrollbar",
+    "description": "The anime.js landing page is cool af so i've recreated that with framer motion. Shows your scroll position with a cool animated bar and floating cards that pop up as you scroll through different sections. Perfect to add to your blogs, portfolios, or any page where you want to show scroll progress in a fun way.",
+    "access": "paid",
+    "collection": "Out of the box",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try scrolling",
+      "While in view Scroll Card Appears",
+      "Try hovering the scroll bar",
+      "Try dragging the scroll handle"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "activeSection",
+        "The active section of the scroll bar"
+      ],
+      [
+        "showScrollCard",
+        "Whether to show the scroll card"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper2",
+    "slug": "skiper2",
+    "title": "Dynamic island",
+    "description": "Interactive Dynamic Island with multiple app states and smooth transitions, built while learning from Animations.dev course by Emil Kowalski. This implementation expands on the original concept with 7 additional custom islands beyond the base tutorial. Features multiple states including idle, ring, timer, record, music, airdrop, and more with smooth bounce transitions.",
+    "access": "paid",
+    "collection": "Out of the box",
+    "dependencies": [
+      "framer-motion",
+      "lucide-react"
+    ],
+    "interaction": [
+      "Try clicking different state buttons",
+      "Try Playing with each Dynamic Island"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper3",
+    "slug": "skiper3",
+    "title": "Apple play button",
+    "description": "Elegant play button with Apple-inspired design and smooth hover animations. Features a dynamic toggle that expands from a circular button to a full-width player interface with smooth spring animations and glassmorphism effects.",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Click the toggle button to expand/collapse"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper4",
+    "slug": "skiper4",
+    "title": "Theme toggle buttons",
+    "description": "Inspired by and adapted from toggles.dev. This implementation is rebuilt in React and Framer Motion, avoiding external toggle packages for seamless theme integration. Use them for implementing dark/light mode switching in your applications with full control over animations and theme state management.",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion",
+      "lucide-react"
+    ],
+    "interaction": [
+      "Animated svg on toogle",
+      "Theme does't change on toogle"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper5",
+    "slug": "skiper5",
+    "title": "Things drag and scroll",
+    "description": "In terms of 3D icons, Things is the best out there, so does their infinite grid and the scroll, so I've attempted to recreate and capture that legendary smoothness and feel.",
+    "access": "paid",
+    "collection": "Out of the box",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Drag to move the grid around",
+      "Scroll to navigate the grid",
+      "Infinite scroll + drag",
+      "While in view items appear"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "imagePathRoot",
+        "Root path for the images folder"
+      ],
+      [
+        "itemCount",
+        "Total number of items to display in the grid"
+      ],
+      [
+        "itemGap",
+        "Gap between grid items in pixels"
+      ],
+      [
+        "columns",
+        "Number of columns in the grid"
+      ],
+      [
+        "itemWidth",
+        "Width of each grid item in pixels"
+      ],
+      [
+        "itemHeight",
+        "Height of each grid item in pixels"
+      ],
+      [
+        "className",
+        "Additional CSS classes for styling"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper6",
+    "slug": "skiper6",
+    "title": "Hover members",
+    "description": "Team member showcase with creative hover Text effects. Inspired by and adapted from opos.buzzworthystudio.com/directors, this component features profile images that reveal team member names with smooth text animations and creative hover interactions.",
+    "access": "paid",
+    "collection": "Crazy Hover",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Hover over team member images",
+      "text animation"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "teamMembers",
+        "Array of team members with name and image"
+      ],
+      [
+        "defaultName",
+        "Default text shown when no member is hovered"
+      ],
+      [
+        "className",
+        "Additional CSS classes"
+      ],
+      [
+        "backgroundColor",
+        "Background color of the section"
+      ],
+      [
+        "textColor",
+        "Text color for default name"
+      ],
+      [
+        "hoverTextColor",
+        "Text color for hovered member names"
+      ],
+      [
+        "cursorColor",
+        "Color of the cursor follower"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper7",
+    "slug": "skiper7",
+    "title": "Nike preloader",
+    "description": "Brand preloader with Nike-inspired design and video background transitions. Inspired by and adapted from afterdarktour.nike.com/ Recreated with framer motion with smooth text animation",
+    "access": "paid",
+    "collection": "preloaders",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Watch the preloader animation sequence",
+      "Smooth text animation on load",
+      "Wait for the preloader animation to complete"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper8",
+    "slug": "skiper8",
+    "title": "Words preloader",
+    "description": "Typography-based preloader with word animations and elegant transitions. Inspired by and adapted from dennissnellenberg.com, this preloader features animated text reveals with curved path animations and smooth transitions between different words in multiple languages.",
+    "access": "paid",
+    "collection": "preloaders",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Watch the word transitions",
+      "Wait for the curved animation to complete"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper9",
+    "slug": "skiper9",
+    "title": "Stairs preloader",
+    "description": "Staircase-style preloader with stepped animations and geometric patterns. Features a unique stair animation that reveals content with stepped timing and smooth transitions, perfect for creating dramatic entrance effects.",
+    "access": "paid",
+    "collection": "preloaders",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Watch the staircase animation",
+      "Wait for the stairs to complete"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper10",
+    "slug": "skiper10",
+    "title": "Double stairs preloader",
+    "description": "Advanced staircase preloader with dual-direction animations and complex timing. Features double staircase animations that move from both top and bottom with synchronized timing and smooth easing functions for a more complex and engaging preloader experience.",
+    "access": "paid",
+    "collection": "preloaders",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Watch the double staircase animation",
+      "Wait for both staircases to complete"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper11",
+    "slug": "skiper11",
+    "title": "Pixel preloader",
+    "description": "Pixel-style preloader with retro animations and granular reveal effects. Features a pixel-based transition system with randomized block animations and smooth text reveals, perfect for creating retro or tech-focused preloader experiences.",
+    "access": "paid",
+    "collection": "preloaders",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Watch the pixel transition animation",
+      "Wait for all pixels to complete"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper12",
+    "slug": "skiper12",
+    "title": "Vercel Liquid simulation",
+    "description": "A stunning liquid simulation effect with WebGL shaders that creates realistic water ripples and distortions. Perfect for creating interactive backgrounds with mouse interaction and smooth animations.",
+    "access": "paid",
+    "collection": "Crazy Hero",
+    "dependencies": [
+      "framer-motion",
+      "three.js"
+    ],
+    "interaction": [
+      "Move mouse to create liquid ripples",
+      "WebGL shader-based liquid simulation"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "imagePath",
+        "Path to the image to display with liquid effect (optional)"
+      ],
+      [
+        "text",
+        "Text to display with liquid effect (optional, if no image provided)"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper13",
+    "slug": "skiper13",
+    "title": "Nike menu",
+    "description": "Nike-inspired navigation menu with expandable full-screen overlay and city tour data display. Features smooth animations, backdrop blur effects, and responsive design inspired by afterdarktour.nike.com",
+    "access": "paid",
+    "collection": "OG NavBars",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Click menu button to expand/collapse navigation",
+      "Responsive design",
+      "Watch smooth height animations and backdrop blur effects"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper14",
+    "slug": "skiper14",
+    "title": "Ascii Simulation",
+    "description": "A stunning ASCII art effect that renders 3D models as text characters in real-time. Features interactive controls, customizable styling, and smooth animations. Perfect for creating retro-style visualizations with mouse interaction.",
+    "access": "paid",
+    "collection": "Crazy Hero",
+    "dependencies": [
+      "framer-motion",
+      "three.js"
+    ],
+    "interaction": [
+      "Drag to rotate the 3D model",
+      "ASCII art rendering with Three.js"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "modelPath",
+        "Path to the 3D model file (.glb format)"
+      ],
+      [
+        "className",
+        "CSS classes for the container"
+      ],
+      [
+        "asciiChars",
+        "Characters used for ASCII rendering"
+      ],
+      [
+        "invert",
+        "Invert the ASCII effect colors"
+      ],
+      [
+        "fontSize",
+        "Font size for ASCII characters"
+      ],
+      [
+        "lineHeight",
+        "Line height for ASCII characters"
+      ],
+      [
+        "modelScale",
+        "Scale factor for the 3D model"
+      ],
+      [
+        "rotationSpeed",
+        "Speed of automatic model rotation"
+      ],
+      [
+        "backgroundColor",
+        "Background color of the ASCII effect"
+      ],
+      [
+        "textColor",
+        "Text color of the ASCII characters"
+      ],
+      [
+        "fontFamily",
+        "Font family for ASCII characters"
+      ],
+      [
+        "enableZoom",
+        "Enable zoom controls"
+      ],
+      [
+        "enablePan",
+        "Enable pan controls"
+      ],
+      [
+        "enableRotate",
+        "Enable rotation controls"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper15",
+    "slug": "skiper15",
+    "title": "Box loading preloader",
+    "description": "Advanced particle system preloader with dynamic motion and interactive elements. Features floating particles that respond to user interaction, creating an immersive loading experience with smooth physics-based animations and customizable particle behaviors.",
+    "access": "paid",
+    "collection": "preloaders",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Watch the preloader animation",
+      "Wait for the preloader to complete"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper16",
+    "slug": "skiper16",
+    "title": "Card stack scroll",
+    "description": "Interactive sticky card stack with smooth scroll-based scaling animations. Features a collection of project cards that scale and transform as users scroll, creating an engaging parallax effect with framer-motion animations and Lenis smooth scrolling.",
+    "access": "free",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to see card scaling animations",
+      "Watch cards transform and scale",
+      "Smooth scrolling"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper17",
+    "slug": "skiper17",
+    "title": "Card stack with gsap and rotate",
+    "description": "Interactive sticky card stack with GSAP-powered scroll animations. Features a collection of cards that scale, rotate, and transform as users scroll, creating an engaging parallax effect with smooth GSAP animations and Lenis smooth scrolling.",
+    "access": "free",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "gsap",
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to see card scaling and rotation animations",
+      "Sticky cards",
+      "Smooth scrolling with Lenis"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "cards",
+        "Array of card objects with id, image, and optional alt text"
+      ],
+      [
+        "className",
+        "CSS classes for the main container"
+      ],
+      [
+        "containerClassName",
+        "CSS classes for the cards wrapper container"
+      ],
+      [
+        "imageClassName",
+        "CSS classes for card images"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper18",
+    "slug": "skiper18",
+    "title": "Image cursor trail",
+    "description": "An interactive mouse trail effect that follows cursor movement with customizable images. Creates a smooth trail of images that appear and disappear as you move your mouse across the screen.",
+    "access": "paid",
+    "collection": "Crazy Hover",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Move mouse to create image trail"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "items",
+        "Array of image paths to use in the trail"
+      ],
+      [
+        "maxNumberOfImages",
+        "Maximum number of images visible in the trail at once"
+      ],
+      [
+        "distance",
+        "Distance threshold for triggering new image (higher = more spread out)"
+      ],
+      [
+        "imgClass",
+        "CSS classes to apply to each image in the trail"
+      ],
+      [
+        "className",
+        "CSS classes to apply to the container"
+      ],
+      [
+        "fadeAnimation",
+        "Enable fade animation for images (auto-removes after 1.5s)"
+      ],
+      [
+        "children",
+        "Additional content to render inside the container"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper19",
+    "slug": "skiper19",
+    "title": "Svg follow scroll",
+    "description": "A scroll-driven stroke animation that follows scroll progress with a beautiful curved path. Features a dynamic SVG path that fills based on scroll position, creating an engaging visual effect that responds to user scrolling.",
+    "access": "free",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to see the stroke animation progress",
+      "Watch the Line path grow as you scroll"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "className",
+        "The class name to apply to the SVG element"
+      ],
+      [
+        "scrollYProgress",
+        "The scrollYProgress from useScroll"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper20",
+    "slug": "skiper20",
+    "title": "UniSwap Country Dialog",
+    "description": "A modern country selector dialog with real-time search functionality. Features a clean, modern UI with flag display, search capabilities, and seamless integration with React Query for efficient data fetching and caching.",
+    "access": "paid",
+    "collection": "Web3 Unlocked",
+    "dependencies": [
+      "framer-motion",
+      "@tanstack/react-query",
+      "lucide-react"
+    ],
+    "interaction": [
+      "Click to open country selector",
+      "Search countries by name or code"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "isOpen",
+        "Controls dialog open/close state"
+      ],
+      [
+        "onClose",
+        "Callback when dialog should close"
+      ],
+      [
+        "onSelectCountry",
+        "Callback when country is selected"
+      ],
+      [
+        "selectedCountry",
+        "Currently selected country or null"
+      ]
+    ],
+    "commands": [
+      "npx shadcn-ui@latest add dialog"
+    ]
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper21",
+    "slug": "skiper21",
+    "title": "Family wallet",
+    "description": "Comprehensive authentication interface with multiple sign-in methods including email, phone, passkey, and wallet connections. Features smooth drawer animations, OTP verification, social login options, and dynamic view transitions with framer-motion.",
+    "access": "paid",
+    "collection": "Web3 Unlocked",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Click to open sign in drawer",
+      "Try different authentication methods",
+      "Observe smooth view transitions",
+      "Test OTP input and wallet connections"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "none",
+        "Self Contained Component"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper22",
+    "slug": "skiper22",
+    "title": "Aave token swap",
+    "description": "Interactive cryptocurrency exchange interface with animated number inputs and value calculations. Features smooth micro-interactions, balance validation, and dynamic USD conversion display with framer-motion animations.",
+    "access": "paid",
+    "collection": "Web3 Unlocked",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try adding a number",
+      "Observe the value animation",
+      "Observe the layout effects",
+      "Try clicking the Max button",
+      "Try clicking the Clear button"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "none",
+        "Self Contained Component"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper23",
+    "slug": "skiper23",
+    "title": "Minimal Card Expand",
+    "description": "Interactive wallet interface with expandable cards featuring smooth layout animations and micro-interactions. Includes dynamic card resizing, outside click detection, and animated transitions with framer-motion.",
+    "access": "paid",
+    "collection": "Web3 Unlocked",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Click on menu icon to expand card",
+      "Click outside to collapse expanded card",
+      "Observe the smooth layout animations"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "none",
+        "Self Contained Component"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper24",
+    "slug": "skiper24",
+    "title": "Tik tik color list",
+    "description": "Interactive archive scroll animation with dynamic background color transitions and draggable preview images. Features infinite scroll, GSAP animations, and sound effects for an immersive browsing experience.",
+    "access": "paid",
+    "collection": "Out of the box",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try Scrolling and see the animation",
+      "Keep scrolling infinitely",
+      "Drag the preview image to reposition"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "projects",
+        "Array of project objects to display"
+      ],
+      [
+        "className",
+        "Optional CSS class name for styling"
+      ],
+      [
+        "showPreview",
+        "Whether to show the preview image"
+      ],
+      [
+        "previewSize",
+        "Size of the preview image"
+      ],
+      [
+        "enableSound",
+        "Whether to enable sound effects on interactions"
+      ],
+      [
+        "infiniteScroll",
+        "Whether to enable infinite scrolling"
+      ],
+      [
+        "scrollThreshold",
+        "Threshold for triggering infinite scroll (in pixels)"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper25",
+    "slug": "skiper25",
+    "title": "Music toggle btn",
+    "description": "Interactive music player with animated waveform visualization. Features a clickable button that plays/pauses audio with real-time animated bars that respond to the music state. Perfect for creating engaging audio controls with smooth spring animations.",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Click to play/pause music",
+      "Watch the animated waveform bars"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "none",
+        "Self Contained Component"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper26",
+    "slug": "skiper26",
+    "title": "Theme toggle btn",
+    "description": "Advanced theme toggle component with View Transition API animations. Features multiple animation variants including circle, circle-blur, bottom-up, and GIF-based transitions.",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "variant",
+        "circle, circle-blur, rectangle, gif, polygon,"
+      ],
+      [
+        "blur",
+        "background blur while transition"
+      ],
+      [
+        "start",
+        "top-left, top-right, bottom-left, bottom-right, center"
+      ],
+      [
+        "gifUrl",
+        "Custom GIF URL for gif variant"
+      ]
+    ],
+    "commands": [
+      "npm install next",
+      "npm install next-themes"
+    ]
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper27",
+    "slug": "skiper27",
+    "title": "Rolling text",
+    "description": "Rolling text animation with staggered timing and delay effects from center to edges, triggered by scroll",
+    "access": "paid",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to trigger rolling text animations",
+      "Letters roll with staggered timing from center"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "text",
+        "The text to animate with rolling effect"
+      ],
+      [
+        "speed",
+        "Delay between letters (0.05 is good)"
+      ],
+      [
+        "className",
+        "Additional CSS classes for styling"
+      ],
+      [
+        "duration",
+        "Total animation duration (4 is good)"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper28",
+    "slug": "skiper28",
+    "title": "3D perspective text",
+    "description": "A 3D perspective text scroll effect that creates depth and visual interest as users scroll. The text rotates and translates in 3D space, creating an immersive scrolling experience with smooth animations powered by Framer Motion and Lenis.",
+    "access": "free",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion",
+      "three.js"
+    ],
+    "interaction": [
+      "3d Text Animation",
+      "Scroll to see 3D perspective text animation",
+      "Text rotates and translates in 3D space"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "none",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper29",
+    "slug": "skiper29",
+    "title": "Siena parallax",
+    "description": "Cinematic parallax documentary inspired from siena.film showcasing scroll-based image scaling and custom SVG mask effects. Features smooth scroll animations, and a video-like presentation with play button overlay.",
+    "access": "paid",
+    "collection": "Out of the box",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to see parallax image effects",
+      "observe the top image",
+      "Watch image scaling animations",
+      "Custom SVG mask transformations"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "none",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper30",
+    "slug": "skiper30",
+    "title": "Oliver parallax",
+    "description": "A stunning parallax image gallery with smooth scrolling animations. Features multiple columns of images that move at different speeds creating a dynamic depth effect. Perfect for showcasing portfolios or image collections with engaging scroll interactions.",
+    "access": "free",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to see parallax effect",
+      "Smooth image column animations"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "none",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper31",
+    "slug": "skiper31",
+    "title": "Text Scroll animation",
+    "description": "A dynamic scroll-based text and icon animation component featuring three different animation variants. Creates stunning parallax effects with characters and icons that move, rotate, and scale based on scroll position.",
+    "access": "free",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to trigger character animations",
+      "Characters move and transform based on scroll",
+      "3D perspective transformations"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper32",
+    "slug": "skiper32",
+    "title": "Scroll images reveal 001",
+    "description": "A stunning 3D grid gallery with scroll-triggered animations featuring 20 images that rotate, translate, and fade in with unique timing. Each image has randomized animation values creating a dynamic parallax effect.",
+    "access": "paid",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to trigger 3D image animations",
+      "Images rotate and translate in 3D space",
+      "Each image has unique animation timing"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "none",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper33",
+    "slug": "skiper33",
+    "title": "Scroll images reveal 002",
+    "description": "Perspective scroll effect with grid layout featuring smooth 3D transformations on scroll. Images rotate and translate with depth-based animations using both Framer Motion and GSAP implementations.",
+    "access": "paid",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to trigger 3D image animations",
+      "Images rotate and translate in 3D space",
+      "Each image has unique animation timing"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "none",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper34",
+    "slug": "skiper34",
+    "title": "Scroll images reveal 003",
+    "description": "Interactive sticky card stack with smooth scroll-based scaling animations. Features a collection of project cards that scale and transform as users scroll, creating an engaging parallax effect with framer-motion animations and Lenis smooth scrolling.",
+    "access": "free",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to see card sticky animations",
+      "Observe cards transform and rotate",
+      "Feel the smooth scrolling"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "imgUrl",
+        "Image URL"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper35",
+    "slug": "skiper35",
+    "title": "Hover expand",
+    "description": "An interactive project showcase gallery with expandable panels that reveal project images on hover or click. Features smooth spring animations, responsive design for mobile and desktop, and a curated collection of creative projects. Perfect for portfolio displays and project presentations with engaging user interactions.",
+    "access": "paid",
+    "collection": "Crazy Hover",
+    "dependencies": [
+      "gsap",
+      "framer-motion"
+    ],
+    "interaction": [
+      "Hover to expand project panels (desktop)",
+      "Click to expand project panels (mobile)",
+      "Smooth spring animations for panel expansion"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "none",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper36",
+    "slug": "skiper36",
+    "title": "Interactive3d Hero",
+    "description": "Interactive 3D voxel painter with Three.js that allows users to create and manipulate 3D cubes on a grid. Features real-time mouse interaction, cube placement/removal, camera controls.",
+    "access": "paid",
+    "collection": "Crazy Hero",
+    "dependencies": [
+      "framer-motion",
+      "three.js",
+      "react-three-fiber"
+    ],
+    "interaction": [
+      "Click to add cubes on the grid",
+      "Hold Shift + Click to remove cubes",
+      "Drag to rotate camera, scroll to zoom"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "className",
+        "CSS classes for the container element"
+      ],
+      [
+        "backgroundColor",
+        "Background color of the 3D scene"
+      ],
+      [
+        "textColor",
+        "Color of the grid lines"
+      ],
+      [
+        "gridSize",
+        "Size of the grid (width and height)"
+      ],
+      [
+        "gridDivisions",
+        "Number of grid divisions"
+      ],
+      [
+        "gridOpacity",
+        "Opacity of the grid lines"
+      ],
+      [
+        "cubeSize",
+        "Size of each cube"
+      ],
+      [
+        "cubeColor",
+        "Color of placed cubes"
+      ],
+      [
+        "rollOverColor",
+        "Color of the hover preview cube"
+      ],
+      [
+        "rollOverOpacity",
+        "Opacity of the hover preview cube"
+      ],
+      [
+        "cameraPosition",
+        "Initial camera position {x, y, z}"
+      ],
+      [
+        "enablePan",
+        "Enable camera panning"
+      ],
+      [
+        "enableZoom",
+        "Enable camera zooming"
+      ],
+      [
+        "enableRotate",
+        "Enable camera rotation"
+      ],
+      [
+        "initialCubesCount",
+        "Number of initial cubes to place randomly"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper37",
+    "slug": "skiper37",
+    "title": "Animated number",
+    "description": "A collection of animated number components featuring countdown timers, random number generators, and smooth value transitions. Built with Number Flow and Framer Motion for engaging user experiences.",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Different text animations",
+      "Scroll down to see other animations",
+      "Trigger animations when in view"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper38",
+    "slug": "skiper38",
+    "title": "Apple Navbar V001",
+    "description": "A sophisticated Apple-style navigation bar with smooth dropdown menus, mobile responsiveness, and elegant animations. Features hover-triggered mega menus with staggered animations and a mobile hamburger menu.",
+    "access": "paid",
+    "collection": "OG NavBars",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "try hovering nav items",
+      "try using mobile view"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "none",
+        "Standalone navbar component"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper39",
+    "slug": "skiper39",
+    "title": "Canvas crowd",
+    "description": "An animated crowd canvas that creates a lively scene of walking people using HTML5 Canvas and GSAP animations. Features sprite-based character animations with realistic walking movements and crowd management.",
+    "access": "free",
+    "collection": "Crazy Hero",
+    "dependencies": [
+      "framer-motion",
+      "canvas"
+    ],
+    "interaction": [
+      "Automatically adjusts to screen size",
+      "Animated crowd of walking people"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "src",
+        "Path to the sprite sheet image containing character frames"
+      ],
+      [
+        "rows",
+        "Number of rows in the sprite sheet (default: 15)"
+      ],
+      [
+        "cols",
+        "Number of columns in the sprite sheet (default: 7)"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper40",
+    "slug": "skiper40",
+    "title": "CssLink",
+    "description": "A collection of beautifully animated link components with lightweight CSS-only hover effects. Features five unique link animations including underline reveals, icon transitions, and blend mode effects. Perfect for creating engaging navigation and call-to-action elements.",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try hover over links to see animations",
+      "Lightweight css only animation"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "href",
+        "URL or mailto link"
+      ],
+      [
+        "children",
+        "Text content"
+      ],
+      [
+        "className",
+        "Additional classes"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper41",
+    "slug": "skiper41",
+    "title": "Progressive Blur",
+    "description": "A lightweight CSS-only utility that applies progressive blur effects on top of text content. Creates elegant visual depth with customizable gradient overlays and backdrop filters for enhanced readability and visual appeal.",
+    "access": "free",
+    "collection": "Rauno",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "className",
+        "Additional classes"
+      ],
+      [
+        "backgroundColor",
+        "Background color"
+      ],
+      [
+        "position",
+        "Position of the blur effect"
+      ],
+      [
+        "height",
+        "Height of the blur area 150px is good"
+      ],
+      [
+        "blurAmount",
+        "Blur amount 4-8 px is good"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper42",
+    "slug": "skiper42",
+    "title": "Animated icons 001",
+    "description": "A collection of beautifully animated interactive icons with hover effects, click animations, and smooth transitions. Each icon demonstrates different animation techniques using Framer Motion, perfect for creating engaging UI elements.",
+    "access": "paid",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion",
+      "lucide-react"
+    ],
+    "interaction": [],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "className",
+        "Additional CSS classes for styling"
+      ],
+      [
+        "color",
+        "Color of the spinner bars (for SpinnerIcon)"
+      ],
+      [
+        "size",
+        "Size of the spinner in pixels (for SpinnerIcon)"
+      ],
+      [
+        "copyText",
+        "Text to copy when the icon is clicked (for CopyIcon)"
+      ],
+      [
+        "Icons",
+        "Description"
+      ],
+      [
+        "SideBarIcon",
+        "Expandable sidebar indicator with width animation"
+      ],
+      [
+        "SourceButton",
+        "Code brackets with moving arrows and lines"
+      ],
+      [
+        "LockSourceButton",
+        "3D rotating lock with perspective effect"
+      ],
+      [
+        "LogoutIcon",
+        "Exit arrow with sliding animation"
+      ],
+      [
+        "DollerIcon",
+        "Dollar sign with 360° rotation"
+      ],
+      [
+        "CopyIcon",
+        "Copy/checkmark toggle with clipboard functionality"
+      ],
+      [
+        "MusicIcon",
+        "Animated waveform bars with play/pause"
+      ],
+      [
+        "PlusIcon",
+        "Plus/minus toggle with rotation"
+      ],
+      [
+        "HamMenuIcon",
+        "Hamburger menu with dynamic bar lengths"
+      ],
+      [
+        "ChevIcon",
+        "Chevron up/down toggle"
+      ],
+      [
+        "MailIcon",
+        "Triangle alert with shake animation"
+      ],
+      [
+        "WorldIcon",
+        "Globe with controllable spin animation"
+      ],
+      [
+        "FileIcon",
+        "Link icon with path drawing animation"
+      ],
+      [
+        "TrashIcon",
+        "Trash can with lid flip animation"
+      ],
+      [
+        "SendIcon",
+        "Send arrow with slide-out effect"
+      ],
+      [
+        "SpinnerIcon",
+        "Loading spinner with fading bars"
+      ],
+      [
+        "BellIcon",
+        "Bell with ring animation and clapper"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper43",
+    "slug": "skiper43",
+    "title": "Vercel Tooltip",
+    "description": "Vercel's famous tooltip design recreated with smooth animations and interactive feedback. Features dynamic positioning, spring-based motion, and keyboard shortcut indicators for professional navigation menus.",
+    "access": "paid",
+    "collection": "Vercel Unlocked",
+    "dependencies": [
+      "framer-motion",
+      "lucide-react"
+    ],
+    "interaction": [
+      "Hover over icons to see animated tooltips",
+      "Smooth spring-based animations with clip-path effects"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "items",
+        "Array of menu items"
+      ],
+      [
+        "className",
+        "Additional CSS classes for styling"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper44",
+    "slug": "skiper44",
+    "title": "Vercel scroll with blur",
+    "description": "A easy to use scroll-triggered animation that creates a sticky text reveal effect with scaling and blur transformations. Features a dynamic text carousel that changes as you scroll, with smooth backdrop blur effects and team member listings.",
+    "access": "paid",
+    "collection": "Rauno",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to trigger scaling and blur animations",
+      "Sticky text positioning with dynamic content",
+      "observer the backdrop blur with scroll"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "none",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper45",
+    "slug": "skiper45",
+    "title": "Family Receive button",
+    "description": "A beautiful animated confirmation dialog with smooth layout transitions and spring animations. Features a toggle button that transforms into a full confirmation modal with backdrop blur and elegant motion design.",
+    "access": "paid",
+    "collection": "Web3 Unlocked",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try clicking the receive button",
+      "observe smooth layout and spring animations"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "none",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper46",
+    "slug": "skiper46",
+    "title": "Nextjs gooey menu",
+    "description": "An interactive Next.js logo with expandable tooltip that shows framework information. Features smooth spring animations and gooey SVG filter effects for a polished micro-interaction experience.",
+    "access": "paid",
+    "collection": "Vercel Unlocked",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try hovering over the logo",
+      "Observe smooth spring animations"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper47",
+    "slug": "skiper47",
+    "title": "Perspective carousel",
+    "description": "A beautiful 3D coverflow carousel with smooth animations and customizable navigation. Features a stunning 3D effect that creates depth and visual interest with centered slides and customizable options.",
+    "access": "free",
+    "collection": "Carousals",
+    "dependencies": [
+      "swiper",
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try swiping or dragging images",
+      "Try clicking on the pagination dots",
+      "Observe 3D coverflow effect with depth and rotation",
+      "Optional autoplay with customizable timing"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "images",
+        "Array of image objects with src and alt properties"
+      ],
+      [
+        "className",
+        "Additional CSS classes for styling"
+      ],
+      [
+        "showPagination",
+        "Show pagination dots at the bottom"
+      ],
+      [
+        "showNavigation",
+        "Show navigation arrows"
+      ],
+      [
+        "loop",
+        "Enable infinite loop"
+      ],
+      [
+        "autoplay",
+        "Enable automatic slideshow"
+      ],
+      [
+        "spaceBetween",
+        "Space between slides in pixels"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper48",
+    "slug": "skiper48",
+    "title": "Card swipe carousel",
+    "description": "A swipeable card stack component with smooth animations and touch gestures. Features a modern card-stacking effect where users can swipe through cards with natural physics-based animations.",
+    "access": "free",
+    "collection": "Carousals",
+    "dependencies": [
+      "swiper",
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try swiping cards left or right",
+      "Try grab a card and go all the way to end",
+      "Optional autoplay with customizable timing"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "images",
+        "Array of image objects with src and alt properties"
+      ],
+      [
+        "className",
+        "Additional CSS classes for styling"
+      ],
+      [
+        "showPagination",
+        "Show pagination dots at the bottom"
+      ],
+      [
+        "showNavigation",
+        "Show navigation arrows"
+      ],
+      [
+        "loop",
+        "Enable infinite loop"
+      ],
+      [
+        "autoplay",
+        "Enable automatic slideshow"
+      ],
+      [
+        "spaceBetween",
+        "Space between slides in pixels"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper49",
+    "slug": "skiper49",
+    "title": "Inverted perspective carousel",
+    "description": "A beautiful 3D coverflow carousel with smooth animations and customizable navigation. Features a stunning 3D effect that creates depth and visual interest with centered slides and customizable options.",
+    "access": "free",
+    "collection": "Carousals",
+    "dependencies": [
+      "swiper",
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try swiping cards left or right",
+      "Try grab a card and go all the way to end",
+      "Optional autoplay with customizable timing"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "images",
+        "Array of image objects with src and alt properties"
+      ],
+      [
+        "className",
+        "Additional CSS classes for styling"
+      ],
+      [
+        "showPagination",
+        "Show pagination dots at the bottom"
+      ],
+      [
+        "showNavigation",
+        "Show navigation arrows"
+      ],
+      [
+        "loop",
+        "Enable infinite loop"
+      ],
+      [
+        "autoplay",
+        "Enable automatic slideshow"
+      ],
+      [
+        "spaceBetween",
+        "Space between slides in pixels"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper50",
+    "slug": "skiper50",
+    "title": "Creative carousel 001",
+    "description": "A beautiful creative effect carousel with smooth animations and customizable navigation. Features a stunning creative effect that creates depth and visual interest with centered slides and customizable options.",
+    "access": "free",
+    "collection": "Carousals",
+    "dependencies": [
+      "swiper",
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try swiping cards left or right",
+      "Try grab a card and go all the way to end",
+      "Optional autoplay with customizable timing"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "images",
+        "Array of image objects with src and alt properties"
+      ],
+      [
+        "className",
+        "Additional CSS classes for styling"
+      ],
+      [
+        "showPagination",
+        "Show pagination dots at the bottom"
+      ],
+      [
+        "showNavigation",
+        "Show navigation arrows"
+      ],
+      [
+        "loop",
+        "Enable infinite loop"
+      ],
+      [
+        "autoplay",
+        "Enable automatic slideshow"
+      ],
+      [
+        "spaceBetween",
+        "Space between slides in pixels"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper51",
+    "slug": "skiper51",
+    "title": "Creative carousel 002",
+    "description": "A beautiful creative effect carousel with smooth animations and customizable navigation. Features a stunning creative effect that creates depth and visual interest with centered slides and customizable options.",
+    "access": "free",
+    "collection": "Carousals",
+    "dependencies": [
+      "swiper",
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try swiping cards left or right",
+      "Try grab a card and go all the way to end",
+      "Optional autoplay with customizable timing"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "images",
+        "Array of image objects with src and alt properties"
+      ],
+      [
+        "className",
+        "Additional CSS classes for styling"
+      ],
+      [
+        "showPagination",
+        "Show pagination dots at the bottom"
+      ],
+      [
+        "showNavigation",
+        "Show navigation arrows"
+      ],
+      [
+        "loop",
+        "Enable infinite loop"
+      ],
+      [
+        "autoplay",
+        "Enable automatic slideshow"
+      ],
+      [
+        "spaceBetween",
+        "Space between slides in pixels"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper52",
+    "slug": "skiper52",
+    "title": "ExpandOnHover",
+    "description": "A beautiful hover expand gallery with smooth animations and interactive effects. Features a stunning horizontal expand effect that creates depth and visual interest with hover interactions and customizable options.",
+    "access": "free",
+    "collection": "Crazy Hover",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try hovering over the images",
+      "Observe vertical expand effect"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "images",
+        "Array of image objects with src, alt, and code properties"
+      ],
+      [
+        "className",
+        "Additional CSS classes for styling"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper53",
+    "slug": "skiper53",
+    "title": "ExpandOnHover vertical",
+    "description": "A beautiful vertical hover expand gallery with smooth animations and interactive effects. Features a stunning vertical expand effect that creates depth and visual interest with hover interactions and customizable options.",
+    "access": "free",
+    "collection": "Crazy Hover",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try hovering over the images",
+      "Observe vertical expand effect"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "images",
+        "Array of image objects with src, alt, and code properties"
+      ],
+      [
+        "className",
+        "Additional CSS classes for styling"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper54",
+    "slug": "skiper54",
+    "title": "Shadcn clipPath Carousal",
+    "description": "A beautiful carousel with clip-path animations and smooth transitions. Features a stunning clip-path effect that creates depth and visual interest with centered slides and customizable options.",
+    "access": "free",
+    "collection": "Carousals",
+    "dependencies": [
+      "framer-motion",
+      "@/components/ui"
+    ],
+    "interaction": [],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "images",
+        "Array of image objects with src, alt, and title properties"
+      ],
+      [
+        "className",
+        "Additional CSS classes for styling"
+      ],
+      [
+        "showPagination",
+        "Show pagination dots at the bottom"
+      ],
+      [
+        "showNavigation",
+        "Show navigation arrows"
+      ],
+      [
+        "loop",
+        "Enable infinite loop"
+      ],
+      [
+        "autoplay",
+        "Enable automatic slideshow"
+      ]
+    ],
+    "commands": [
+      "npx shadcn@latest add carousel"
+    ]
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper55",
+    "slug": "skiper55",
+    "title": "Parallax Image",
+    "description": "Smooth parallax image effect with scroll-based animations. Features a responsive image that moves at a different speed than the scroll, creating an immersive depth effect with customizable speed and positioning.",
+    "access": "paid",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to see parallax effect",
+      "Watch the image move at different speed"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "src",
+        "Source URL or path to the image to display"
+      ],
+      [
+        "className",
+        "Additional CSS classes for the image element"
+      ],
+      [
+        "containerClassName",
+        "Additional CSS classes for the container element"
+      ],
+      [
+        "speed",
+        "Parallax speed percentage (default: 30)"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper56",
+    "slug": "skiper56",
+    "title": "Devouring details sign in",
+    "description": "Interactive text input with vanishing animation effect. Features a canvas-based particle system that disintegrates text into animated particles when submitted, creating a unique and engaging form interaction experience.",
+    "access": "paid",
+    "collection": "Rauno",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Type in the input field",
+      "Press Enter to trigger vanishing animation"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "placeholder",
+        "Placeholder text displayed in the input field"
+      ],
+      [
+        "onChange",
+        "Callback for input changes"
+      ],
+      [
+        "onSubmit",
+        "Callback for form submission"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper57",
+    "slug": "skiper57",
+    "title": "Vercel navigation bar",
+    "description": "Vercel-style navigation bar with scroll animations, breadcrumbs, and smooth transitions. Features a modern navigation design with dynamic breadcrumb updates and smooth scroll-based animations.",
+    "access": "paid",
+    "collection": "OG NavBars",
+    "dependencies": [
+      "framer-motion",
+      "lucide-react"
+    ],
+    "interaction": [
+      "Scroll to see breadcrumb updates",
+      "Hover navigation items",
+      "Click navigation items",
+      "Watch smooth transitions"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper58",
+    "slug": "skiper58",
+    "title": "Text roll navigation",
+    "description": "Text roll hover effects and staggered character animations. Features smooth text transitions where characters roll and animate individually on hover.",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try hovering over the text",
+      "Watch the text roll"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "children",
+        "The text content to animate"
+      ],
+      [
+        "className",
+        "Optional CSS classes"
+      ],
+      [
+        "center",
+        "Controls animation start"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper59",
+    "slug": "skiper59",
+    "title": "Drawing cursor effect",
+    "description": "Interactive drawing cursor effect with canvas-based line drawing. Features a custom cursor that draws lines as you move the mouse, creating a unique drawing experience with customizable stroke properties.",
+    "access": "paid",
+    "collection": "Crazy Hover",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try moving your mouse around",
+      "Watch the drawing trail appear"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "children",
+        "Content to display over canvas"
+      ],
+      [
+        "type",
+        "Drawing mode type"
+      ],
+      [
+        "strokeColor",
+        "Drawing line color"
+      ],
+      [
+        "strokeWidth",
+        "Drawing line width"
+      ],
+      [
+        "followEffect",
+        "Enable fade-out effect"
+      ],
+      [
+        "customCursor",
+        "Show custom cursor"
+      ],
+      [
+        "className",
+        "Additional CSS classes"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper60",
+    "slug": "skiper60",
+    "title": "Side Scroll Navigation",
+    "description": "A dynamic terms and conditions page with smooth scroll-based navigation and animated active section indicators. Features a sticky sidebar navigation that highlights the current section as users scroll through the content.",
+    "access": "paid",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try scrolling to navigate through terms sections",
+      "Try clicking sidebar links to jump to sections"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "title",
+        "The main title displayed at the top of the page"
+      ],
+      [
+        "terms",
+        "Array of term items with id, title, and content"
+      ],
+      [
+        "className",
+        "Additional CSS classes for styling"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper61",
+    "slug": "skiper61",
+    "title": "Mouse follow animations",
+    "description": "Interactive mouse follow animations with simple and spring-based tracking effects. Features multiple cursor followers with different animation styles and spring physics.",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try moving the mouse in container",
+      "Watch spring-based tracking",
+      "Scroll to see different examples"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "None",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper62",
+    "slug": "skiper62",
+    "title": "Loop animation hook",
+    "description": "Custom hook for creating looping animations with configurable timing and transitions. Features a reusable hook that handles animation loops with customizable duration and easing.",
+    "access": "free",
+    "collection": "Development tools",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Watch looping animations",
+      "Observe timing configurations"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "delay",
+        "Loop interval in milliseconds"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper63",
+    "slug": "skiper63",
+    "title": "Apple squicircle effect",
+    "description": "use the famous apple squicircle effect on any element, make them feel more than just rounded corners with just one line of code and no extra dependencies",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion",
+      "lucide-react"
+    ],
+    "interaction": [],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "blur",
+        "Blur value 10 is good"
+      ],
+      [
+        "matrix",
+        "Matrix value 20 is good"
+      ],
+      [
+        "alpha",
+        "Alpha value -7 is good"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper64",
+    "slug": "skiper64",
+    "title": "Gooey Effect",
+    "description": "Use the famous Gooey effect on elements to make them feel like dripping liquid and apply it with just one line of code and no extra dependencies",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Try dragging the elements around",
+      "Watch gooey effect when they intersect"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper65",
+    "slug": "skiper65",
+    "title": "Breakpoint indicator",
+    "description": "Development tool showing current Tailwind CSS breakpoint for responsive design. Features a visual indicator that displays the current breakpoint and helps with responsive development.",
+    "access": "free",
+    "collection": "Development tools",
+    "dependencies": [],
+    "interaction": [
+      "try resizing the browser",
+      "Observe breakpoint indicator"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper66",
+    "slug": "skiper66",
+    "title": "SVG clip path mask",
+    "description": "SVG clip path mask with custom geometric shapes for image masking. Features advanced SVG clip path techniques for creating unique image masks with clean geometric cuts.",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [],
+    "interaction": [
+      "Watch the clip path masking effect",
+      "try resizing the browser"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "children",
+        "Content to render inside mask"
+      ],
+      [
+        "imgSrc",
+        "Image source"
+      ],
+      [
+        "className",
+        "Additional CSS classes"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper67",
+    "slug": "skiper67",
+    "title": "Video player 001",
+    "description": "An interactive video player component with a hover effect and modal popup. Features a video thumbnail with a play button overlay that follows the cursor, and opens a full-screen video player modal with custom controls using media-chrome.",
+    "access": "free",
+    "collection": "Video Players",
+    "dependencies": [
+      "framer-motion",
+      "media-chrome"
+    ],
+    "interaction": [
+      "Hover to see the play button follow your cursor",
+      "Click to open the video player modal",
+      "Watch video player with custom controls"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "Sub components",
+        "Description"
+      ],
+      [
+        "<VideoPlayer />",
+        "Main video player container component"
+      ],
+      [
+        "<VideoPlayerContent />",
+        "Video element with media-chrome integration"
+      ],
+      [
+        "<VideoPlayerControlBar />",
+        "Container for video control buttons"
+      ],
+      [
+        "<VideoPlayerPlayButton />",
+        "Play/pause button control"
+      ],
+      [
+        "<VideoPlayerTimeRange />",
+        "Video timeline scrubber control"
+      ],
+      [
+        "<VideoPlayerMuteButton />",
+        "Mute/unmute button control"
+      ],
+      [
+        "style",
+        "Style object for the video player container"
+      ],
+      [
+        "className",
+        "Additional CSS classes"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper68",
+    "slug": "skiper68",
+    "title": "Animated number input",
+    "description": "Animated input field with smooth digit transitions and character reveals. Features individual digit animations when typing, creating an engaging input experience.",
+    "access": "paid",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Type to see digit animations",
+      "Watch character reveals"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "inputValue",
+        "Current input value"
+      ],
+      [
+        "setInputValue",
+        "Function to update input value"
+      ],
+      [
+        "placeholder",
+        "Placeholder text to display"
+      ],
+      [
+        "className",
+        "Additional CSS classes"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper69",
+    "slug": "skiper69",
+    "title": "Skiper Number flow",
+    "description": "Advanced number flow with formatting options and smooth digit transitions. Features customizable number formatting, smooth flow animations, and configurable display options.",
+    "access": "paid",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion",
+      "react-use-measure",
+      "lucide-react"
+    ],
+    "interaction": [
+      "Click shuffle to see different formats",
+      "Observe smooth flow animations"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "value",
+        "Number to display"
+      ],
+      [
+        "prefix",
+        "Text before number"
+      ],
+      [
+        "suffix",
+        "Text after number"
+      ],
+      [
+        "format",
+        "Number formatting type"
+      ],
+      [
+        "locale",
+        "Locale for formatting"
+      ],
+      [
+        "minimumFractionDigits",
+        "Minimum decimal places"
+      ],
+      [
+        "maximumFractionDigits",
+        "Maximum decimal places"
+      ],
+      [
+        "className",
+        "Additional CSS classes"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper70",
+    "slug": "skiper70",
+    "title": "Text reveal box",
+    "description": "A scroll-triggered text reveal component with smooth word-by-word animations. Features background highlights and text transitions that create an engaging reading experience.",
+    "access": "paid",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to reveal text word by word",
+      "Watch smooth text transitions"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "children",
+        "Text content to reveal"
+      ],
+      [
+        "highlight",
+        "Word to highlight with special styling"
+      ],
+      [
+        "highlightTextClass",
+        "Custom text classes for highlighted word"
+      ],
+      [
+        "highlightBgClass",
+        "Custom background classes for highlighted word"
+      ],
+      [
+        "className",
+        "Additional CSS classes for the container"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper71",
+    "slug": "skiper71",
+    "title": "Image reveal",
+    "description": "A scroll-triggered image reveal component with smooth transitions and progress indicator. Features images that reveal with clip-path animations and brightness transitions as you scroll through a long container.",
+    "access": "paid",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to reveal images",
+      "Watch smooth clip-path transitions",
+      "Sticky positioning with progress bar"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "None",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper72",
+    "slug": "skiper72",
+    "title": "Horizontal Text reveal",
+    "description": "Horizontal text reveal animation with scroll-triggered word-by-word animations. Features staggered word reveals with smooth transitions, opacity changes, and skew effects as text moves from right to center.",
+    "access": "paid",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to reveal text words",
+      "Sticky positioning with scroll progress"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "children",
+        "Text content to animate"
+      ],
+      [
+        "className",
+        "Additional CSS classes"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper73",
+    "slug": "skiper73",
+    "title": "Infinite canvas",
+    "description": "An infinite canvas component that creates a seamless scrolling grid of images with smooth GSAP animations. Supports mouse wheel, touch, and pointer interactions for intuitive navigation.",
+    "access": "paid",
+    "collection": "Out of the box",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to navigate the infinite canvas",
+      "Drag to move around the canvas",
+      "Move mouse to explore the grid",
+      "Infinite scroll + drag"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "imageSize",
+        "Size of each image in the grid"
+      ],
+      [
+        "numberOfImages",
+        "Total number of images to display"
+      ],
+      [
+        "imageRootPath",
+        "Base path for image files"
+      ],
+      [
+        "gap",
+        "Spacing between grid items"
+      ],
+      [
+        "className",
+        "Additional CSS classes"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper74",
+    "slug": "skiper74",
+    "title": "Timeline calendar",
+    "description": "A sticky header timeline component that dynamically updates dates as you scroll through different sections. Features smooth animations and clean typography for displaying scheduled tasks and events.",
+    "access": "paid",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to see dates update in header",
+      "Watch the header animation",
+      "Sticky header positioning"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper75",
+    "slug": "skiper75",
+    "title": "Apple Navbar V002",
+    "description": "An expandable navigation component inspired by Apple product pages. Features smooth morphing animations, product carousel, and collapsible content sections with spring physics.",
+    "access": "paid",
+    "collection": "OG NavBars",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Click explore to expand navigation",
+      "Hover over carousel items",
+      "Watch the morphing animations",
+      "Spring-based transitions"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper76",
+    "slug": "skiper76",
+    "title": "Apple Feature Block",
+    "description": "Interactive iPhone feature showcase with expandable details, color picker, and carousel navigation. Features smooth transitions and responsive design for both mobile and desktop.",
+    "access": "paid",
+    "collection": "Out of the box",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Click features to expand details",
+      "Hover over feature cards",
+      "Swipe through features on mobile",
+      "Watch image transitions"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper77",
+    "slug": "skiper77",
+    "title": "Apple carousel",
+    "description": "Streamlined iPhone feature carousel with horizontal swipe navigation and color selection. Displays product features with descriptions and smooth image transitions.",
+    "access": "paid",
+    "collection": "Carousals",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Swipe to see different features",
+      "Click colors to change product",
+      "Watch smooth transitions"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper78",
+    "slug": "skiper78",
+    "title": "Dia Browser's Carousal",
+    "description": "Auto-playing carousel showcase with animated progress indicators. Features directional slide animations, custom navigation controls, and automatic playback with visual progress bars.",
+    "access": "paid",
+    "collection": "Carousals",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Watch auto-playing carousel",
+      "Click indicators to jump",
+      "Hover navigation arrows",
+      "Auto-loops through slides"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper79",
+    "slug": "skiper79",
+    "title": "Team showcase scroll",
+    "description": "Scroll-triggered image grid animation showcasing team members or speakers. Features scale animations based on scroll position with mix-blend-exclusion text effects and grayscale imagery.",
+    "access": "paid",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll to trigger animations",
+      "Watch images scale in",
+      "Hover images for effect",
+      "Dynamic scaling animations"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper80",
+    "slug": "skiper80",
+    "title": "Projects Showcase",
+    "description": "Project portfolio gallery with hover interactions and expandable detail views. Features layout animations, draggable preview image, and smooth transitions between gallery and detail states.",
+    "access": "paid",
+    "collection": "Out of the box",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Hover project titles",
+      "Click to expand details",
+      "Drag the preview image",
+      "Watch layout transitions"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper81",
+    "slug": "skiper81",
+    "title": "AI Input 001",
+    "description": "Advanced AI chat interface with file upload, search mode, deep mind mode, and AI model selection. Features smooth animations, image preview, and expandable input controls. and the scroll effect when new messages are added.",
+    "access": "paid",
+    "collection": "Ai Input",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Type your message",
+      "Toggle search and deep mind",
+      "Upload images and files",
+      "Hover over controls",
+      "Observe scrolling when new messages are added"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper82",
+    "slug": "skiper82",
+    "title": "AI Input 002",
+    "description": "Minimalist chat input component with colorful gradient animation on message send. Features smooth arrow icon transitions, message bubbles, and satisfying sound effects.",
+    "access": "paid",
+    "collection": "Ai Input",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Type your message",
+      "Click to send message",
+      "Watch gradient animation and layout effects",
+      "Press Enter to send",
+      "Hear the sound effect"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper83",
+    "slug": "skiper83",
+    "title": "AI Input 003",
+    "description": "Chat interface component with smart @mention functionality for integrations. Type @yt, @google, or @notion to create interactive mention cards with icons and smooth animations. and the sound effect when the message is sent.",
+    "access": "paid",
+    "collection": "Ai Input",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Type @yt @google @notion",
+      "Send messages with mentions",
+      "Watch mention cards animate and layout effects",
+      "Press Enter to send",
+      "Hear the sound effect"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper84",
+    "slug": "skiper84",
+    "title": "AI Input 004",
+    "description": "AI chat input component with animated mesh gradient background and text shimmer effects. Features perspective transforms, auto-resizing textarea, and loading state transitions.",
+    "access": "paid",
+    "collection": "Ai Input",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Type your prompt",
+      "Submit to see animation",
+      "Press Enter to send",
+      "Watch shimmer and gradient"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper85",
+    "slug": "skiper85",
+    "title": "AI Input 005",
+    "description": "Polished AI chat Component with thinking state indicator and deep thinking mode toggle. Features smooth message animations, auto-scroll, and text shimmer effects for loading states.",
+    "access": "paid",
+    "collection": "Ai Input",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Type your question",
+      "Toggle deep thinking mode",
+      "Watch thinking animation",
+      "Press Enter to send"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper86",
+    "slug": "skiper86",
+    "title": "Apple Ai gradient",
+    "description": "Apple Intelligence inspired animated border gradient effect. Features rotating gradient colors, customizable blur intensity, and smooth fade transitions with sound effects.",
+    "access": "paid",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Click to toggle gradient",
+      "Watch gradient rotation",
+      "Continuous animation loop"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "preview",
+        "Controls gradient visibility"
+      ],
+      [
+        "intensity",
+        "Blur intensity level"
+      ],
+      [
+        "className",
+        "Additional CSS classes"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper87",
+    "slug": "skiper87",
+    "title": "Scroll with fade effect",
+    "description": "A top/bottom scrollable fade effect that creates smooth visual transitions at the top and bottom edges. And the best part is it doesn't use any JS or functions, just simple pure CSS animation.",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper88",
+    "slug": "skiper88",
+    "title": "3D Rolling Text on scroll",
+    "description": "A text rolling text that rolls text in a circular 3d pattern based on scroll position, creating an immersive scrolling experience with perspective transforms View live demo, source code, and implementation details for this paid React component.",
+    "access": "paid",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll down to see the effect",
+      "3D circular text rotation"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper89",
+    "slug": "skiper89",
+    "title": "Scroll progress 001",
+    "description": "A draggable circular scroll progress indicator that shows scroll percentage with a circular progress bar and animated number counter, positioned at the top of the page View live demo, source code, and implementation details for this free React component.",
+    "access": "free",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion",
+      "@number-flow/react"
+    ],
+    "interaction": [
+      "Scroll to see the progress",
+      "Drag the progress indicator"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper90",
+    "slug": "skiper90",
+    "title": "Gradient hover cards",
+    "description": "Beautiful gradient cards with mouse-following gradient effects that create a dynamic, colorful overlay on hover, perfect for showcasing content with visual appeal View live demo, source code, and implementation details for this paid React component.",
+    "access": "paid",
+    "collection": "Crazy Hover",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Hover the card to see the gradient",
+      "Move mouse to follow gradient",
+      "Works with both theme"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "circleSize",
+        "Size of the gradient circle"
+      ],
+      [
+        "className",
+        "Additional CSS classes"
+      ],
+      [
+        "children",
+        "Card content components"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper91",
+    "slug": "skiper91",
+    "title": "video player 002",
+    "description": "A fully customizable video player with smooth scrubbing and a streachable slider, hover time display, and spring-based animations for play/pause controls and progress tracking",
+    "access": "paid",
+    "collection": "Video Players",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Hover over controls to see layout changes",
+      "Click to play/pause on video",
+      "Drag slider to scrub video",
+      "Try stretching the sliders on corners"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper92",
+    "slug": "skiper92",
+    "title": "Vercel Command Search",
+    "description": "A Vercel like command Search with layout animations, keyboard shortcuts, and smooth transitions. Press F to open, Esc to close, with grouped commands and search functionality View live demo, source code, and implementation details for this paid React component.",
+    "access": "paid",
+    "collection": "Vercel Unlocked",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Press F to open, Esc to close",
+      "Click input to open",
+      "Type to search commands"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper94",
+    "slug": "skiper94",
+    "title": "Scroll progress 002",
+    "description": "A vertical scroll progress indicator with animated percentage display that follows scroll position, featuring smooth clip-path animations and visual feedback View live demo, source code, and implementation details for this paid React component.",
+    "access": "paid",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll down to see the effect",
+      "Watch progress percentage update"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper95",
+    "slug": "skiper95",
+    "title": "Scroll progress 003",
+    "description": "A Vertical scroll progress indicator with animated percentage display that follows scroll position, featuring smooth clip-path animations and visual feedback View live demo, source code, and implementation details for this paid React component.",
+    "access": "paid",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll down to see the effect",
+      "Watch progress percentage update"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper96",
+    "slug": "skiper96",
+    "title": "Expandable tabs navigation",
+    "description": "An expandable tabs component with smooth content transitions, direction-aware animations, and dynamic height adjustments. Icons expand to show labels on hover View live demo, source code, and implementation details for this paid React component.",
+    "access": "paid",
+    "collection": "Out of the box",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Click tabs to see content",
+      "Hover icons to see labels"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper97",
+    "slug": "skiper97",
+    "title": "video player 003",
+    "description": "A feature-rich video player with volume control, captions, picture-in-picture, fullscreen support, buffer visualization, and smooth hover interactions View live demo, source code, and implementation details for this paid React component.",
+    "access": "paid",
+    "collection": "Video Players",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Hover to see controls",
+      "Click to control buttons",
+      "Drag slider to scrub",
+      "Observe the hover interactions",
+      "Test the volume control",
+      "Test the fullscreen support",
+      "Test the picture-in-picture support",
+      "Test the buffer visualization"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper98",
+    "slug": "skiper98",
+    "title": "Vertical tooltip menu",
+    "description": "A vertical tooltip menu with smooth clip-path animations that reveal tooltips on hover, featuring spring-based positioning and elegant transitions View live demo, source code, and implementation details for this paid React component.",
+    "access": "paid",
+    "collection": "Vercel Unlocked",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Hover icons to see tooltips",
+      "Watch clip-path animations"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "side",
+        "Tooltip position"
+      ],
+      [
+        "springConfig",
+        "Spring animation config"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper99",
+    "slug": "skiper99",
+    "title": "Animated icons 002",
+    "description": "Collection of animated icons with smooth transitions and interactive states. more comming soon",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Hover icons to see animation",
+      "Click to toggle states"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "className",
+        "Additional CSS classes"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper100",
+    "slug": "skiper100",
+    "title": "Draggable snap button",
+    "description": "A draggable floating button inspired by Vercel's design, with snap-to-boundary behavior, popover menu, and smooth spring animations. Drop in designated area to close View live demo, source code, and implementation details for this paid React component.",
+    "access": "paid",
+    "collection": "Vercel Unlocked",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Drag the button around and see the snap effect",
+      "Click to open menu",
+      "Observe the hover interactions",
+      "Try dropping the button in the designated area"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper101",
+    "slug": "skiper101",
+    "title": "Custom tooltip",
+    "description": "A custom tooltip component built with Radix UI primitives, featuring smooth animations, arrow indicators, and flexible positioning options View live demo, source code, and implementation details for this free React component.",
+    "access": "free",
+    "collection": "Out of the box",
+    "dependencies": [
+      "@radix-ui/react-tooltip"
+    ],
+    "interaction": [
+      "Hover to see tooltip",
+      "Watch arrow animation"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "sideOffset",
+        "Distance from trigger"
+      ],
+      [
+        "className",
+        "Additional CSS classes"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper102",
+    "slug": "skiper102",
+    "title": "Debug Pannel",
+    "description": "A simple debug component that accepts any object and prints it out on the screen, best to debug your code, instead of using console.logs everywhere for the interaction try this paste any prop and see the live plus it also accepts framer motion values so you dont need to render this component if the type changes",
+    "access": "free",
+    "collection": "Development tools",
+    "dependencies": [
+      "@radix-ui/react-tooltip"
+    ],
+    "interaction": [
+      "View debug information"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "className",
+        "Additional CSS classes"
+      ],
+      [
+        "...props",
+        "Any object to debug"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper103",
+    "slug": "skiper103",
+    "title": "Bouncy accordion",
+    "description": "An accordion component with glassmorphism-styled icons and spring transitions, smooth expand/collapse animations, and gap between accordion items View live demo, source code, and implementation details for this paid React component.",
+    "access": "paid",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Click items to expand",
+      "Watch smooth animations"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper104",
+    "slug": "skiper104",
+    "title": "Scroll reveal grid cards",
+    "description": "A grid of cards that reveal content as you scroll, with smooth transitions and interactive elements, perfect for showcasing your projects or products on the landing page. View live demo, source code, and implementation details for this paid React component.",
+    "access": "paid",
+    "collection": "Scroll Effects",
+    "dependencies": [
+      "framer-motion"
+    ],
+    "interaction": [
+      "Scroll below to see effect",
+      "Watch cards reveal"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "No props required",
+        "This component is self-contained and doesn't accept any props"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper105",
+    "slug": "skiper105",
+    "title": "Auto Scale input",
+    "description": "An auto-scaling input for big number entry. Uses the responsive font approach seen in Uniswap and Wise so large amounts stay readable in crypto and finance apps without overflowing.",
+    "access": "paid",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "dialkit"
+    ],
+    "interaction": [
+      "Enter a number",
+      "Watch text auto-scale"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "…input props",
+        "All native input attributes are supported and forwarded to the inner `<input>` (e.g. disabled, readOnly, name, id, onBlur, onFocus, onKeyDown, aria-*)"
+      ],
+      [
+        "numberFormat",
+        "Locale number format: US, EU, SPACE, CH, IN, NONE, or STRING (free text, no formatting)"
+      ],
+      [
+        "prefix",
+        "Prepended adornment (e.g. $, €, ₹). Scales with the input font size."
+      ],
+      [
+        "suffix",
+        "Appended adornment (e.g. USD, /mo). Scales with the input font size."
+      ],
+      [
+        "placeholder",
+        "Empty-state text; auto-derived from numberFormat when omitted"
+      ],
+      [
+        "minSize",
+        "Minimum auto-scale font size in px (default 18)"
+      ],
+      [
+        "maxSize",
+        "Maximum auto-scale font size in px (default 100)"
+      ],
+      [
+        "value",
+        "Controlled formatted value"
+      ],
+      [
+        "defaultValue",
+        "Initial value for uncontrolled usage"
+      ],
+      [
+        "onChange",
+        "Called with the formatted value in e.target.value"
+      ],
+      [
+        "className",
+        "Classes applied to the inner `<input>`"
+      ],
+      [
+        "wrapperClassName",
+        "Classes applied to the flex row wrapping prefix, input, and suffix"
+      ],
+      [
+        "containerClassName",
+        "Classes applied to the outer width-constrained container"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper106",
+    "slug": "skiper106",
+    "title": "Smooth caret input",
+    "description": "A text input with a custom animated caret that smoothly tracks cursor position using canvas text measurement and spring physics, shown beside a standard input for comparison.",
+    "access": "free",
+    "collection": "Minimal interactions",
+    "dependencies": [
+      "dialkit",
+      "framer-motion"
+    ],
+    "interaction": [
+      "Type in the smooth input",
+      "Watch the caret spring to each position",
+      "Click to move the cursor",
+      "Compare with the normal input below"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "…input props",
+        "All native input attributes are supported and forwarded to the inner `<input>` (e.g. type, disabled, readOnly, name, id, autoComplete, onBlur, onFocus, onKeyDown, aria-*)"
+      ],
+      [
+        "value",
+        "Controlled value"
+      ],
+      [
+        "defaultValue",
+        "Initial value for uncontrolled usage"
+      ],
+      [
+        "onChange",
+        "Called when the input value changes"
+      ],
+      [
+        "className",
+        "Classes applied to the inner `<input>`"
+      ],
+      [
+        "wrapperClassName",
+        "Classes applied to the outer rounded container"
+      ],
+      [
+        "…input props",
+        "All native input attributes are forwarded to the inner `<input>`"
+      ]
+    ],
+    "commands": []
+  },
+  {
+    "url": "https://skiper-ui.com/v1/skiper107",
+    "slug": "skiper107",
+    "title": "Knockout bracket",
+    "description": "A Google-style tournament knockout bracket that pages one round at a time. The leftmost round stacks compactly while later rounds center between their feeder matches, with cards, elbow connectors and headers animating to every new layout. View live demo, source code, and implementation details for this paid React component.",
+    "access": "paid",
+    "collection": "Out of the box",
+    "dependencies": [
+      "framer-motion",
+      "lucide-react"
+    ],
+    "interaction": [
+      "Click the right chevron to page forward a round",
+      "Watch the bracket re-flow and collapse its height",
+      "Click the left chevron to reveal earlier rounds",
+      "Winners carry a marker, shootouts show FT (P)"
+    ],
+    "license_points": [
+      "Free to use and modify in both personal and commercial projects.",
+      "Attribution to Skiper UI is required when using the free version.",
+      "No attribution required with Skiper UI Pro."
+    ],
+    "props": [
+      [
+        "rounds",
+        "Ordered rounds of the tournament. Every round must have half as many matches as the one before it, ending with a single final"
+      ],
+      [
+        "initialRound",
+        "Index of the round shown as the leftmost column on mount. Defaults to 1 so the earliest round stays behind the left chevron. Clamped to the valid range"
+      ],
+      [
+        "className",
+        "Classes applied to the bracket's outer container"
+      ],
+      [
+        "Round",
+        "A column of the bracket, e.g. \"Quarter-finals\""
+      ],
+      [
+        "Match",
+        "One tie. status is \"finished\" | \"upcoming\"; winner is \"home\" | \"away\" and controls the marker and dimming"
+      ],
+      [
+        "MatchSide",
+        "One side of a match. team: null renders a TBD shield; penalties renders shootout scores and the FT (P) badge"
+      ],
+      [
+        "Team",
+        "code is the ISO 3166-1 alpha-2 country code used to load the flag from flagcdn.com"
+      ]
+    ],
+    "commands": []
+  }
+]

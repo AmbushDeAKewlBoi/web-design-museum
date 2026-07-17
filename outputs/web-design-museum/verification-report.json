@@ -1,0 +1,220 @@
+{
+  "passed": true,
+  "museum": "outputs/web-design-museum/index.html",
+  "museumBytes": 9522637,
+  "museumSha256": "c41c1d72e953e9a63f35255c50e6fa40a67f71f85ad72efda537efb41649e7a7",
+  "vaultFiles": 324,
+  "embeddedFiles": 324,
+  "checks": [
+    {
+      "name": "Every vault path is embedded",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Every embedded source hash matches",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Every decoded source body matches",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Every UI/UX CSV row is represented",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "All authored notes are embedded",
+      "passed": true,
+      "details": 282
+    },
+    {
+      "name": "Skiper catalog is complete",
+      "passed": true,
+      "details": 106
+    },
+    {
+      "name": "Vengeance catalog is complete",
+      "passed": true,
+      "details": 60
+    },
+    {
+      "name": "AnimMaster public previews are complete",
+      "passed": true,
+      "details": 281
+    },
+    {
+      "name": "All animation technique families are exhibited",
+      "passed": true,
+      "details": 14
+    },
+    {
+      "name": "Every motion family opens its complete captured preview collection",
+      "passed": true,
+      "details": {
+        "familyCounts": {
+          "Scroll Animations": 62,
+          "Hero Animations": 25,
+          "Sliders": 22,
+          "3D Animations": 22,
+          "Navigation Menus": 21,
+          "Hover Effects": 20,
+          "Mouse Effects": 19,
+          "WebGL Shaders": 19,
+          "Page Transitions": 15,
+          "Text Animations": 16,
+          "SVG Animations": 11,
+          "Background Animations": 10,
+          "Grid Animations": 10,
+          "Physics Effects": 9
+        },
+        "mismatches": [],
+        "rendererPresent": true
+      }
+    },
+    {
+      "name": "All interface motion recipes open interactive playgrounds",
+      "passed": true,
+      "details": {
+        "recipes": 16,
+        "categories": [
+          "Hover Micro-interaction",
+          "Loading / Skeleton",
+          "Page Transition",
+          "Parallax Scroll",
+          "Scroll Reveal",
+          "Stagger List"
+        ],
+        "rendererPresent": true
+      }
+    },
+    {
+      "name": "Component Atlas has exactly 166 explicit registry entries",
+      "passed": true,
+      "details": {
+        "dataRecords": 166,
+        "registryEntries": 166,
+        "parseError": "",
+        "rendererPresent": true
+      }
+    },
+    {
+      "name": "Every Component Atlas record resolves one-to-one with no orphans",
+      "passed": true,
+      "details": {
+        "missing": [],
+        "orphans": []
+      }
+    },
+    {
+      "name": "Every Component Atlas record resolves to its Markdown note",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Every Component Atlas entry declares renderer, binder, smoke test, and state contract",
+      "passed": true,
+      "details": {
+        "factoryContract": true,
+        "invalidEntries": [],
+        "stateChangeContract": true
+      }
+    },
+    {
+      "name": "Component Atlas has no generic fallback renderer",
+      "passed": true,
+      "details": {
+        "legacyComponentKindPresent": false
+      }
+    },
+    {
+      "name": "Component Atlas interaction signatures and visual variants are unique",
+      "passed": true,
+      "details": {
+        "duplicateSignatures": [],
+        "duplicateVariants": []
+      }
+    },
+    {
+      "name": "Generated museum JavaScript parses",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Current generated HTML has a passing 166-entry browser smoke report",
+      "passed": true,
+      "details": {
+        "report": "outputs/web-design-museum/component-smoke-report.json",
+        "expectedHtmlSha256": "c41c1d72e953e9a63f35255c50e6fa40a67f71f85ad72efda537efb41649e7a7",
+        "reportedHtmlSha256": "c41c1d72e953e9a63f35255c50e6fa40a67f71f85ad72efda537efb41649e7a7",
+        "total": 166,
+        "passes": 166,
+        "failures": []
+      }
+    },
+    {
+      "name": "Free-for-dev offering snapshot is complete",
+      "passed": true,
+      "details": {
+        "resources": 1257,
+        "categories": 57
+      }
+    },
+    {
+      "name": "All museum rooms exist",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Every visual catalog has a one-to-one renderer",
+      "passed": true,
+      "details": {
+        "catalogs": {
+          "AnimMaster family stages": 14,
+          "UI motion recipe stages": 16,
+          "AnimMaster public preview reels": 281,
+          "Component live miniatures": 166,
+          "Rendered style compositions": 84,
+          "Color-system surfaces": 192,
+          "Typography-pairing specimens": 74,
+          "Google-font specimens": 1923,
+          "Product-interface miniatures": 192,
+          "Landing-page miniatures": 34,
+          "Chart drawings": 25,
+          "Icon drawings": 105,
+          "UX and stack knowledge tiles": 1555,
+          "Developer-service tiles": 1257
+        },
+        "failures": []
+      }
+    },
+    {
+      "name": "Artifact has no external runtime dependencies",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Universal search is present",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Reduced-motion support is present",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Keyboard skip navigation is present",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Source rights boundaries are displayed",
+      "passed": true,
+      "details": null
+    }
+  ]
+}

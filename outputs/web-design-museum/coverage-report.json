@@ -1,0 +1,1651 @@
+{
+  "museum": "C:\\Users\\Lalith\\OneDrive\\Documents\\psych\\web-design-museum\\outputs\\web-design-museum\\index.html",
+  "museumBytes": 9522637,
+  "museumSha256": "c41c1d72e953e9a63f35255c50e6fa40a67f71f85ad72efda537efb41649e7a7",
+  "vault": "outputs/website_design_vault/Web Design Brain",
+  "coverage": {
+    "files": 324,
+    "notes": 282,
+    "csvFiles": 35,
+    "jsonFiles": 5,
+    "vaultBytes": 4101354,
+    "components": 166,
+    "skiper": 106,
+    "vengeance": 60,
+    "animationPreviews": 281,
+    "animationFamilies": 14,
+    "freeResources": 1257,
+    "freeCategories": 57,
+    "uiRecords": 4200
+  },
+  "sourceFiles": [
+    {
+      "path": "00 - Web Design Brain Dashboard.md",
+      "bytes": 3308,
+      "sha256": "7a664878a9679c9f5752eb593d6eb21ac00f3453dd744c27c0dbd30e56627de6"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/3D Animations.md",
+      "bytes": 1192,
+      "sha256": "06771a09925c03a1f36649f8717140a1e0212912757a8d606ef50f8a350ec6ec"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/AnimMaster Public Catalog.md",
+      "bytes": 2226,
+      "sha256": "7e1d326fe7e108dec0e15678ecd279f37128b2833f4c73c981be2185eedd1f54"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/AnimMaster Public Preview Inventory.md",
+      "bytes": 45916,
+      "sha256": "ef99dfb4b5d6f59d4f297ec193fae04bd16c8130f62143b13586fef1092d5a84"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/Background Animations.md",
+      "bytes": 1167,
+      "sha256": "9b3f0d45f24c0a7b6248da5a13641fed83da58ae29cbbb8f5d0aae1bb8e91728"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/Grid Animations.md",
+      "bytes": 1167,
+      "sha256": "9328423bb02e0676935343032b147fcc6efe62daf2250bdbb08604e9b0866a18"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/Hero Animations.md",
+      "bytes": 1238,
+      "sha256": "865072231c9d45c650cc4145119d6f80b585af66bb491cf4f06c1005a052515c"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/Hover Effects.md",
+      "bytes": 1155,
+      "sha256": "d7a6d743bffaa5e06f370311fff038f1b7f9ec0107442fe3b04fd46a6bacd297"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/Mouse Effects.md",
+      "bytes": 1193,
+      "sha256": "25c36157f40552e694a19777467ec76fdfe0523746f45527f9638246caf84123"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/Navigation Menus.md",
+      "bytes": 1175,
+      "sha256": "f1bd58061b04c8a8b957860a7b08b964b51a315dfad5c8d8b5dfc91966863e1a"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/Page Transitions.md",
+      "bytes": 1167,
+      "sha256": "c3f767ee2635d35144cfd5dc819ace8bb6d8885e4f148b761b188e5b5d732f01"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/Physics Effects.md",
+      "bytes": 1177,
+      "sha256": "c74b55a407e6016e57bc1a8fcb105ce0b63c80947038fd397353475db7525b23"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/Scroll Animations.md",
+      "bytes": 1248,
+      "sha256": "6f0dbc3efa7e6c42672734eba6769da5a077a5f4216f6633b889111bf18be58b"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/Sliders.md",
+      "bytes": 1147,
+      "sha256": "f315f7820c7cfbb11c097afab4198b2d418a94a35db03f599f64d62b1adde19e"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/SVG Animations.md",
+      "bytes": 1166,
+      "sha256": "fa217a4b6ad0576dfa17257807effdd7b219287981773033d1ad4c9655ea3e3a"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/Text Animations.md",
+      "bytes": 1192,
+      "sha256": "5b869b74b65ccc508127caa457befd20286f4d5a368adf072c352cd123300849"
+    },
+    {
+      "path": "Animation/AnimMaster Technique Families/WebGL Shaders.md",
+      "bytes": 1171,
+      "sha256": "8f72c2ce4ad144535a279b115a42e838c636d432c3ee9d8a25135e21612e4dea"
+    },
+    {
+      "path": "Component Libraries/Component Pattern Index.md",
+      "bytes": 19561,
+      "sha256": "b30b45b844185fd3c5ff11b8c6bf668cd232df338e31d4acb8f1ed3403bb6fb4"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/3D perspective text.md",
+      "bytes": 2615,
+      "sha256": "3be6e0691a1d6383f905455641efa1322351fbf5d72caa31a23e11bc5f8cae25"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/3D Rolling Text on scroll.md",
+      "bytes": 2598,
+      "sha256": "5caa1648cf1ab5f0871579bd730d4cd479fcc08d247ee711bab5f145ded07b7e"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Aave token swap.md",
+      "bytes": 2598,
+      "sha256": "c3cde8462e70e5475c1348b85fac3690b27d5438a5a3ebd6cc0ed7da9622b77c"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/AI Input 001.md",
+      "bytes": 2646,
+      "sha256": "2d409f31dc1505bfa2d4d5e79000273079d9b79742332c8e4ee135b5f541d5e9"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/AI Input 002.md",
+      "bytes": 2582,
+      "sha256": "f8ddce8618df60c907c5b7c66ca555f1ff5a062234365de930e6db5bf4c3666d"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/AI Input 003.md",
+      "bytes": 2653,
+      "sha256": "610f20ed47fa6399d68e1c7d2bd92b241d78d3742f3543a9ed1c5c41ee09ee84"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/AI Input 004.md",
+      "bytes": 2549,
+      "sha256": "a3ba3a1a6037e4ede79a9c0d6fdbf1c86aaebe9f8fdda36f15514eff67a26a4a"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/AI Input 005.md",
+      "bytes": 2556,
+      "sha256": "af79347f5964e8a6c6bb85a4176bcebe958bfa41a6777cec316b69b71a56163c"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Animated icons 001.md",
+      "bytes": 3499,
+      "sha256": "773f886be96d61cd52350f07afc4806d4952c55a9aaca9f86ff95c871ef48207"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Animated icons 002.md",
+      "bytes": 2278,
+      "sha256": "e568490bccd967672db57dc136da39c5f29fe6b792943089953971ba39f5b44e"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Animated number input.md",
+      "bytes": 2605,
+      "sha256": "646fd0047d2f05405758f6bcea68f90dacb3853a58eda3e387cd0dc4f61928c2"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Animated number.md",
+      "bytes": 2416,
+      "sha256": "d17c85c103f25d1b3687c147b2207a70f66d13849e62ea420c7a58517fca3065"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Anime js scrollbar.md",
+      "bytes": 2831,
+      "sha256": "f1e51df43a1ef61548f7e660085a3fb4923e9eaf8b7efb1cfc937173e6428e35"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Apple Ai gradient.md",
+      "bytes": 2463,
+      "sha256": "f314cb72fbf5542e2ba4c938a604c45f1830faf62008cc1a3cafea037c54ec1d"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Apple carousel.md",
+      "bytes": 2561,
+      "sha256": "05c98464731478425881b4304be4aca627cd4258d141407b0636cb77b0523e67"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Apple Feature Block.md",
+      "bytes": 2616,
+      "sha256": "2a9ef1318d85f9b5925ec3ce76c3807998dcf440da6cd309021b0eb72afd7ad0"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Apple Navbar V001.md",
+      "bytes": 2453,
+      "sha256": "15c08a2f10378a5953ea759aeabc1a660304b071d73f66331362930ae6475a69"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Apple Navbar V002.md",
+      "bytes": 2609,
+      "sha256": "e598d51b1058dc6cfcb269da2f1f8f8a115d93b494e90fddc53ea77830d568c3"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Apple play button.md",
+      "bytes": 2403,
+      "sha256": "a1dea0e914788e8e717aac840f1de97f54df28d237320b178548a416af0550f5"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Apple squicircle effect.md",
+      "bytes": 2333,
+      "sha256": "fab0cad7ae911f996a0f796574b61aa79d0275e800caa012a9f620b3fee9d846"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Ascii Simulation.md",
+      "bytes": 3172,
+      "sha256": "f2bb81fb85319475dab7babd380d3fa34e5c586ca2190bfc0e2e21021fcd5dd3"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Auto Scale input.md",
+      "bytes": 3476,
+      "sha256": "cd0cf76e5b813849b16942402626d1044576a4845f6f21ad30166dbf6fd3dc6a"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Bouncy accordion.md",
+      "bytes": 2459,
+      "sha256": "a56b6b1dad578ff3f2423c043f1c5e5122b650a5a22192e4e8c78b32dd23b701"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Box loading preloader.md",
+      "bytes": 2479,
+      "sha256": "ff0104fc588fdc7f70fe56bf5a32069387a3fbe6e655fabdd087c20f01c6e8ac"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Breakpoint indicator.md",
+      "bytes": 2212,
+      "sha256": "d4ac2eebfa1594615049d9fcc59e4fdb86ce2dc26a5192ede3c07121dfc53687"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Canvas crowd.md",
+      "bytes": 2558,
+      "sha256": "e0ba19ece4a73d4136e272c9447b771404cc7d78093b5feefd881b20ed392fce"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Card stack scroll.md",
+      "bytes": 2476,
+      "sha256": "2ee47835ffe45b2ea24ead2f8bc06beb82fb344c1650bac273dcfb7d314a6b87"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Card stack with gsap and rotate.md",
+      "bytes": 2806,
+      "sha256": "4bd6414c72da0fba29b49130556b8e5d96b43bbc0c9bb9a5bc8119100a7bfb9d"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Card swipe carousel.md",
+      "bytes": 2890,
+      "sha256": "399c945ba462cf7e1b0735fe19bfda0741e8acceacf3177040322c698c1279dc"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Creative carousel 001.md",
+      "bytes": 2913,
+      "sha256": "72d17294d53ec970a072049a7c23f0b7bb72848ed530ccd55fdadc53e62f44e2"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Creative carousel 002.md",
+      "bytes": 2913,
+      "sha256": "d55a513819f673935cd1ce87c83d385cc129de794795383bb17c81a8f14a95e8"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/CssLink.md",
+      "bytes": 2597,
+      "sha256": "082f40f5630b4ba0dd878ab272e7d2e69d98ff71251993132934f0ee5c677ef5"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Custom tooltip.md",
+      "bytes": 2444,
+      "sha256": "8d7659e218441876e87ef9b5beccfdd66e29537bafca531fcb4ae6c320d0017b"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Debug Pannel.md",
+      "bytes": 2604,
+      "sha256": "2e8b60b535da11102682d6b68adb2b18d6a16db260a23ab69d91291f009565dd"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Devouring details sign in.md",
+      "bytes": 2641,
+      "sha256": "9efc5b64d101c80ad85aa96028a48c2a8a317103f92b19369e2d2f260f054fdd"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Dia Browser's Carousal.md",
+      "bytes": 2606,
+      "sha256": "9b7f0c2d727813381c2b21339e88bebfc7b237af7ab09ed7b85edf34222120b7"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Double stairs preloader.md",
+      "bytes": 2491,
+      "sha256": "a99b525356715f61dffc78357aa52cec980a4305d8bc7572f80819df011b8a5d"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Draggable snap button.md",
+      "bytes": 2699,
+      "sha256": "9bd4bf9392adff365ff7d31d3d1b78360ab893a806da0c2a36ed3581f1c6cd70"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Drawing cursor effect.md",
+      "bytes": 2641,
+      "sha256": "5495ec972bed12537ef0de925738795838a2a377d87766c4d1558a229029ec1e"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Dynamic island.md",
+      "bytes": 2523,
+      "sha256": "fe258927362a0331bee54f83b5c98f82a6c6f34312483ef009336612958f9def"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Expandable tabs navigation.md",
+      "bytes": 2557,
+      "sha256": "7d8ddcb1a78bdd9324cdfeb326ff78a3be48fc6bd0d61edd22fd301baddcff41"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/ExpandOnHover vertical.md",
+      "bytes": 2492,
+      "sha256": "a76d3742f917b5bda7f6bbb798c994aad34006f45e0d7c86fb7f7cf0fcfa3d18"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/ExpandOnHover.md",
+      "bytes": 2476,
+      "sha256": "1d9098af6ff202530d465aab37ac64b0ef9cd37be54d2a56372967799de527ee"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Family Receive button.md",
+      "bytes": 2568,
+      "sha256": "22b1a57d56318d1f4d60e6a69c2f86a7598db3c4eb88bd0c5ab2c90309e9235b"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Family wallet.md",
+      "bytes": 2508,
+      "sha256": "99571a5c97364dab5ecb2db868ec2e437a0b905b91a5d35aa8f5009f9e59ee41"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Gooey Effect.md",
+      "bytes": 2235,
+      "sha256": "4cfe5d8531c2af47009351ff116f01b56bedd81dbec9371c1036a7f8d08b847d"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Gradient hover cards.md",
+      "bytes": 2566,
+      "sha256": "c485b17c122877ba948c541d2f7e100764323f11b7cab79183b98c48a9d409b7"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Horizontal Text reveal.md",
+      "bytes": 2549,
+      "sha256": "3d8412edf8575c82629373bc25e1d61cc156d2741b75f5d2473d609a52310848"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Hover expand.md",
+      "bytes": 2610,
+      "sha256": "2678a7eb61230ff344986c0853a529cd1fa9ee39a8252742144ead5a5b729006"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Hover members.md",
+      "bytes": 2839,
+      "sha256": "49fd1124ecf343dea277abf7a0aaf538bf0ccc0ba7ade90302a2e78f2c8a79dd"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Image cursor trail.md",
+      "bytes": 2803,
+      "sha256": "0e4b809c40c24bb224cb014f3806858809b9f4c790d50ad788591748625d08fe"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Image reveal.md",
+      "bytes": 2676,
+      "sha256": "caf3a84617b152bd4eb6e6b5daed7a35d4cef897f4d459e0d313fae9dffd76cc"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Infinite canvas.md",
+      "bytes": 2707,
+      "sha256": "f4bb746afc47337bb8eab14e9dfdfeb1c9d05d4ce564a8e02cdb309a0a74a9a3"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Interactive3d Hero.md",
+      "bytes": 3145,
+      "sha256": "883a71ada12a2a7462db9fca9f03248274066cea6e69248f8d5c2da03959ff05"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Inverted perspective carousel.md",
+      "bytes": 2912,
+      "sha256": "06b88115dddc8705cab4f6feaa93650111424c3bc063e0e56562560a549e2718"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Knockout bracket.md",
+      "bytes": 3483,
+      "sha256": "969f53c38a5014d8338dce0a8c3b1a14fd3b9f66b520e33325ba80f6e9c0c464"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Loop animation hook.md",
+      "bytes": 2366,
+      "sha256": "be5d6b607c01d668ce34411d5e03bc7f717cbd4708776e2659ead3227d182219"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Minimal Card Expand.md",
+      "bytes": 2524,
+      "sha256": "f5cf06763c90c9c41e320bf14b2cb46ed291326dcc879d0764f7cfb81a53b822"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Mouse follow animations.md",
+      "bytes": 2454,
+      "sha256": "e7e4d349bbf8d75ac8c7b0b17a2cac7bece93d153ca9317fce3e56a2b2573013"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Music toggle btn.md",
+      "bytes": 2556,
+      "sha256": "dc8db26a896e4755624dd186039119f31933fa56b5312467970b50cd0c547df3"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Nextjs gooey menu.md",
+      "bytes": 2544,
+      "sha256": "a9b539715f4516db63b04160449a480a75eb7ca1faa245d6accc4dcee8e63e7d"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Nike menu.md",
+      "bytes": 2451,
+      "sha256": "7af1ef9462d2d529ff70364a9695796acb2b9f21c7cb861affdb3d0a7e1a06db"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Nike preloader.md",
+      "bytes": 2447,
+      "sha256": "7057af2b9d39f6626b6d51b691657250f870f30e9884bdf9f6ec06fc39aa0d1a"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Oliver parallax.md",
+      "bytes": 2687,
+      "sha256": "330a8fd25a5423d959fbd8c91adc2ad1cf9df8052da327e9ad44760f8136bbae"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Parallax Image.md",
+      "bytes": 2820,
+      "sha256": "ecf8a604ccaf2dc1fd449ebca11bfb21327a4d5715e8bd9054389fe49a36f4dd"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Perspective carousel.md",
+      "bytes": 2951,
+      "sha256": "683fcecc5ccb1f80cb7331aeec0cc1aa7ec523ae801e1e1b805ec482b55777cb"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Pixel preloader.md",
+      "bytes": 2457,
+      "sha256": "02cb8940412bd901e90cc1d20964e90175578fc7aa90a24e1fe6b7cca0d17b66"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Progressive Blur.md",
+      "bytes": 2572,
+      "sha256": "32c3e0b03404cc3b21de3e8bfdc2275a7307474fc0635ac58d1b9aa734fad076"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Projects Showcase.md",
+      "bytes": 2460,
+      "sha256": "59b13464f6d18b96846056bcc44aaa5627f8e57662eea0b5751e474c62d6382c"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Rolling text.md",
+      "bytes": 2525,
+      "sha256": "6e867dc3c68990b6c3010dff28b55db7d02c42d4990b82cfdfe1a355b1c8f5fb"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Scroll images reveal 001.md",
+      "bytes": 2612,
+      "sha256": "1971cde3e7d35d99ffc6e4a4a479295251cd11fdd49e0f90a7a28ee9e1d5fb2e"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Scroll images reveal 002.md",
+      "bytes": 2600,
+      "sha256": "3c0534c1123d360b027f55ba2dfda7a0b9175bc387b1b59458bf0fe36b2067c8"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Scroll images reveal 003.md",
+      "bytes": 2585,
+      "sha256": "c2b14aaf1d7ec796bcac410a2c24db8140958dfc8e7f6f9ba5d71665f3830acf"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Scroll progress 001.md",
+      "bytes": 2604,
+      "sha256": "fa030ed1ae074e0605595d71f300276550cbcc87d36b3bc623eb382a280c96a3"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Scroll progress 002.md",
+      "bytes": 2694,
+      "sha256": "350a2996df5efa66d91a0d884765f5f3917fb0ef927eec4debea76b5e04ddc09"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Scroll progress 003.md",
+      "bytes": 2694,
+      "sha256": "8e9548d832b807b47c6ee822ffdff34ee6f5b0023dfe130af2d87d75124d51ea"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Scroll reveal grid cards.md",
+      "bytes": 2699,
+      "sha256": "50f5c5831455b22c4c4e2dcadb24dedf13c45993303128b4fe0aca069f0411a0"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Scroll with fade effect.md",
+      "bytes": 2394,
+      "sha256": "7917e94a56b702d5b191316b7f5c744fae24fb7d6c3951a90036371283729d84"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Shadcn clipPath Carousal.md",
+      "bytes": 2787,
+      "sha256": "b7207d536bb159f76f05d1ee2d0ad92672e17d0844d796d5d65fa0c4aac747eb"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Side Scroll Navigation.md",
+      "bytes": 2660,
+      "sha256": "adaa302e3a8d774308026dfad57fc20fd4f8d4285d34251d61287e11ae8a6ea8"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Siena parallax.md",
+      "bytes": 2548,
+      "sha256": "2f22655f61d340bd017f73c886e83a16389bbfa986859c0941e33262c3029307"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Skiper Number flow.md",
+      "bytes": 2803,
+      "sha256": "302ddc9a54c5fe2829f757f931a1a9c7d3834d409ad50f3a3a11ba66c896fdf5"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Skiper UI Catalog.md",
+      "bytes": 34529,
+      "sha256": "83a06472a7d414ccd4229063f0a424c9bee526efc3d301217ce270b7fc556194"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Smooth caret input.md",
+      "bytes": 3077,
+      "sha256": "886b4a8c450a2c6065d7f2d2d57280425d60a1cf1ec30e4c87fef1eef6480b77"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Stairs preloader.md",
+      "bytes": 2430,
+      "sha256": "0ef3c6393be29871d4990edea346023850f75a9ef5f0187267db553f165d38a4"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/SVG clip path mask.md",
+      "bytes": 2384,
+      "sha256": "21abef2af6ea9c038f03f2a64affd8ae424d926d157f2e3e8f5b617d1624e1e1"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Svg follow scroll.md",
+      "bytes": 2723,
+      "sha256": "5eae71e2cbe9bcb5d76a3a9949726c78cfa21b7ba48b9b028dc12f51c4c0581d"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Team showcase scroll.md",
+      "bytes": 2568,
+      "sha256": "52b6def1866066e61d65f0e2b811b03bfe426264e288786963e23cb7a823bf05"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Text reveal box.md",
+      "bytes": 2717,
+      "sha256": "085c940a2897d0fb935ed6b7d04d3be5bdde778d8d655293e351c95d772f3720"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Text roll navigation.md",
+      "bytes": 2490,
+      "sha256": "bef4bac841203dbfc75e2f5a51ceb01b181c2cf3586722af53b97f0e0ba1f4cf"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Text Scroll animation.md",
+      "bytes": 2457,
+      "sha256": "19b3c83e1c16c1b522c8a1739fa48bbb08af2813ba63e450e8027f9db7459773"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Theme toggle btn.md",
+      "bytes": 2540,
+      "sha256": "9f86993d36ac9e4e9638d2c402909f74cab1670f6dc2b1f6d03928695ce431f8"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Theme toggle buttons.md",
+      "bytes": 2509,
+      "sha256": "8c3dbac6584a055bbd1086b0f4017de1c74d21ab7b77e62ce8f05247625cddbb"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Things drag and scroll.md",
+      "bytes": 2848,
+      "sha256": "b366250bc61b0caf3145b35971053dbc5d5815003c49911cdde9a8cd5891e2e3"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Tik tik color list.md",
+      "bytes": 3013,
+      "sha256": "a5d65fdf73a9d21db6085270d22f5eabe5f7fd8eb7a8a511022b2357cfff8c91"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Timeline calendar.md",
+      "bytes": 2676,
+      "sha256": "18c34d3670f8371ecf115024632472ef128636331fc699c4c1f728126acd80ea"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/UniSwap Country Dialog.md",
+      "bytes": 2827,
+      "sha256": "fb9e1f637215ccdfa0542b5ac29193fa59a292e7872fea91ddd42ce3b727b90a"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Vercel Command Search.md",
+      "bytes": 2594,
+      "sha256": "d92732f8b419b76aea6d40f8433821d58afd59c2395e51259a35190798223092"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Vercel Liquid simulation.md",
+      "bytes": 2544,
+      "sha256": "ad660139fdb35946717d95584ec4cf4ce7606be0924efac6b2afa979f4d8a9ed"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Vercel navigation bar.md",
+      "bytes": 2569,
+      "sha256": "21324b8bb52219b72ed2ad436123ce0646b6de7741e801bfb8d94ab3241ecf10"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Vercel scroll with blur.md",
+      "bytes": 2648,
+      "sha256": "fc6d54d0c438d033181cd8ab2e34e3bed7abab72ac229154c51a2babaed8876e"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Vercel Tooltip.md",
+      "bytes": 2567,
+      "sha256": "c17af6287062b8c99706281c9d1a4f2b6124fd7703e0e2572c831f6243afc1cb"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Vertical tooltip menu.md",
+      "bytes": 2530,
+      "sha256": "9ad3566e7afed3c48409df45c512abbc4a6212a134dcc3bd03582312bba6c0cf"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Video player 001.md",
+      "bytes": 3033,
+      "sha256": "ffb3f74687a2203bde6c31e1324b10a001346f5a13794f0a97c43028328a6376"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/video player 002.md",
+      "bytes": 2538,
+      "sha256": "803b060aa3b69ce90e5291728aa9c9ff3dc667d7d2a23ab47f2d92b07caa5570"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/video player 003.md",
+      "bytes": 2693,
+      "sha256": "101eaee825ced9ac098554a792dfdc0fa0d578f5c1a385988ab548a4280acbac"
+    },
+    {
+      "path": "Component Libraries/Skiper UI/Words preloader.md",
+      "bytes": 2484,
+      "sha256": "2cc8f01781b47587cf674c3f1bdd828e3437bf15c9d435fb907c84c95a1229c2"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Agent Bento Grid.md",
+      "bytes": 2154,
+      "sha256": "482cb9b18740124828aac73bde52522d6b42ac54fed76b50eb8f2ecfb5856bd2"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Animated Button.md",
+      "bytes": 2556,
+      "sha256": "5f79e21ab0f0cbb92b8d002ef039b42618f128f10eadf96719ef0bb7d1d94285"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Animated Footer.md",
+      "bytes": 3852,
+      "sha256": "ccc6ae8427d94238401627a2e13f896c5eaafcd670e78e4bcd53b5a38ae83d02"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Animated Number.md",
+      "bytes": 2336,
+      "sha256": "fb825967a1668bb37b55864542639b1ff3a8f3754239898f82667f2656563a04"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Animated Rays.md",
+      "bytes": 2146,
+      "sha256": "6eb21450a81edbea549d6048e913b79dd41ffc7161dc47fcc314330dad401fe2"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Animated Tooltip.md",
+      "bytes": 2503,
+      "sha256": "e05b25a1fca24e2a08b90c29c1d55f62003084a6fdd47eb4309201affeb43f9a"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/ASCII Glitch Ripple.md",
+      "bytes": 2602,
+      "sha256": "32a9f544c9fc39b0a123b596b47b26e2787d52e397b169771a4baff8269bf9ca"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Aurora Hero.md",
+      "bytes": 2131,
+      "sha256": "868e3bbc90481ec31493d8091950ba099eccecb171d7c14ededcca1057135c11"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Candy Button.md",
+      "bytes": 2121,
+      "sha256": "0f9652ebebbed08a9041997550dafa96716d8ae86bc9fde7561dadd895d39d33"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Corner Button.md",
+      "bytes": 2393,
+      "sha256": "41708cd83c844dc6e87bce2b1105f5d461942f72323bdc6df07877ee0d6b17fd"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Creepy Button.md",
+      "bytes": 2174,
+      "sha256": "08640c87eac8ed9238c9aedbe0c1c9924fbf23e9401360e20f69b1a4d4c25270"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Cursor Card.md",
+      "bytes": 2489,
+      "sha256": "ba490fbacba04fef92a5deb58eb3b3e1b30562567380485d08134fd4fdfebbc0"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Cylinder Carousel.md",
+      "bytes": 2696,
+      "sha256": "b9ecbe54b40540fcda453ed92edbf4371967a1f474104f853b683e7e5a11ee9e"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Diagonal Carousel.md",
+      "bytes": 3685,
+      "sha256": "a9a21a192eff183444242257e871d858c591bcb1bb38a9d3c1536f55dfdaed0b"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Elastic Stack.md",
+      "bytes": 2379,
+      "sha256": "5de2ef1b37a3f26e234ce28fe5346808a309dfd89a72c80ad0b82475389307fc"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Expandable Bento Grid.md",
+      "bytes": 2185,
+      "sha256": "50e874c7439b362c41e58a232d9b4dec97f468d815a3c6a21d3b7754692d5caf"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/FAQ Accordion.md",
+      "bytes": 2107,
+      "sha256": "2a883994e79393755980a31a7861a0f156b879ce190a453d8583dc51c23305c5"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Flip Fade Text.md",
+      "bytes": 2369,
+      "sha256": "ccc2f0e1bf9dd316fd51f6a7b705a1aec25c95e77392d1305a0726e81913b932"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Flip Text.md",
+      "bytes": 2505,
+      "sha256": "b97d19bec7748535e5158ecb212ad64a6d4accbb52ce8b6c2a48fa0c9dc3c3ce"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Fluid Morph Background.md",
+      "bytes": 2381,
+      "sha256": "636b35f1005e5bbe4f986b8c9cf88ac3166214a0e5be04b5c6a3ec4d49dd5122"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Folder Preview.md",
+      "bytes": 2715,
+      "sha256": "c32a27972e3402b8a304e243dac7f90a5693ebd24783df3c301e695de18dae98"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Generate Button.md",
+      "bytes": 2350,
+      "sha256": "e6ac528b58be3fbab14b98584d9a67987bcee79f7896d56e1e12200ae12f8466"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Glass Dock.md",
+      "bytes": 2168,
+      "sha256": "d20345a350fc48acf1f2f6e0d4540670e4acdcfa7f6383cac94671c068439cc8"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Glow Border Card.md",
+      "bytes": 2270,
+      "sha256": "3cb3b833cffa595ace67631a65b1c9fe77c737992de87a43a40223aab7a025b6"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Gooey Search.md",
+      "bytes": 2996,
+      "sha256": "bac0c735a63035a2b88afbd49fc04edbdba73b13c5481dbf6a90f7ab18d14c60"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Image Collage.md",
+      "bytes": 2622,
+      "sha256": "6c0d5286c8d79432950cd766fb5976d35e526a64131f74acbf97ddbb5d4c5ca7"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Image Reveal List.md",
+      "bytes": 2519,
+      "sha256": "88ec9fdb831ff30f28f6c3abbc4f825f2511f1b28b57ab9471bd25d9450824bb"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Image Scatter.md",
+      "bytes": 2661,
+      "sha256": "517ec4c0d74a37176dd806461f1dd4e5f6d125fcbd00111e2fbcae4a31b59076"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Image Trail.md",
+      "bytes": 3168,
+      "sha256": "f83328ff7c6bae0997f95274cb0594a5c7bf1f0ac258ce2ed06d5719f9a38043"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Interactive Book.md",
+      "bytes": 2343,
+      "sha256": "d0988e5d02192ff243e9a2fdc04abd11c42a4d829c2372152e38295e749495b0"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Interactive Keyboard.md",
+      "bytes": 2070,
+      "sha256": "a58c794d9ea4e8b2d676bf8d709fa82a0fca56faa278db25f367fc15c2fb0b4f"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Interactive Particles.md",
+      "bytes": 3195,
+      "sha256": "c49c7248902d78f4574956df1079f1a66d908b6be360f900492dccc772313835"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Kinetic Text Loader.md",
+      "bytes": 2211,
+      "sha256": "cc1d5640ce124f7d7189fd9aef5988d8ca4377c1b19d61990a6cdf5d967013b7"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Light Lines.md",
+      "bytes": 2137,
+      "sha256": "5c5d9aec5f1843e687dd217fdd3d9438cddfb87bde3a8b427d58186bfae4d2b1"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Line Hover Link.md",
+      "bytes": 2265,
+      "sha256": "b66eee4d591f84a7da8ec5b468101ad2a09c4875557cf5f846a3fd7165d9bfc7"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Liquid Metal.md",
+      "bytes": 3070,
+      "sha256": "f79ae9ccb908d57ec3527f4942d54315a7874ae1c0f702c622cc5f0d3438de63"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Liquid Ocean.md",
+      "bytes": 2397,
+      "sha256": "58df13e7fcf85e3020489edeb941c1f048850f030b41976a06bf55776169dde6"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Liquid Text.md",
+      "bytes": 2224,
+      "sha256": "fa511da78374592731e708a89249b5a38fe55ce316879fb0c3038086ac7a34c3"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Logo Slider.md",
+      "bytes": 2323,
+      "sha256": "79c07b99cf5cc2a04fc383bde79d29a7dba9026e8439112ec757f7524cdd7dd9"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Magnetic Spotlight Marquee.md",
+      "bytes": 2904,
+      "sha256": "e15ea99058b8c20c3a835ee7fbe371f48681ab8b9c3206b461f61ae0724e5438"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Masked Avatars.md",
+      "bytes": 2287,
+      "sha256": "8579bbaaa452fa0d2ce04c1861b4a1357a20440078c6cd0fae9447593758ef4d"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Morph Text.md",
+      "bytes": 2393,
+      "sha256": "18566fd7f3685fb1f92f306aa8eec1d6bacd304364dac7f0b17185e2ac1879d5"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Notch Navbar.md",
+      "bytes": 2233,
+      "sha256": "0142a216e214568abea8c51af33aa0fa0564f5978cff0d96e94f0c05c197345d"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Perspective Carousel.md",
+      "bytes": 3608,
+      "sha256": "2e6cc4dc640ae367b28f3150ba8b47606ecc03c3d585440ac3cf2525a1add72d"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Perspective Grid.md",
+      "bytes": 2207,
+      "sha256": "1f74a6c3dfa8906b98573d58b18fea974ccb736a9c5a0185e0c9373607a5b34c"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Pixelated Image Trail.md",
+      "bytes": 3385,
+      "sha256": "17c17e92d2135ad0f24943959ad0577f940451d4172951b6e25e800514c415f4"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Pop Button.md",
+      "bytes": 2112,
+      "sha256": "5932daa80e26232336a59fd58624e825aa5c658f003c4a2b1a08fdd84a3740e9"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Radial Glow Button.md",
+      "bytes": 2145,
+      "sha256": "a4ebe91d5ae5793a5d6d94de4bdcd49408d4b0f10828e627063c605575dc091b"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Ripple Displacement Slider.md",
+      "bytes": 2600,
+      "sha256": "4c98bbe0605d0928a6cd248b50010d3e8fc3682024d58ac0f9cb91b97a3b1dc6"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Scroll Dissolve Reveal.md",
+      "bytes": 2632,
+      "sha256": "7ebb54d764672caa54b6724c5e29e6fff1628a0efe70ad101e1699a634a1a06d"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Shared Tooltip Avatars.md",
+      "bytes": 2220,
+      "sha256": "eca097f57b04481e510af758ec02dfd8521a749fed9a1b81ff46024a7ca74a93"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Social Flip Button.md",
+      "bytes": 2303,
+      "sha256": "89d31a25badc46a113af3503ec83148dcde98e9ad5f03c8c7b8f93a2dd6fd99d"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Solar System.md",
+      "bytes": 3644,
+      "sha256": "c27ac9e69b7f6fcd0e1c83af1cdcc1ab271f534b30051a8bdb146cf0a6c8dfcb"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Spotlight Navbar.md",
+      "bytes": 2237,
+      "sha256": "bbc36e8243b49fb1720e1b95a7633c2bf65e3b61f1cdb25a9892fc0543274deb"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Stacked Logos.md",
+      "bytes": 2172,
+      "sha256": "7dc67d5c414c0985ad4f9305ad7e8c9204bd69a7b1d3f24040ae61abb6012fc8"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Staggered Grid.md",
+      "bytes": 2278,
+      "sha256": "10ec0cee0062cd6936613592d1e4e77b459f2fccda71703079d0c42976abe1a1"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Testimonials Card.md",
+      "bytes": 2282,
+      "sha256": "c35cf0446753cf7265a512dc599e57f2d6c7a651492911a78670d05546c6a381"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Twisting Ribbon.md",
+      "bytes": 2634,
+      "sha256": "2f4e96f89375037198b90c4c8836ec54fc9bc1abae0701b2eae056d4bb0f726c"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Typing Keyboard.md",
+      "bytes": 2177,
+      "sha256": "869798f5bb70fdf08019f88200d932ef5a71f8b86487b5939a0e5ff5cb86acdc"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Vengeance UI Catalog.md",
+      "bytes": 8286,
+      "sha256": "b8020a702d8ea6ccebc2db6e729c922de9a69b20fa4597803e874059614d63f8"
+    },
+    {
+      "path": "Component Libraries/Vengeance UI/Wave Grid.md",
+      "bytes": 3191,
+      "sha256": "9c46e69f4afeca7f9469c56bca745e939d9058c454c28e47973a5e90f7032246"
+    },
+    {
+      "path": "Foundations/Accessible Carousels and Sliders.md",
+      "bytes": 914,
+      "sha256": "07785a6237f43fd12ecf1c9fe8999a2c1fc05e5be375f86e1a7c72829af00ed2"
+    },
+    {
+      "path": "Foundations/Accessible Motion.md",
+      "bytes": 1189,
+      "sha256": "086786fde7fef4475776f9a6b28d0b72c871f8ced25f2a08d33ff7c7938ba5c5"
+    },
+    {
+      "path": "Foundations/Animation Performance.md",
+      "bytes": 1072,
+      "sha256": "3334704cd089aec1691c6109689366c26234f3a7eb6abd59d4fa3461cedb42f1"
+    },
+    {
+      "path": "Foundations/Choosing an Animation Primitive.md",
+      "bytes": 657,
+      "sha256": "e43970316ec06ee33053050f2bbdf0a86c6d09ce6a0c9228ca2681d8f99f4768"
+    },
+    {
+      "path": "Foundations/Component Adoption Checklist.md",
+      "bytes": 573,
+      "sha256": "a7a53d5fa0744b36fc4b48d5014fdbc869087b5463105b3b362079544f297782"
+    },
+    {
+      "path": "Foundations/Progressive Enhancement for Visual Effects.md",
+      "bytes": 684,
+      "sha256": "9468901884083edea5716f0028945ef07e2e33372aebbac4e9131a6d9f8e6bb8"
+    },
+    {
+      "path": "Free Developer Resources/Analytics, Events and Statistics.md",
+      "bytes": 7355,
+      "sha256": "47e2e0263e5a47e0c082f0b5090687a81cacd80140fd3d13e713a9744badb2b7"
+    },
+    {
+      "path": "Free Developer Resources/APIs, Data, and ML.md",
+      "bytes": 30095,
+      "sha256": "dc2505fefc6bfa99f1e3f0f8c44d8fc26a9fefc12ff11b6d9632d836eaeca9e1"
+    },
+    {
+      "path": "Free Developer Resources/Artifact Repos.md",
+      "bytes": 1648,
+      "sha256": "ee64dbc99bedb11b9b504c0357fdbaae20ef03023bc87ce9f8c58aad89671632"
+    },
+    {
+      "path": "Free Developer Resources/Authentication, Authorization, and User Management.md",
+      "bytes": 6071,
+      "sha256": "ba7175c94a2fd83db8910663d18f5017a46f43409beda0bfdccbb0e1318d7c85"
+    },
+    {
+      "path": "Free Developer Resources/BaaS.md",
+      "bytes": 4204,
+      "sha256": "ac02d725b67861d7bd16e5b1da0c181321c8ab9e5f1fce2a5009f7e99961c558"
+    },
+    {
+      "path": "Free Developer Resources/CDN and Protection.md",
+      "bytes": 2984,
+      "sha256": "24a7ff96d68ea39088411eda2faaa03383348832e14c243ec24c2495a9a5b8ae"
+    },
+    {
+      "path": "Free Developer Resources/CI and CD.md",
+      "bytes": 4673,
+      "sha256": "307024bb466e5fca64fda16111e76f145f5a12ccadd3d55d19d1658c4f69f76e"
+    },
+    {
+      "path": "Free Developer Resources/Cloud management solutions.md",
+      "bytes": 1960,
+      "sha256": "1e93e9ba55f395864b8538485a23c9b4abf5d570899e558bb15e487d2fd3786d"
+    },
+    {
+      "path": "Free Developer Resources/CMS.md",
+      "bytes": 3390,
+      "sha256": "f5696f39cb7ec5721f4dfb7f0ee74156c808490947b91af56510ffc274031d5c"
+    },
+    {
+      "path": "Free Developer Resources/Code Generation.md",
+      "bytes": 2147,
+      "sha256": "41c96c29d6a5e026e30896a5b727a6023a9761dca49d939c840f5db8795a2be5"
+    },
+    {
+      "path": "Free Developer Resources/Code Quality.md",
+      "bytes": 4329,
+      "sha256": "1d34f6343df0a47984264c9e6bf788365b44b5a117fcf21c3f7c490f7f722c26"
+    },
+    {
+      "path": "Free Developer Resources/Code Search and Browsing.md",
+      "bytes": 1325,
+      "sha256": "2d860f2d3d0786f19121674db04ae512823b2eb7b4be52121d7cab8741ca2f4d"
+    },
+    {
+      "path": "Free Developer Resources/Commenting Platforms.md",
+      "bytes": 1314,
+      "sha256": "cc73403d3623c33062b37b1df2b0604825de1fefc617f2068c0ff33432bd7df2"
+    },
+    {
+      "path": "Free Developer Resources/Crash and Exception Handling.md",
+      "bytes": 3019,
+      "sha256": "bca75c8a3be542f3d79ebcf5638da6fc291220b83dac0aa6baaaedb2c0bc289b"
+    },
+    {
+      "path": "Free Developer Resources/Data Visualization on Maps.md",
+      "bytes": 3624,
+      "sha256": "a43aff40f3bed35c7b5b0e2dd563c093095db723544628ef8fe24c6ca403bb08"
+    },
+    {
+      "path": "Free Developer Resources/Design and UI.md",
+      "bytes": 5403,
+      "sha256": "af9cbb1d6673c8e07ba649a4a1d98afeeff2333df55788b64907d912b24cf51f"
+    },
+    {
+      "path": "Free Developer Resources/Dev Blogging Sites.md",
+      "bytes": 1307,
+      "sha256": "19942dc53283ff063b698d81b096d7db4f862ba7bced3fff9c1ba04c92575ea9"
+    },
+    {
+      "path": "Free Developer Resources/DNS.md",
+      "bytes": 3829,
+      "sha256": "88aa40b933f1a3b98ef683c8011871916b1308654eeff4a0526cf3f0a55d8e37"
+    },
+    {
+      "path": "Free Developer Resources/Docker Related.md",
+      "bytes": 1161,
+      "sha256": "49ef0918cfe75211b95bd33c81bd46e02dde753c8e0f5c211d66b003ddfaf4de"
+    },
+    {
+      "path": "Free Developer Resources/Domain.md",
+      "bytes": 975,
+      "sha256": "290c13f5c986d38c2e0c8fd07c5b95b4ae99e7aca6d09ecce601fd743daa49e8"
+    },
+    {
+      "path": "Free Developer Resources/Education and Career Development.md",
+      "bytes": 4405,
+      "sha256": "d53af95a23bbdb15a17639e5855d483c8d175e9e12319cc320c1a3f1780c52b6"
+    },
+    {
+      "path": "Free Developer Resources/Email.md",
+      "bytes": 10418,
+      "sha256": "b4dcc62dab4ef5f5cf7d983f8e155357cebab4fd16e76ee588fc856d5fcbfd6f"
+    },
+    {
+      "path": "Free Developer Resources/Feature Toggles Management Platforms.md",
+      "bytes": 2707,
+      "sha256": "18ac73dd9a08f02c5a30ab485e6dadfc02ed1fe8afc4c3501574001c654e0683"
+    },
+    {
+      "path": "Free Developer Resources/Flutter Related and Building IOS Apps without Mac.md",
+      "bytes": 1302,
+      "sha256": "cbb5f993238be0b34d79810e22583eb429f4b067d262c046ad1cbaf8cbaa6312"
+    },
+    {
+      "path": "Free Developer Resources/Font.md",
+      "bytes": 2123,
+      "sha256": "617ea5a9d0990a1087883c518affa39db0f2a4a56406b9bde20913691461ad00"
+    },
+    {
+      "path": "Free Developer Resources/Forms.md",
+      "bytes": 7302,
+      "sha256": "b9114d35e7195d8b8947709153e9ab933d09a82f2a6677e7f261c8d7b699869e"
+    },
+    {
+      "path": "Free Developer Resources/Free for Developers Index.md",
+      "bytes": 6099,
+      "sha256": "517a5b3c0772a5a37a6d373602ef23003ad38773336e3094b4d7d90761d25e11"
+    },
+    {
+      "path": "Free Developer Resources/Generative AI.md",
+      "bytes": 6659,
+      "sha256": "e389f453979633fe96f2f9a56de32fde6af30d9d38df8df018cb6725f63eff80"
+    },
+    {
+      "path": "Free Developer Resources/IaaS.md",
+      "bytes": 1472,
+      "sha256": "c28ed6da146c55f332608f484f80e7577ae4f114dc05693a2cd0e75e36880502"
+    },
+    {
+      "path": "Free Developer Resources/IDE and Code Editing.md",
+      "bytes": 8480,
+      "sha256": "072fae6b789c9d0ae12c00bb7d52e593c9e76ab58070b9581d431293e3a328b8"
+    },
+    {
+      "path": "Free Developer Resources/International Mobile Number Verification API and SDK.md",
+      "bytes": 948,
+      "sha256": "d230f9e4ed5031fd226f8ff28607627121f0945b9eb839315c1fc52c280ae0e3"
+    },
+    {
+      "path": "Free Developer Resources/Issue Tracking and Project Management.md",
+      "bytes": 11471,
+      "sha256": "91221d143a41fcaf019d924ffbb67486f12b1426eb6fb037e43665dc41826c8d"
+    },
+    {
+      "path": "Free Developer Resources/Log Management.md",
+      "bytes": 1913,
+      "sha256": "64cab00268022af953875ba2d4ce01b7ac33ecc56236245ed525e9e99b43347e"
+    },
+    {
+      "path": "Free Developer Resources/Low-code Platform.md",
+      "bytes": 3142,
+      "sha256": "79cff9d3ebe76e97f7c49a064166275460b86205f08742b2e6cb461214c880ec"
+    },
+    {
+      "path": "Free Developer Resources/Major Cloud Providers.md",
+      "bytes": 11431,
+      "sha256": "2b36ffd767409d2a9bfdb0fe023f88993082afc463f26721eea86a450565aa98"
+    },
+    {
+      "path": "Free Developer Resources/Managed Data Services.md",
+      "bytes": 6064,
+      "sha256": "79b2159f5289d94d731eb278e4e245765550ffa028623910fdf24b2041878d41"
+    },
+    {
+      "path": "Free Developer Resources/Management System.md",
+      "bytes": 1768,
+      "sha256": "8d1ece46cc782b47ee2688305254da19555f32bbe36cd244d433dfe7672ccf2f"
+    },
+    {
+      "path": "Free Developer Resources/Messaging and Streaming.md",
+      "bytes": 4999,
+      "sha256": "fb1c76fe7c104f6ea5366e15475c836ca6387088364a441557f6baacd43c0114"
+    },
+    {
+      "path": "Free Developer Resources/Miscellaneous.md",
+      "bytes": 4987,
+      "sha256": "3898e0357db939af19995eb78b5fc42968a1389192220f2a7c10314e5c4904e9"
+    },
+    {
+      "path": "Free Developer Resources/Mobile App Distribution and Feedback.md",
+      "bytes": 1591,
+      "sha256": "985bf8a8afbd8a104ddabba774bd0430c433b523a4b5efd3f2fc00bb4ded7f99"
+    },
+    {
+      "path": "Free Developer Resources/Monitoring.md",
+      "bytes": 10597,
+      "sha256": "c4f23e56354dd0200efdf9707c33e486df5351094c8dd9a7c806d2517f216b75"
+    },
+    {
+      "path": "Free Developer Resources/Other Free Resources.md",
+      "bytes": 2890,
+      "sha256": "dbd13169309fee29ddbc031a65f616fbe612b82a22e946730618bd9909ba36a5"
+    },
+    {
+      "path": "Free Developer Resources/PaaS.md",
+      "bytes": 5178,
+      "sha256": "8116e0a9ede5e28b679db97389c85c67d445e205c1fb7fbf207ea65597d917c3"
+    },
+    {
+      "path": "Free Developer Resources/Package Build System.md",
+      "bytes": 1018,
+      "sha256": "1edb2e5a7ea8be15fd69a74b6ef87a818f5880282d548d5003a480f6141a1282"
+    },
+    {
+      "path": "Free Developer Resources/Payment and Billing Integration.md",
+      "bytes": 3833,
+      "sha256": "bbc6292604a92b8b2872a81e96e4029575677e61f986b123a48afa74b8eda624"
+    },
+    {
+      "path": "Free Developer Resources/Privacy Management.md",
+      "bytes": 1705,
+      "sha256": "e16832fe646ba003d7389d13ea75a99b264c5a34b793b979d2fd08558c69ef97"
+    },
+    {
+      "path": "Free Developer Resources/Remote Desktop Tools.md",
+      "bytes": 1106,
+      "sha256": "b23a1f78707c2753e95dfba2424e6de1f5d3fa565db3aade040cb5d4095c667b"
+    },
+    {
+      "path": "Free Developer Resources/Screenshot APIs.md",
+      "bytes": 2096,
+      "sha256": "2efdadc2b071873844051bea73291a5b60c262e30a8797ac9d54811e19adeadf"
+    },
+    {
+      "path": "Free Developer Resources/Search.md",
+      "bytes": 1411,
+      "sha256": "2ddaf26d9a3874d608c92b28ca2b964da3d0d11a55acc39babfd3bb1a7743008"
+    },
+    {
+      "path": "Free Developer Resources/Security and PKI.md",
+      "bytes": 7150,
+      "sha256": "8cdaa548fdcdebd25803575ef2399974fad9d9fa8e4ca75992e33063e8ab4d53"
+    },
+    {
+      "path": "Free Developer Resources/Source Code Repos.md",
+      "bytes": 3104,
+      "sha256": "00963f9d5867f77c93e03aae0f2c2f870c94f5c83df8f1e47c2c1d428a26671f"
+    },
+    {
+      "path": "Free Developer Resources/Storage and Media Processing.md",
+      "bytes": 10313,
+      "sha256": "3bfe7f9ee85c2f8d04cc5d7b64c6ffb029a11e46093a4444b59591432e16c53f"
+    },
+    {
+      "path": "Free Developer Resources/Testing.md",
+      "bytes": 7231,
+      "sha256": "1aa2585e2e5954c7d55205982a4d46fd59e316b5d064b4551a8a42e1c09a0fec"
+    },
+    {
+      "path": "Free Developer Resources/Tools for Teams and Collaboration.md",
+      "bytes": 15070,
+      "sha256": "9ef65aa61ea673e3a234b217b83f6d8ed707bb1a29fcb3b8e71acac245d56eb4"
+    },
+    {
+      "path": "Free Developer Resources/Translation Management.md",
+      "bytes": 2609,
+      "sha256": "508379dfd2969278918c788449f5e39878027b897d15e9e8979bcb7cceb56395"
+    },
+    {
+      "path": "Free Developer Resources/Tunneling, WebRTC, Web Socket Servers and Other Routers.md",
+      "bytes": 4020,
+      "sha256": "cad45d0a3161ed92d3925caf2592d8e3933a6a4d4c1fd835789779c4a0c01ed0"
+    },
+    {
+      "path": "Free Developer Resources/Visitor Session Recording.md",
+      "bytes": 2173,
+      "sha256": "40737593d5c16796fd3844adfa88881514fab741bf59228c399e02358ad2905b"
+    },
+    {
+      "path": "Free Developer Resources/Web Hosting.md",
+      "bytes": 4899,
+      "sha256": "99c017706af43e87148963e7038906ec52e20bc34f2eec8f83f62ac42b1aa9e0"
+    },
+    {
+      "path": "NotebookLM Slide Design/Artistic Avant-Garde and Energy Styles.md",
+      "bytes": 2361,
+      "sha256": "38d65526046e8da18220a5ea0e054cdf3251d892c765b64f535b4c7c3aac15e5"
+    },
+    {
+      "path": "NotebookLM Slide Design/Citation Verification Gate.md",
+      "bytes": 2803,
+      "sha256": "dcc09d8cd02afcff0404ac6e5faddf88bad02652eb96d5bbd8ab017db9e9fb27"
+    },
+    {
+      "path": "NotebookLM Slide Design/Editorial and Business Styles.md",
+      "bytes": 2318,
+      "sha256": "450914491eea336776a575f40419b352a7d500daf66baaa1d6fb8baf2163c75e"
+    },
+    {
+      "path": "NotebookLM Slide Design/NotebookLM Slide Design Index.md",
+      "bytes": 2735,
+      "sha256": "577f567246863de488ae4c7db79a79953c3666e288c16b72c2704f3ea19494db"
+    },
+    {
+      "path": "NotebookLM Slide Design/Pop Youth and Typography Styles.md",
+      "bytes": 2429,
+      "sha256": "a15efc032b9558f556a67eb4aa67a080073e46d3225f57aead4f43c4ed710690"
+    },
+    {
+      "path": "NotebookLM Slide Design/Professional Product and Calm-Tech Styles.md",
+      "bytes": 1946,
+      "sha256": "f2197a280167b07722cb33259079dfd30848ba307e6e1916d29f0edb07a2eb4e"
+    },
+    {
+      "path": "NotebookLM Slide Design/Prompt Construction Playbook.md",
+      "bytes": 3292,
+      "sha256": "7253bc07741b04792834397836f36c0a3667b8b3e1a74514a39698914bdf6d2f"
+    },
+    {
+      "path": "NotebookLM Slide Design/Source-Grounded Slide Workflow.md",
+      "bytes": 2079,
+      "sha256": "2b2210968083c94c800f534a9fcffe594f211059fc89beaa67ec29eb6a918b1f"
+    },
+    {
+      "path": "Sources/_data/animmaster-public-examples.json",
+      "bytes": 89642,
+      "sha256": "8f8e2146086ea6aba705e178d8e62cc7e48b886edcbfd47fdb429e2d9588c472"
+    },
+    {
+      "path": "Sources/_data/free-for-dev.json",
+      "bytes": 349580,
+      "sha256": "798a281aa7c3206ebb2a9ecc2d6cf4e5a9ab931c79d6b2f5e17122eba2427a6c"
+    },
+    {
+      "path": "Sources/_data/notebooklm/awesome-notebooklm-prompts/LICENSE",
+      "bytes": 1084,
+      "sha256": "361927a989afd89d02dcb4d601fe1b37a898b21af2747dda9fbc584598a29d4b"
+    },
+    {
+      "path": "Sources/_data/notebooklm/awesome-notebooklm-prompts/README.md",
+      "bytes": 39074,
+      "sha256": "f91d91e49682fbea982a9bb7d9c94bfb788f911fedfc14bc92c8a027e31ef4c6"
+    },
+    {
+      "path": "Sources/_data/notebooklm/citation-check-skill/LICENSE",
+      "bytes": 1084,
+      "sha256": "413895eb3816a588e0e9f7c4cdad2337ab3eca7baff202907366efd23c90eb6b"
+    },
+    {
+      "path": "Sources/_data/notebooklm/citation-check-skill/README.md",
+      "bytes": 4480,
+      "sha256": "fb00f55e693ec14eb228285ee5c3a809a83f895c0dab113dc3110be3c3d67fcb"
+    },
+    {
+      "path": "Sources/_data/notebooklm/citation-check-skill/references/citation_schema.json",
+      "bytes": 4980,
+      "sha256": "f43258ac3644b9e0571914792991d65e1641bb5e7f288ff5b0bc11db4469e870"
+    },
+    {
+      "path": "Sources/_data/notebooklm/citation-check-skill/SKILL.md",
+      "bytes": 21161,
+      "sha256": "77f3ba27dcbcf504134c775bd058742171c6d4f305621507dd194f1c32c16864"
+    },
+    {
+      "path": "Sources/_data/skiper-components.json",
+      "bytes": 122836,
+      "sha256": "dd47363655883cf91c60370bfba84ef10574cb54a401f53c8db8faef2c5740a0"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/app-interface.csv",
+      "bytes": 9743,
+      "sha256": "2a17ef810dab715ce1f339861817a8fbe3ccc38142b70517301e874803e838ac"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/charts.csv",
+      "bytes": 19365,
+      "sha256": "a70ef7460b0eaaea8614f86a0d09a4bc38b467804179762464b5ca45b491baac"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/colors.csv",
+      "bytes": 38668,
+      "sha256": "cb26759805217edaaa31b09836aec09eab0fe245c58f5884e9a16ef802c6e26a"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/google-fonts.csv",
+      "bytes": 743272,
+      "sha256": "3fd2898fb0fdd31ba758bf05cfcd2b58cd0f038a20cf08e417d09e5a8a4a509e"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/icons.csv",
+      "bytes": 20637,
+      "sha256": "f376c29fb4df37b4bdb366a5aa70cb211ba3dd8b435390aaa03152a64b07d2e8"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/landing.csv",
+      "bytes": 16685,
+      "sha256": "121a2cac7cf21050234b5f80e7b4e182f10123536032e0f9ad862ad3aec9677d"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/motion.csv",
+      "bytes": 10500,
+      "sha256": "6452fbd8028ab71d52993775340e1bc40a150d92be8d4b4cb8710620fd1a7512"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/products.csv",
+      "bytes": 73485,
+      "sha256": "e9749e4fd8f7d4c94919c25ebd347a4adaddb671e7b01d33fbc2c87d447e6667"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/react-performance.csv",
+      "bytes": 14822,
+      "sha256": "904c8afcda229629545912dde0e8ac37503757131f0169f80b016f1f58c4fd3f"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/angular.csv",
+      "bytes": 18137,
+      "sha256": "9de35bbda536ced9af7642d88b7675cefa3e18c370ab40c0875f75ab473f0fd6"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/astro.csv",
+      "bytes": 11870,
+      "sha256": "6b587e32df201b6e5e7b2ed187b65eee8e6d55dcd6cc16bde29fc25e0f911dae"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/avalonia.csv",
+      "bytes": 25626,
+      "sha256": "6bfa40ec6609fcb59e52a38281edcc3a3e5b5e56341304fe5628b32cb9b1f875"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/flutter.csv",
+      "bytes": 10416,
+      "sha256": "fe36d404c799781e8ba6e9a8179b45799ed5126a545528550cd2eb0f2346e8c5"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/html-tailwind.csv",
+      "bytes": 11305,
+      "sha256": "7aef38e75c53559470afcfa91580a9917ca8b7dbf8b92110389e23e93703ac52"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/javafx.csv",
+      "bytes": 30871,
+      "sha256": "5545e331b2479eb431ca45203799ce1b0ab1e369045ab7735d5a9f85ec78f956"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/jetpack-compose.csv",
+      "bytes": 8195,
+      "sha256": "6c8fd4b0391c342c12b0af15610cd5becbeccaef0bbe8dcfc01d928c3195d93e"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/laravel.csv",
+      "bytes": 18519,
+      "sha256": "3e9f551b5232136f7b5ce1304c5e1bf5a83bd63c0dc02afb37502b238772d145"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/nextjs.csv",
+      "bytes": 12493,
+      "sha256": "e828ccc04843742f52f545a068e8a9ab0d2b97c0e771f7e93bf0cef74da05554"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/nuxt-ui.csv",
+      "bytes": 21230,
+      "sha256": "b9972b31e721faabc667ee2b4e93ba2af29e1df86f186c2ff608b68370f0e3a5"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/nuxtjs.csv",
+      "bytes": 16539,
+      "sha256": "f7a3f2d9542856d00199f85c6c023b7c284cc698e2e6e12d61afce2edacb24d6"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/react-native.csv",
+      "bytes": 9983,
+      "sha256": "077aefc81d194895ecf7936b3ed298b978e36961f183e3a275f8acda19b5f621"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/react.csv",
+      "bytes": 12962,
+      "sha256": "e5624ab41d33427d88e41d07581ce4eca59b37b36ab72a6ad43a9c8e2d0a1c72"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/shadcn.csv",
+      "bytes": 15921,
+      "sha256": "395c2e415ef6f48a474acccdc8eb2c7258a6ed751a5037ba171a2d8823e02ded"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/svelte.csv",
+      "bytes": 11009,
+      "sha256": "71af52d64f266c88070b91dbbaa900c2f8074b6baae9f35eaea6ba9cec6fd803"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/swiftui.csv",
+      "bytes": 10821,
+      "sha256": "c9c2d2510f8e66281a2514e8dd0125a6b653b9ef53a71281b5e7dfe003d5b569"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/threejs.csv",
+      "bytes": 44787,
+      "sha256": "f1c05f8f269fc4784170c837f4ff43b50042f00bbd6ba7dbef2896081a052544"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/uno.csv",
+      "bytes": 27471,
+      "sha256": "5d2e0f396bb9dc5a2661204264cc0eda7cc4fa3d78152dec89d668704a41b8fc"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/uwp.csv",
+      "bytes": 22867,
+      "sha256": "debf669928871261ced9333788d5afd5784377ea1fa1b4f53993dd8f1574c0fc"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/vue.csv",
+      "bytes": 11006,
+      "sha256": "c2724915d3c11cd67263f25896cff721f787a0fdd8326002d31e9f5806dfd8f8"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/winui.csv",
+      "bytes": 25152,
+      "sha256": "2d970b08e44509d7afa53ce7feb446930b2d5e0667fa637df9aeeed65c42bbbe"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/stacks/wpf.csv",
+      "bytes": 22538,
+      "sha256": "ca78b5f28dc50d66900548d602d74856400097284c73e076fcfbb5a38ae5083c"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/styles.csv",
+      "bytes": 142602,
+      "sha256": "1bf9c1d8484a0a7a54fb67555902380446865b604c8449e47a449cb3d9c1ef88"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/typography.csv",
+      "bytes": 49830,
+      "sha256": "7abead73de0e43e09544f164cb60cd431674e411f1e063e555a8b44d51273328"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/ui-reasoning.csv",
+      "bytes": 52908,
+      "sha256": "06e4369445388ba9b7a57347510b125b7a2145bbf8546a327ba50292503b204a"
+    },
+    {
+      "path": "Sources/_data/ui-ux-pro-max/ux-guidelines.csv",
+      "bytes": 18667,
+      "sha256": "e01943c433b2cad3040f19389b3b0455673758a569b7a927b5bedf65c989cb96"
+    },
+    {
+      "path": "Sources/_data/vengeance-components.json",
+      "bytes": 87962,
+      "sha256": "6474b14f6b2068526664e01022ccf177259e6123b2b483e4a890f222dd7df66d"
+    },
+    {
+      "path": "Sources/AnimMaster Lib.md",
+      "bytes": 797,
+      "sha256": "0441741fdf84745216f024efb9404e66c908776207a3f6463e876fc3d5642f3e"
+    },
+    {
+      "path": "Sources/Awesome NotebookLM Prompts.md",
+      "bytes": 1236,
+      "sha256": "124136608907fb4b7712d9a6add42c4c90b0d3586ee3300139655840d7560d06"
+    },
+    {
+      "path": "Sources/Free for Developers.md",
+      "bytes": 600,
+      "sha256": "2397d6bd988f87fc7fcafbd912312a158f6b740cc6ba1afd5554cd972d2d5a8b"
+    },
+    {
+      "path": "Sources/Skiper UI.md",
+      "bytes": 596,
+      "sha256": "ab5e25c9adca81d16a1bd836848e0f33723f7e956c87088b0bbc43976ab3d5de"
+    },
+    {
+      "path": "Sources/UI UX Pro Max.md",
+      "bytes": 626,
+      "sha256": "aa744796247d98f5cf87f7f8bf8103e440e7948c0f4c15403b9db7d842187077"
+    },
+    {
+      "path": "Sources/Vengeance UI.md",
+      "bytes": 637,
+      "sha256": "eb7a34fcb1313193a72d1e86d8e7bef866f5580366c4858fc9ade6cef3412408"
+    },
+    {
+      "path": "UI UX Pro Max/Application Interface Guidelines.md",
+      "bytes": 6772,
+      "sha256": "dfacd9b6cd905bc63cae6e431f3d3629f191315cd3fa435a7044912d1597d5c1"
+    },
+    {
+      "path": "UI UX Pro Max/Chart Selection.md",
+      "bytes": 8481,
+      "sha256": "84fcd6a3b2e29b80290c4bf9216074efe660fd451abc2adf37f4b04cdd3f1587"
+    },
+    {
+      "path": "UI UX Pro Max/Color Palettes.md",
+      "bytes": 24276,
+      "sha256": "cdc262031b387e24b00a728795cea07a440090aa8a7208b05655ccfa3d8ea616"
+    },
+    {
+      "path": "UI UX Pro Max/Design Styles.md",
+      "bytes": 33198,
+      "sha256": "66ef577388cac88cbf222e2f4c1273a80ffea47d17694eaf4e90ca7a6cc06b77"
+    },
+    {
+      "path": "UI UX Pro Max/Google Fonts Catalog.md",
+      "bytes": 638471,
+      "sha256": "0527e391f7c35953701a6b6b452f336b8f02f449b5c1161cf970141d4b8742fb"
+    },
+    {
+      "path": "UI UX Pro Max/Icon Catalog.md",
+      "bytes": 12381,
+      "sha256": "09caba7133c667b85840cfe20a027b7cb11963332cf808186b6837d1a2483742"
+    },
+    {
+      "path": "UI UX Pro Max/Landing Page Patterns.md",
+      "bytes": 14168,
+      "sha256": "e6111f55673bf294039402951a52cb4b7d72257bb30dd72860ba3017d4202983"
+    },
+    {
+      "path": "UI UX Pro Max/Motion Recipes.md",
+      "bytes": 6178,
+      "sha256": "c1ae6b1fbc17091803f2e947ea065cc1405c9704faa502403865fc6a17d7c175"
+    },
+    {
+      "path": "UI UX Pro Max/Product Design Patterns.md",
+      "bytes": 56665,
+      "sha256": "04d4ab59c6d43d261e0e976501a685c03b848c2ca93b2263343d9140f01c4548"
+    },
+    {
+      "path": "UI UX Pro Max/React Performance.md",
+      "bytes": 9242,
+      "sha256": "f6afabae6edea66a1a9dd39abce3e7d66540b7561c81cab4f263be35c96d7d00"
+    },
+    {
+      "path": "UI UX Pro Max/Stack Guidance Index.md",
+      "bytes": 2461,
+      "sha256": "1fbd73444cffb905e74804db23b8d697b33ba3c808ec94239350b4ac264ca3ae"
+    },
+    {
+      "path": "UI UX Pro Max/Typography Pairings.md",
+      "bytes": 24831,
+      "sha256": "b3d2b639140805b0b5ef231c89ecbd68c2f8270b45939595169c88fc300feac6"
+    },
+    {
+      "path": "UI UX Pro Max/UI Reasoning Rules.md",
+      "bytes": 46921,
+      "sha256": "c0345e6c93977443fbd09161b421dde25d4b452a43ef6c366b8d379b87101264"
+    },
+    {
+      "path": "UI UX Pro Max/UI UX Pro Max Knowledge Index.md",
+      "bytes": 1598,
+      "sha256": "eccdcedd0e6af642d8aac888720f6c5f345e9aec22aed9b2d9357bf307214cfe"
+    },
+    {
+      "path": "UI UX Pro Max/UX Guidelines.md",
+      "bytes": 15849,
+      "sha256": "14b01cca4ea7c583b3e3ad9e6049cf4893c47b06358cfab6b62c4b51875bb2dd"
+    }
+  ],
+  "verification": {
+    "allVaultFilesEmbedded": true,
+    "allMarkdownNotesEmbedded": true,
+    "allUiCsvFilesEmbedded": true,
+    "componentCatalogComplete": true,
+    "animationPreviewCatalogComplete": true,
+    "freeResourceCatalogComplete": true
+  }
+}

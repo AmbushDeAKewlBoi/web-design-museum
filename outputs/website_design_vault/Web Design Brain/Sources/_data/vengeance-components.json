@@ -1,0 +1,3085 @@
+[
+  {
+    "name": "Animated Button",
+    "slug": "my-animated-button",
+    "description": "Animated CTA button with shine effect",
+    "category": "Buttons",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "children",
+        "type": "React.ReactNode",
+        "default": "'Browse Components'",
+        "description": "The content to be displayed inside the button."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "''",
+        "description": "Additional CSS classes to apply to the button."
+      },
+      {
+        "prop": "as",
+        "type": "string",
+        "default": "'button'",
+        "description": "The HTML element or motion element to render as."
+      },
+      {
+        "prop": "whileTap",
+        "type": "TargetAndTransition",
+        "default": "{ scale: 0.97 }",
+        "description": "Framer Motion animation properties for the tap (click) state."
+      },
+      {
+        "prop": "transition",
+        "type": "Transition",
+        "default": "{ ...spring }",
+        "description": "Framer Motion transition configuration."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion"
+    ],
+    "url": "https://www.vengenceui.com/components/my-animated-button"
+  },
+  {
+    "name": "Candy Button",
+    "slug": "candy-button",
+    "description": "Glassy candy-like button with top highlight",
+    "category": "Buttons",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "children",
+        "type": "React.ReactNode",
+        "default": "'Candy Button'",
+        "description": "The content of the button."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the button."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [],
+    "url": "https://www.vengenceui.com/components/candy-button"
+  },
+  {
+    "name": "Pop Button",
+    "slug": "pop-button",
+    "description": "Interactive 3D pushable pop button",
+    "category": "Buttons",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "children",
+        "type": "React.ReactNode",
+        "default": "'Learn More'",
+        "description": "The content of the button."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the button container."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [],
+    "url": "https://www.vengenceui.com/components/pop-button"
+  },
+  {
+    "name": "Generate Button",
+    "slug": "generate-button",
+    "description": "An interactive, animated button for AI generation tasks.",
+    "category": "Buttons",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "hue",
+        "type": "number",
+        "default": "210",
+        "description": "The hue value (0-360) for the button's highlight color. 210 is blue."
+      },
+      {
+        "prop": "isGenerating",
+        "type": "boolean",
+        "default": "false",
+        "description": "If true, forces the button into its 'Generating' state. By default, it activates on focus or click."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the button."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "SVG"
+    ],
+    "url": "https://www.vengenceui.com/components/generate-button"
+  },
+  {
+    "name": "Radial Glow Button",
+    "slug": "radial-glow-button",
+    "description": "Button with animated radial gradient hover",
+    "category": "Buttons",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "children",
+        "type": "React.ReactNode",
+        "default": "'Get Extension'",
+        "description": "The content of the button."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the button."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [],
+    "url": "https://www.vengenceui.com/components/radial-glow-button"
+  },
+  {
+    "name": "Social Flip Button",
+    "slug": "social-flip-button",
+    "description": "Social icon flip interaction",
+    "category": "Buttons",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "platform",
+        "type": "string",
+        "default": "-",
+        "description": "The social platform name (e.g. 'twitter', 'github')."
+      },
+      {
+        "prop": "href",
+        "type": "string",
+        "default": "-",
+        "description": "Link URL for the social button."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react",
+      "react-icons/fa"
+    ],
+    "primitives": [
+      "Framer Motion",
+      "CSS 3D transforms"
+    ],
+    "url": "https://www.vengenceui.com/components/social-flip-button"
+  },
+  {
+    "name": "Liquid Metal",
+    "slug": "liquid-metal",
+    "description": "Metallic fluid shader effect",
+    "category": "Buttons",
+    "dependencies": "npm install @paper-design/shaders-react clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "children",
+        "type": "React.ReactNode",
+        "default": "-",
+        "description": "The button text/content."
+      },
+      {
+        "prop": "icon",
+        "type": "React.ReactNode",
+        "default": "-",
+        "description": "Optional icon displayed on the left side of the button."
+      },
+      {
+        "prop": "size",
+        "type": "'sm' | 'md' | 'lg'",
+        "default": "'md'",
+        "description": "Size variant of the button."
+      },
+      {
+        "prop": "borderWidth",
+        "type": "number",
+        "default": "4",
+        "description": "Width of the liquid metal border in pixels."
+      },
+      {
+        "prop": "metalConfig",
+        "type": "LiquidMetalProps",
+        "default": "-",
+        "description": "Configuration object for the liquid metal shader effect."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the button container."
+      },
+      {
+        "prop": "disabled",
+        "type": "boolean",
+        "default": "false",
+        "description": "Whether the button is disabled."
+      },
+      {
+        "prop": "colorBack",
+        "type": "string",
+        "default": "'#888888'",
+        "description": "Base background color of the liquid metal effect."
+      },
+      {
+        "prop": "colorTint",
+        "type": "string",
+        "default": "'#ffffff'",
+        "description": "Tint/highlight color for the chrome reflections."
+      },
+      {
+        "prop": "speed",
+        "type": "number",
+        "default": "0.4",
+        "description": "Animation speed of the fluid movement (0.1 - 2.0 recommended)."
+      },
+      {
+        "prop": "repetition",
+        "type": "number",
+        "default": "4",
+        "description": "Pattern complexity (1 - 10)."
+      },
+      {
+        "prop": "distortion",
+        "type": "number",
+        "default": "0.15",
+        "description": "Wave distortion amount (0 - 1)."
+      },
+      {
+        "prop": "scale",
+        "type": "number",
+        "default": "1",
+        "description": "Scale of the effect texture."
+      }
+    ],
+    "packages": [
+      "@paper-design/shaders-react",
+      "react"
+    ],
+    "primitives": [],
+    "url": "https://www.vengenceui.com/components/liquid-metal"
+  },
+  {
+    "name": "Creepy Button",
+    "slug": "creepy-button",
+    "description": "Button with tracking eyes",
+    "category": "Buttons",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "children",
+        "type": "React.ReactNode",
+        "default": "-",
+        "description": "The button content."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion",
+      "pointer tracking"
+    ],
+    "url": "https://www.vengenceui.com/components/creepy-button"
+  },
+  {
+    "name": "Corner Button",
+    "slug": "corner-button",
+    "description": "Animated corner dots & lines button",
+    "category": "Buttons",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "icon",
+        "type": "React.ReactNode",
+        "default": "PencilIcon",
+        "description": "Custom icon rendered to the right of the label. Overrides showIcon."
+      },
+      {
+        "prop": "showIcon",
+        "type": "boolean",
+        "default": "true",
+        "description": "Show the default pencil icon. Set to false to hide it entirely."
+      },
+      {
+        "prop": "wrapperClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Extra classes applied to the outer wrapper div."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Extra classes applied to the button element."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "SVG"
+    ],
+    "url": "https://www.vengenceui.com/components/corner-button"
+  },
+  {
+    "name": "Animated Number",
+    "slug": "animated-number",
+    "description": "Smooth numeric transitions",
+    "category": "Text & Motion",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "value",
+        "type": "number",
+        "default": "0",
+        "description": "The target number to animate to."
+      },
+      {
+        "prop": "duration",
+        "type": "number",
+        "default": "1",
+        "description": "Duration of the animation in seconds."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "formatter",
+        "type": "(value: number) => string",
+        "default": "-",
+        "description": "Custom formatting function for the displayed number."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion"
+    ],
+    "url": "https://www.vengenceui.com/components/animated-number"
+  },
+  {
+    "name": "Flip Text",
+    "slug": "flip-text",
+    "description": "Character flip text animation",
+    "category": "Text & Motion",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "children",
+        "type": "string",
+        "default": "-",
+        "description": "The text content to animate. Must be a string."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes to apply to the wrapper element."
+      },
+      {
+        "prop": "duration",
+        "type": "number",
+        "default": "2.2",
+        "description": "Duration of the flip animation in seconds."
+      },
+      {
+        "prop": "delay",
+        "type": "number",
+        "default": "0",
+        "description": "Initial delay before animation starts in seconds."
+      },
+      {
+        "prop": "loop",
+        "type": "boolean",
+        "default": "true",
+        "description": "Whether the animation should loop infinitely or play once."
+      },
+      {
+        "prop": "separator",
+        "type": "string",
+        "default": "' '",
+        "description": "Custom separator for splitting text. Default is space."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "CSS 3D transforms"
+    ],
+    "url": "https://www.vengenceui.com/components/flip-text"
+  },
+  {
+    "name": "Flip Fade Text",
+    "slug": "flip-fade-text",
+    "description": "Word flip and fade cycle",
+    "category": "Text & Motion",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "words",
+        "type": "string[]",
+        "default": "-",
+        "description": "Array of words to cycle through with flip-fade animation."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for styling."
+      },
+      {
+        "prop": "duration",
+        "type": "number",
+        "default": "0.5",
+        "description": "Duration of each transition in seconds."
+      },
+      {
+        "prop": "interval",
+        "type": "number",
+        "default": "3000",
+        "description": "Time in milliseconds between word transitions."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion",
+      "CSS 3D transforms"
+    ],
+    "url": "https://www.vengenceui.com/components/flip-fade-text"
+  },
+  {
+    "name": "Liquid Text",
+    "slug": "liquid-text",
+    "description": "Fluid displacement text effect",
+    "category": "Text & Motion",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "text",
+        "type": "string",
+        "default": "'VENGEANCE'",
+        "description": "The text to render with the liquid displacement effect."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "fontSize",
+        "type": "number",
+        "default": "120",
+        "description": "Font size of the text."
+      }
+    ],
+    "packages": [
+      "react",
+      "three"
+    ],
+    "primitives": [
+      "canvas",
+      "pointer tracking"
+    ],
+    "url": "https://www.vengenceui.com/components/liquid-text"
+  },
+  {
+    "name": "Morph Text",
+    "slug": "morph-text",
+    "description": "Blur-morph word rotation effect",
+    "category": "Text & Motion",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "interval",
+        "type": "number",
+        "default": "3000",
+        "description": "Duration in ms each word is shown before transitioning."
+      },
+      {
+        "prop": "subtext",
+        "type": "string",
+        "default": "-",
+        "description": "Optional subtext rendered beneath the morphing word."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Extra classes on the root wrapper."
+      },
+      {
+        "prop": "textClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Extra classes on the morphing text container."
+      },
+      {
+        "prop": "subtextClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Extra classes on the subtext element."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "SVG"
+    ],
+    "url": "https://www.vengenceui.com/components/morph-text"
+  },
+  {
+    "name": "ASCII Glitch Ripple",
+    "slug": "ascii-glitch-ripple",
+    "description": "Dynamic character-scramble wave ripple hover effect",
+    "category": "Text & Motion",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "children",
+        "type": "string",
+        "default": "-",
+        "description": "The text content to display and scramble."
+      },
+      {
+        "prop": "as",
+        "type": "React.ElementType",
+        "default": "'a'",
+        "description": "The HTML element or component to render as (e.g. 'a', 'span', 'button')."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes to apply to the component."
+      },
+      {
+        "prop": "dur",
+        "type": "number",
+        "default": "1000",
+        "description": "Duration of the scramble animation wave in milliseconds."
+      },
+      {
+        "prop": "preserveSpaces",
+        "type": "boolean",
+        "default": "true",
+        "description": "Whether to keep original spaces unscrambled."
+      },
+      {
+        "prop": "spread",
+        "type": "number",
+        "default": "1.0",
+        "description": "Spread factor controlling the speed and width of the ripple wave."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "pointer tracking"
+    ],
+    "url": "https://www.vengenceui.com/components/ascii-glitch-ripple"
+  },
+  {
+    "name": "Image Collage",
+    "slug": "image-collage",
+    "description": "Interactive scattered image collage toggle",
+    "category": "Interactive",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "images",
+        "type": "CollageImage[]",
+        "default": "-",
+        "description": "Array of images with specific coordinates and rotation."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the outer wrapper."
+      },
+      {
+        "prop": "containerClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the image container."
+      },
+      {
+        "prop": "imageClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the individual images."
+      },
+      {
+        "prop": "src",
+        "type": "string",
+        "default": "-",
+        "description": "Image URL."
+      },
+      {
+        "prop": "x",
+        "type": "number",
+        "default": "-",
+        "description": "X offset in scattered state."
+      },
+      {
+        "prop": "y",
+        "type": "number",
+        "default": "-",
+        "description": "Y offset in scattered state."
+      },
+      {
+        "prop": "rotate",
+        "type": "number",
+        "default": "-",
+        "description": "Rotation in degrees."
+      },
+      {
+        "prop": "alt",
+        "type": "string",
+        "default": "-",
+        "description": "Optional alt text."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion"
+    ],
+    "url": "https://www.vengenceui.com/components/image-collage"
+  },
+  {
+    "name": "Interactive Book",
+    "slug": "interactive-book",
+    "description": "3D page-flip style book",
+    "category": "Interactive",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "pages",
+        "type": "Page[]",
+        "default": "-",
+        "description": "Array of page objects with title and content."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "width",
+        "type": "number",
+        "default": "400",
+        "description": "Width of the book in pixels."
+      },
+      {
+        "prop": "height",
+        "type": "number",
+        "default": "500",
+        "description": "Height of the book in pixels."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "lucide-react",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion",
+      "CSS 3D transforms"
+    ],
+    "url": "https://www.vengenceui.com/components/interactive-book"
+  },
+  {
+    "name": "Image Trail",
+    "slug": "image-trail",
+    "description": "Cursor-following image trail effect",
+    "category": "Interactive",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "images",
+        "type": "Array<string | ImageTrailImage>",
+        "default": "DEFAULT_IMAGES",
+        "description": "Images cycled through as the cursor moves."
+      },
+      {
+        "prop": "children",
+        "type": "React.ReactNode",
+        "default": "-",
+        "description": "Content rendered beneath the image trail overlay."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the tracking wrapper."
+      },
+      {
+        "prop": "threshold",
+        "type": "number",
+        "default": "80",
+        "description": "Minimum pointer distance in pixels before another image appears."
+      },
+      {
+        "prop": "minDelay",
+        "type": "number",
+        "default": "50",
+        "description": "Minimum delay in milliseconds between spawned trail images."
+      },
+      {
+        "prop": "duration",
+        "type": "number",
+        "default": "1000",
+        "description": "Time in milliseconds before a trail image is removed."
+      },
+      {
+        "prop": "maxItems",
+        "type": "number",
+        "default": "8",
+        "description": "Maximum number of active trail images kept in the DOM."
+      },
+      {
+        "prop": "rotationRange",
+        "type": "number",
+        "default": "40",
+        "description": "Random rotation range in degrees."
+      },
+      {
+        "prop": "imageClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for each trailing image."
+      },
+      {
+        "prop": "overlayClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the absolute overlay layer."
+      },
+      {
+        "prop": "transition",
+        "type": "Transition",
+        "default": "spring",
+        "description": "Framer Motion transition used for image enter animation."
+      },
+      {
+        "prop": "exitTransition",
+        "type": "Transition",
+        "default": "{ duration: 0.4 }",
+        "description": "Framer Motion transition used when images exit."
+      },
+      {
+        "prop": "disabled",
+        "type": "boolean",
+        "default": "false",
+        "description": "Disables spawning new trail images."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion",
+      "pointer tracking"
+    ],
+    "url": "https://www.vengenceui.com/components/image-trail"
+  },
+  {
+    "name": "Perspective Carousel",
+    "slug": "perspective-carousel",
+    "description": "Spring-driven 3D image carousel",
+    "category": "Interactive",
+    "dependencies": "npm install framer-motion lucide-react clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "items",
+        "type": "PerspectiveCarouselItem[]",
+        "default": "-",
+        "description": "Slides with src, title, and optional alt values."
+      },
+      {
+        "prop": "activeIndex",
+        "type": "number",
+        "default": "-",
+        "description": "Controlled active slide index."
+      },
+      {
+        "prop": "defaultActiveIndex",
+        "type": "number",
+        "default": "0",
+        "description": "Initial slide index for uncontrolled usage."
+      },
+      {
+        "prop": "onActiveIndexChange",
+        "type": "(index: number) => void",
+        "default": "-",
+        "description": "Called whenever a slide is selected."
+      },
+      {
+        "prop": "loop",
+        "type": "boolean",
+        "default": "false",
+        "description": "Wraps previous and next navigation at the ends."
+      },
+      {
+        "prop": "slideWidth",
+        "type": "number",
+        "default": "200",
+        "description": "Width of each image card in pixels."
+      },
+      {
+        "prop": "rotationStep",
+        "type": "number",
+        "default": "60",
+        "description": "Y-axis rotation difference between adjacent slides."
+      },
+      {
+        "prop": "inactiveScale",
+        "type": "number",
+        "default": "0.85",
+        "description": "Scale applied to inactive slides."
+      },
+      {
+        "prop": "transition",
+        "type": "Transition",
+        "default": "spring",
+        "description": "Framer Motion transition used for carousel movement."
+      },
+      {
+        "prop": "showControls",
+        "type": "boolean",
+        "default": "true",
+        "description": "Shows the bottom navigation control bar."
+      },
+      {
+        "prop": "showDots",
+        "type": "boolean",
+        "default": "true",
+        "description": "Shows slide position dots inside the controls."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the carousel root."
+      },
+      {
+        "prop": "viewportClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the clipped viewport."
+      },
+      {
+        "prop": "slideClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for each animated slide."
+      },
+      {
+        "prop": "imageClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for each image."
+      },
+      {
+        "prop": "labelClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the active slide title."
+      },
+      {
+        "prop": "controlsClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the navigation controls."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "lucide-react",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion",
+      "CSS 3D transforms"
+    ],
+    "url": "https://www.vengenceui.com/components/perspective-carousel"
+  },
+  {
+    "name": "Cylinder Carousel",
+    "slug": "cylinder-carousel",
+    "description": "Infinite CSS 3D cylinder image carousel",
+    "category": "Interactive",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "images",
+        "type": "CarouselImage[]",
+        "default": "-",
+        "description": "Array of images to display in the 3D cylinder."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the outer wrapper."
+      },
+      {
+        "prop": "containerClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the rotating container."
+      },
+      {
+        "prop": "cardClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the individual image cards."
+      },
+      {
+        "prop": "animationDuration",
+        "type": "number",
+        "default": "32",
+        "description": "Duration of a full rotation in seconds."
+      },
+      {
+        "prop": "cardWidth",
+        "type": "number",
+        "default": "250",
+        "description": "Width of each card in pixels. Affects cylinder radius calculation."
+      },
+      {
+        "prop": "src",
+        "type": "string",
+        "default": "-",
+        "description": "Image URL."
+      },
+      {
+        "prop": "alt",
+        "type": "string",
+        "default": "-",
+        "description": "Optional alt text."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "CSS 3D transforms"
+    ],
+    "url": "https://www.vengenceui.com/components/cylinder-carousel"
+  },
+  {
+    "name": "Diagonal Carousel",
+    "slug": "diagonal-carousel",
+    "description": "Spring-driven diagonal image carousel",
+    "category": "Interactive",
+    "dependencies": "npm install framer-motion lucide-react clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "items",
+        "type": "DiagonalCarouselItem[]",
+        "default": "-",
+        "description": "Slides with src, title, and optional alt values."
+      },
+      {
+        "prop": "activeIndex",
+        "type": "number",
+        "default": "-",
+        "description": "Controlled active slide index."
+      },
+      {
+        "prop": "defaultActiveIndex",
+        "type": "number",
+        "default": "0",
+        "description": "Initial slide index for uncontrolled usage."
+      },
+      {
+        "prop": "onActiveIndexChange",
+        "type": "(index: number) => void",
+        "default": "-",
+        "description": "Called whenever a slide is selected."
+      },
+      {
+        "prop": "loop",
+        "type": "boolean",
+        "default": "false",
+        "description": "Wraps previous and next navigation at the ends."
+      },
+      {
+        "prop": "slideSize",
+        "type": "number",
+        "default": "260",
+        "description": "Width and height of each image card in pixels."
+      },
+      {
+        "prop": "rotationStep",
+        "type": "number",
+        "default": "30",
+        "description": "Rotation difference in degrees between adjacent slides."
+      },
+      {
+        "prop": "verticalStep",
+        "type": "number",
+        "default": "120",
+        "description": "Vertical offset in pixels between adjacent slides."
+      },
+      {
+        "prop": "inactiveScale",
+        "type": "number",
+        "default": "0.6",
+        "description": "Scale applied to inactive slides."
+      },
+      {
+        "prop": "transition",
+        "type": "Transition",
+        "default": "spring",
+        "description": "Framer Motion transition used for carousel movement."
+      },
+      {
+        "prop": "showControls",
+        "type": "boolean",
+        "default": "true",
+        "description": "Shows the bottom navigation control bar."
+      },
+      {
+        "prop": "showDots",
+        "type": "boolean",
+        "default": "true",
+        "description": "Shows slide position dots inside the controls."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the carousel root."
+      },
+      {
+        "prop": "viewportClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the clipped viewport."
+      },
+      {
+        "prop": "slideClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for each animated slide."
+      },
+      {
+        "prop": "imageClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for each image."
+      },
+      {
+        "prop": "labelClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the active slide title."
+      },
+      {
+        "prop": "controlsClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the navigation controls."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "lucide-react",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion"
+    ],
+    "url": "https://www.vengenceui.com/components/diagonal-carousel"
+  },
+  {
+    "name": "Ripple Displacement Slider",
+    "slug": "ripple-displacement-slider",
+    "description": "Interactive full-screen WebGL slider with fluid ripple displacement transitions",
+    "category": "Interactive",
+    "dependencies": "npm install three @types/three gsap clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "slides",
+        "type": "RippleSlide[]",
+        "default": "DEFAULT_SLIDES",
+        "description": "Array of slides containing titles, descriptions, and background images."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes applied to the container."
+      },
+      {
+        "prop": "title",
+        "type": "string",
+        "default": "-",
+        "description": "Main heading text for the slide."
+      },
+      {
+        "prop": "description",
+        "type": "string",
+        "default": "-",
+        "description": "Secondary descriptive text."
+      },
+      {
+        "prop": "image",
+        "type": "string",
+        "default": "-",
+        "description": "URL to the image used as the background texture."
+      }
+    ],
+    "packages": [
+      "gsap",
+      "react",
+      "three"
+    ],
+    "primitives": [
+      "canvas",
+      "GSAP"
+    ],
+    "url": "https://www.vengenceui.com/components/ripple-displacement-slider"
+  },
+  {
+    "name": "Scroll Dissolve Reveal",
+    "slug": "scroll-dissolve-reveal",
+    "description": "A beautiful image dissolve effect driven by scrolling using React Three Fiber and Shaders.",
+    "category": "Interactive",
+    "dependencies": "npm install @react-three/fiber @react-three/drei three framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "imageFront",
+        "type": "string",
+        "default": "-",
+        "description": "The image to display initially and dissolve away."
+      },
+      {
+        "prop": "imageBack",
+        "type": "string",
+        "default": "-",
+        "description": "The image to reveal underneath the dissolve effect."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the sticky container."
+      },
+      {
+        "prop": "containerClassName",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the outer scroll container."
+      }
+    ],
+    "packages": [
+      "@react-three/drei",
+      "@react-three/fiber",
+      "framer-motion",
+      "react",
+      "three"
+    ],
+    "primitives": [
+      "canvas",
+      "Framer Motion",
+      "React Three Fiber",
+      "scroll observer"
+    ],
+    "url": "https://www.vengenceui.com/components/scroll-dissolve-reveal"
+  },
+  {
+    "name": "Pixelated Image Trail",
+    "slug": "pixelated-image-trail",
+    "description": "Cursor trail image reveal",
+    "category": "Interactive",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "images",
+        "type": "string[]",
+        "default": "-",
+        "description": "Array of image URLs for the trail effect."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "config",
+        "type": "Partial<TrailConfig>",
+        "default": "-",
+        "description": "Override timing and easing values for the reveal, slide, and exit animations."
+      },
+      {
+        "prop": "slices",
+        "type": "number",
+        "default": "5",
+        "description": "Number of horizontal mask slices used for the reveal."
+      },
+      {
+        "prop": "spawnThreshold",
+        "type": "number",
+        "default": "32",
+        "description": "Pointer distance in pixels before a new trail image appears. Lower values create a denser trail."
+      },
+      {
+        "prop": "smoothing",
+        "type": "number",
+        "default": "0.32",
+        "description": "Interpolation factor used to smooth pointer movement. Values closer to 1 follow faster."
+      },
+      {
+        "prop": "imageSize",
+        "type": "number",
+        "default": "220",
+        "description": "Rendered trail image size in pixels."
+      },
+      {
+        "prop": "imageLifespan",
+        "type": "number",
+        "default": "1500",
+        "description": "Delay in milliseconds before a spawned image begins exiting."
+      },
+      {
+        "prop": "inDuration",
+        "type": "number",
+        "default": "280",
+        "description": "Duration in milliseconds for each slice reveal."
+      },
+      {
+        "prop": "outDuration",
+        "type": "number",
+        "default": "620",
+        "description": "Duration in milliseconds for fade and scale out."
+      },
+      {
+        "prop": "staggerIn",
+        "type": "number",
+        "default": "12",
+        "description": "Delay in milliseconds between slice reveal steps."
+      },
+      {
+        "prop": "staggerOut",
+        "type": "number",
+        "default": "9",
+        "description": "Delay in milliseconds between slice hide steps."
+      },
+      {
+        "prop": "slideDuration",
+        "type": "number",
+        "default": "1300",
+        "description": "Duration in milliseconds for the image drift after spawning."
+      },
+      {
+        "prop": "slideEasing",
+        "type": "string",
+        "default": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "description": "CSS easing for image drift."
+      },
+      {
+        "prop": "easing",
+        "type": "string",
+        "default": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "description": "CSS easing for reveal and exit transitions."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "pointer tracking"
+    ],
+    "url": "https://www.vengenceui.com/components/pixelated-image-trail"
+  },
+  {
+    "name": "Interactive Keyboard",
+    "slug": "interactive-keyboard",
+    "description": "Animated physical keyboard UI",
+    "category": "Interactive",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "onKeyClick",
+        "type": "(key: string) => void",
+        "default": "-",
+        "description": "Callback fired when any key is clicked. Returns the key's label."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the keyboard wrapper."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [],
+    "url": "https://www.vengenceui.com/components/interactive-keyboard"
+  },
+  {
+    "name": "Typing Keyboard",
+    "slug": "typing-keyboard",
+    "description": "3D isometric keyboard with auto-typing screen",
+    "category": "Interactive",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "typingSpeed",
+        "type": "[number, number]",
+        "default": "[40, 120]",
+        "description": "Min/max delay in ms between characters."
+      },
+      {
+        "prop": "scale",
+        "type": "number",
+        "default": "0.8",
+        "description": "Scale factor."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "CSS 3D transforms"
+    ],
+    "url": "https://www.vengenceui.com/components/typing-keyboard"
+  },
+  {
+    "name": "Solar System",
+    "slug": "solar-system",
+    "description": "Interactive 3D technology ecosystem orbit animation",
+    "category": "Interactive",
+    "dependencies": "npm install framer-motion lucide-react clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "centerLogo",
+        "type": "string | React.ReactNode",
+        "default": "OrbitIcon",
+        "description": "Logo element rendered in the center core. If not provided, renders a spinning Orbit icon."
+      },
+      {
+        "prop": "orbits",
+        "type": "OrbitConfig[]",
+        "default": "DEFAULT_ORBITS",
+        "description": "Array of orbit configurations mapping items, radius classes, and speeds."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes to override the outer container."
+      },
+      {
+        "prop": "id",
+        "type": "string",
+        "default": "-",
+        "description": "Unique identifier for the orbit ring (e.g. 'inner', 'mid')."
+      },
+      {
+        "prop": "name",
+        "type": "string",
+        "default": "-",
+        "description": "Display name for the ring in filter options."
+      },
+      {
+        "prop": "radiusClass",
+        "type": "string",
+        "default": "-",
+        "description": "CSS variable representing orbit size (e.g. 'var(--radius-inner)')."
+      },
+      {
+        "prop": "radiusPx",
+        "type": "number",
+        "default": "-",
+        "description": "Absolute radius in pixels for positioning calculations."
+      },
+      {
+        "prop": "speed",
+        "type": "number",
+        "default": "-",
+        "description": "Standard rotation duration in seconds for one full loop."
+      },
+      {
+        "prop": "items",
+        "type": "SolarSystemItem[]",
+        "default": "-",
+        "description": "Collection of technology node items orbiting on this ring."
+      },
+      {
+        "prop": "id",
+        "type": "string",
+        "default": "-",
+        "description": "Unique identifier for the technology node."
+      },
+      {
+        "prop": "label",
+        "type": "string",
+        "default": "-",
+        "description": "Display label for the node."
+      },
+      {
+        "prop": "type",
+        "type": "string",
+        "default": "-",
+        "description": "Classification category label (e.g. 'Frontend Library')."
+      },
+      {
+        "prop": "badge",
+        "type": "string",
+        "default": "-",
+        "description": "Highlight badge text (e.g. 'Official SDK')."
+      },
+      {
+        "prop": "desc",
+        "type": "string",
+        "default": "-",
+        "description": "Detailed summary description of the technology."
+      },
+      {
+        "prop": "color",
+        "type": "string",
+        "default": "-",
+        "description": "Hex value of theme highlight color (e.g. '#61DAFB' for React)."
+      },
+      {
+        "prop": "svg",
+        "type": "React.ReactNode",
+        "default": "-",
+        "description": "Inline SVG element/icon to render inside the node."
+      },
+      {
+        "prop": "code",
+        "type": "string",
+        "default": "-",
+        "description": "Sample code snippet to display in the editor sidebar."
+      }
+    ],
+    "packages": [
+      "lucide-react",
+      "react"
+    ],
+    "primitives": [
+      "SVG",
+      "CSS 3D transforms"
+    ],
+    "url": "https://www.vengenceui.com/components/solar-system"
+  },
+  {
+    "name": "Interactive Particles",
+    "slug": "interactive-particles",
+    "description": "Image-sampled particles that scatter around the cursor",
+    "category": "Interactive",
+    "dependencies": "npm install three gsap clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "src",
+        "type": "string",
+        "default": "-",
+        "description": "Initial image URL to sample particles from. Optional when uploads are allowed."
+      },
+      {
+        "prop": "allowUpload",
+        "type": "boolean",
+        "default": "true",
+        "description": "Show an 'Upload image' control so users can supply their own image."
+      },
+      {
+        "prop": "uploadLabel",
+        "type": "string",
+        "default": "'Upload image'",
+        "description": "Label for the upload control."
+      },
+      {
+        "prop": "onUpload",
+        "type": "(file: File) => void",
+        "default": "-",
+        "description": "Fired with the uploaded File whenever the user picks an image."
+      },
+      {
+        "prop": "maxDimension",
+        "type": "number",
+        "default": "480",
+        "description": "Longest edge the source is downscaled to before sampling (caps particle count)."
+      },
+      {
+        "prop": "background",
+        "type": "string",
+        "default": "'#000000'",
+        "description": "Wrapper background color."
+      },
+      {
+        "prop": "color",
+        "type": "string",
+        "default": "'#ffffff'",
+        "description": "Particle tint. Keeps the image's greyscale tones by default."
+      },
+      {
+        "prop": "size",
+        "type": "number",
+        "default": "1.2",
+        "description": "Steady-state particle size multiplier."
+      },
+      {
+        "prop": "randomness",
+        "type": "number",
+        "default": "1.8",
+        "description": "Steady-state random spread of the particles."
+      },
+      {
+        "prop": "depth",
+        "type": "number",
+        "default": "3",
+        "description": "Steady-state depth (z displacement)."
+      },
+      {
+        "prop": "touchRadius",
+        "type": "number",
+        "default": "0.15",
+        "description": "Cursor touch radius (0–1)."
+      },
+      {
+        "prop": "threshold",
+        "type": "number",
+        "default": "34",
+        "description": "Brightness cutoff (0–255) below which pixels are discarded."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the wrapper element."
+      }
+    ],
+    "packages": [
+      "gsap",
+      "react",
+      "three"
+    ],
+    "primitives": [
+      "canvas",
+      "SVG",
+      "GSAP",
+      "pointer tracking"
+    ],
+    "url": "https://www.vengenceui.com/components/interactive-particles"
+  },
+  {
+    "name": "Agent Bento Grid",
+    "slug": "agent-bento-grid",
+    "description": "Multi-agent workspace grid layout",
+    "category": "Layout & Cards",
+    "dependencies": "npm install framer-motion @phosphor-icons/react clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the grid container."
+      }
+    ],
+    "packages": [
+      "@phosphor-icons/react",
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "SVG",
+      "Framer Motion"
+    ],
+    "url": "https://www.vengenceui.com/components/agent-bento-grid"
+  },
+  {
+    "name": "Expandable Bento Grid",
+    "slug": "expandable-bento-grid",
+    "description": "Interactive multi-panel bento",
+    "category": "Layout & Cards",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "items",
+        "type": "BentoItem[]",
+        "default": "-",
+        "description": "Array of bento grid items to render."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "lucide-react",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion"
+    ],
+    "url": "https://www.vengenceui.com/components/expandable-bento-grid"
+  },
+  {
+    "name": "Staggered Grid",
+    "slug": "staggered-grid",
+    "description": "Offset card grid composition",
+    "category": "Layout & Cards",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "items",
+        "type": "GridItem[]",
+        "default": "-",
+        "description": "Array of items to display in the staggered grid."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "staggerDelay",
+        "type": "number",
+        "default": "0.1",
+        "description": "Delay between each item's animation in seconds."
+      }
+    ],
+    "packages": [
+      "gsap",
+      "gsap/ScrollTrigger",
+      "imagesloaded",
+      "react",
+      "react-icons/fa"
+    ],
+    "primitives": [
+      "GSAP"
+    ],
+    "url": "https://www.vengenceui.com/components/staggered-grid"
+  },
+  {
+    "name": "Image Scatter",
+    "slug": "image-scatter",
+    "description": "Smooth scroll-triggered scattered photo gallery",
+    "category": "Layout & Cards",
+    "dependencies": "npm install gsap",
+    "props": [
+      {
+        "prop": "data",
+        "type": "ScatterSet[]",
+        "default": "-",
+        "description": "Array of sections containing a heading and an array of image URLs."
+      },
+      {
+        "prop": "cardWidth",
+        "type": "number",
+        "default": "250",
+        "description": "Width of each scattered image card in pixels."
+      },
+      {
+        "prop": "cardHeight",
+        "type": "number",
+        "default": "300",
+        "description": "Height of each scattered image card in pixels."
+      },
+      {
+        "prop": "animationDuration",
+        "type": "number",
+        "default": "0.75",
+        "description": "Duration of the scattering animation."
+      },
+      {
+        "prop": "animationOverlap",
+        "type": "number",
+        "default": "0.5",
+        "description": "Overlap timing for entering animations."
+      },
+      {
+        "prop": "headingFadeDuration",
+        "type": "number",
+        "default": "0.5",
+        "description": "Duration for the heading crossfade."
+      }
+    ],
+    "packages": [
+      "gsap",
+      "gsap/ScrollTrigger",
+      "react"
+    ],
+    "primitives": [
+      "GSAP"
+    ],
+    "url": "https://www.vengenceui.com/components/image-scatter"
+  },
+  {
+    "name": "Glow Border Card",
+    "slug": "glow-border-card",
+    "description": "Card with animated glow border",
+    "category": "Layout & Cards",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "children",
+        "type": "React.ReactNode",
+        "default": "-",
+        "description": "Content to render inside the card."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "glowColors",
+        "type": "string[]",
+        "default": "['#669900', '#99cc33', ...]",
+        "description": "Array of colors for the glow border animation."
+      },
+      {
+        "prop": "duration",
+        "type": "number",
+        "default": "4",
+        "description": "Duration of the glow rotation animation in seconds."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [],
+    "url": "https://www.vengenceui.com/components/glow-border-card"
+  },
+  {
+    "name": "Testimonials Card",
+    "slug": "testimonials-card",
+    "description": "Animated testimonial stack",
+    "category": "Layout & Cards",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "testimonials",
+        "type": "Testimonial[]",
+        "default": "-",
+        "description": "Array of testimonial objects to display."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "autoPlay",
+        "type": "boolean",
+        "default": "true",
+        "description": "Whether to auto-rotate through testimonials."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "lucide-react",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion",
+      "CSS 3D transforms"
+    ],
+    "url": "https://www.vengenceui.com/components/testimonials-card"
+  },
+  {
+    "name": "Cursor Card",
+    "slug": "cursor-card",
+    "description": "Inline text link with cursor tracking preview card",
+    "category": "Tooltip & Marquee",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "children",
+        "type": "React.ReactNode",
+        "default": "-",
+        "description": "The text or element that triggers the hover effect."
+      },
+      {
+        "prop": "image",
+        "type": "string",
+        "default": "-",
+        "description": "The URL of the image to display in the hover card."
+      },
+      {
+        "prop": "description",
+        "type": "string",
+        "default": "-",
+        "description": "The description text to display in the hover card."
+      },
+      {
+        "prop": "href",
+        "type": "string",
+        "default": "'#'",
+        "description": "The destination URL for the link."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the link element."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react",
+      "react-dom"
+    ],
+    "primitives": [
+      "Framer Motion",
+      "pointer tracking"
+    ],
+    "url": "https://www.vengenceui.com/components/cursor-card"
+  },
+  {
+    "name": "Elastic Stack",
+    "slug": "elastic-stack",
+    "description": "Horizontal expanding staggered stack",
+    "category": "Tooltip & Marquee",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "items",
+        "type": "ElasticStackItem[]",
+        "default": "-",
+        "description": "Array of items with id, image, and optional name."
+      },
+      {
+        "prop": "itemSize",
+        "type": "number",
+        "default": "70",
+        "description": "The base width and height of each item in pixels."
+      },
+      {
+        "prop": "overlap",
+        "type": "number",
+        "default": "30",
+        "description": "The negative margin used to overlap items in pixels."
+      },
+      {
+        "prop": "pushForce",
+        "type": "number",
+        "default": "15",
+        "description": "The multiplier defining how far sibling items are pushed on hover."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the container."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [],
+    "url": "https://www.vengenceui.com/components/elastic-stack"
+  },
+  {
+    "name": "Logo Slider",
+    "slug": "logo-slider",
+    "description": "Infinite logo marquee",
+    "category": "Tooltip & Marquee",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "logos",
+        "type": "Logo[]",
+        "default": "-",
+        "description": "Array of logo objects with src and alt."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "speed",
+        "type": "number",
+        "default": "30",
+        "description": "Speed of the marquee animation in seconds."
+      },
+      {
+        "prop": "direction",
+        "type": "'left' | 'right'",
+        "default": "'left'",
+        "description": "Direction of the marquee scroll."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "SVG"
+    ],
+    "url": "https://www.vengenceui.com/components/logo-slider"
+  },
+  {
+    "name": "Stacked Logos",
+    "slug": "stacked-logos",
+    "description": "Overlapping brand logos",
+    "category": "Tooltip & Marquee",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "logos",
+        "type": "Logo[]",
+        "default": "-",
+        "description": "Array of logo objects."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "duration",
+        "type": "number",
+        "default": "30",
+        "description": "Duration of the animation cycle in seconds."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "SVG",
+      "pointer tracking"
+    ],
+    "url": "https://www.vengenceui.com/components/stacked-logos"
+  },
+  {
+    "name": "Masked Avatars",
+    "slug": "masked-avatars",
+    "description": "Stacked masked avatar list",
+    "category": "Tooltip & Marquee",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "avatars",
+        "type": "Avatar[]",
+        "default": "-",
+        "description": "Array of avatar objects with src and alt."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "size",
+        "type": "number",
+        "default": "40",
+        "description": "Size of each avatar in pixels."
+      },
+      {
+        "prop": "overlap",
+        "type": "number",
+        "default": "-8",
+        "description": "Overlap between avatars in pixels (negative for overlap)."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion"
+    ],
+    "url": "https://www.vengenceui.com/components/masked-avatars"
+  },
+  {
+    "name": "Image Reveal List",
+    "slug": "image-reveal-list",
+    "description": "Hover-based image reveal tooltip list",
+    "category": "Tooltip & Marquee",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "items",
+        "type": "ImageRevealListItem[]",
+        "default": "-",
+        "description": "List rows to render with their hover preview image."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the wrapper."
+      },
+      {
+        "prop": "id",
+        "type": "string",
+        "default": "-",
+        "description": "Stable key for the item."
+      },
+      {
+        "prop": "title",
+        "type": "string",
+        "default": "-",
+        "description": "Primary label shown in the row and used as the preview image alt text."
+      },
+      {
+        "prop": "subtitle",
+        "type": "string",
+        "default": "-",
+        "description": "Optional secondary label aligned to the end of the row."
+      },
+      {
+        "prop": "image",
+        "type": "string",
+        "default": "-",
+        "description": "Image URL shown when the row is hovered."
+      },
+      {
+        "prop": "number",
+        "type": "string",
+        "default": "-",
+        "description": "Small leading index or label shown before the title."
+      },
+      {
+        "prop": "href",
+        "type": "string",
+        "default": "'#'",
+        "description": "Optional link target for the row."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [],
+    "url": "https://www.vengenceui.com/components/image-reveal-list"
+  },
+  {
+    "name": "FAQ Accordion",
+    "slug": "faq-accordion",
+    "description": "Animated expanding FAQ list",
+    "category": "Tooltip & Marquee",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "items",
+        "type": "FaqItem[]",
+        "default": "DEFAULT_ITEMS",
+        "description": "Array of FAQ objects with question and answer."
+      },
+      {
+        "prop": "title",
+        "type": "string",
+        "default": "'Vengeance UI FAQs'",
+        "description": "The title displayed above the accordion."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the container."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [],
+    "url": "https://www.vengenceui.com/components/faq-accordion"
+  },
+  {
+    "name": "Shared Tooltip Avatars",
+    "slug": "shared-tooltip-avatars",
+    "description": "Avatar stack with a sliding shared tooltip",
+    "category": "Tooltip & Marquee",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "items",
+        "type": "AvatarItem[]",
+        "default": "[]",
+        "description": "Array of avatar items with id, name, and image."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the component."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion"
+    ],
+    "url": "https://www.vengenceui.com/components/shared-tooltip-avatars"
+  },
+  {
+    "name": "Magnetic Spotlight Marquee",
+    "slug": "magnetic-spotlight-marquee",
+    "description": "Interactive full-screen marquee with spotlight cursor effect",
+    "category": "Tooltip & Marquee",
+    "dependencies": "npm install gsap clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "images",
+        "type": "string[]",
+        "default": "DEFAULT_IMAGES",
+        "description": "Array of image URLs to use in the infinite marquee track."
+      },
+      {
+        "prop": "title",
+        "type": "string[]",
+        "default": "['VengeanceUI']",
+        "description": "Array representing lines of the main title. Each element is rendered on its own line."
+      },
+      {
+        "prop": "subtitle",
+        "type": "string[]",
+        "default": "['BUILD FASTER', 'SHIP BETTER']",
+        "description": "Array representing lines of the subtitle."
+      },
+      {
+        "prop": "paragraphs",
+        "type": "string[][]",
+        "default": "-",
+        "description": "Array of paragraph blocks. Each paragraph block is an array of strings representing individual text lines for the 'wake effect'."
+      },
+      {
+        "prop": "navEmail",
+        "type": "string",
+        "default": "'hello@vengeance.ui'",
+        "description": "The email address displayed in the top navigation bar."
+      },
+      {
+        "prop": "navLinks",
+        "type": "string",
+        "default": "'Documentation, Components, GitHub'",
+        "description": "Links displayed in the top navigation bar."
+      },
+      {
+        "prop": "footerText",
+        "type": "string",
+        "default": "-",
+        "description": "Text displayed at the bottom of the component."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      }
+    ],
+    "packages": [
+      "gsap",
+      "react"
+    ],
+    "primitives": [
+      "GSAP",
+      "pointer tracking"
+    ],
+    "url": "https://www.vengenceui.com/components/magnetic-spotlight-marquee"
+  },
+  {
+    "name": "Kinetic Text Loader",
+    "slug": "kinetic-text-loader",
+    "description": "Typography-based animated loader",
+    "category": "Loaders",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "text",
+        "type": "string",
+        "default": "'Loading'",
+        "description": "The text to display. Note: internal animations are optimized for the word 'Loading'."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the loader container."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [],
+    "url": "https://www.vengenceui.com/components/kinetic-text-loader"
+  },
+  {
+    "name": "Glass Dock",
+    "slug": "glass-dock",
+    "description": "Mac-style floating dock",
+    "category": "Navbar & Docs",
+    "dependencies": "npm install framer-motion react-use-measure clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "items",
+        "type": "DockItem[]",
+        "default": "-",
+        "description": "Array of dock items with icon, label, and href."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "gsap",
+      "react"
+    ],
+    "primitives": [
+      "SVG",
+      "Framer Motion",
+      "GSAP"
+    ],
+    "url": "https://www.vengenceui.com/components/glass-dock"
+  },
+  {
+    "name": "Spotlight Navbar",
+    "slug": "spotlight-navbar",
+    "description": "Navbar with animated spotlight effect",
+    "category": "Navbar & Docs",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "items",
+        "type": "NavItem[]",
+        "default": "-",
+        "description": "Array of navigation items."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "defaultActiveIndex",
+        "type": "number",
+        "default": "0",
+        "description": "Initial active item index."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "Framer Motion",
+      "pointer tracking"
+    ],
+    "url": "https://www.vengenceui.com/components/spotlight-navbar"
+  },
+  {
+    "name": "Notch Navbar",
+    "slug": "notch-navbar",
+    "description": "Responsive navbar with a sleek cutout notch design",
+    "category": "Navbar & Docs",
+    "dependencies": "npm install lucide-react framer-motion next-themes clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "logo",
+        "type": "React.ReactNode",
+        "default": "-",
+        "description": "Custom logo to render in the center."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "lucide-react",
+      "next-themes",
+      "next/link",
+      "react"
+    ],
+    "primitives": [
+      "SVG",
+      "Framer Motion"
+    ],
+    "url": "https://www.vengenceui.com/components/notch-navbar"
+  },
+  {
+    "name": "Gooey Search",
+    "slug": "gooey-search",
+    "description": "Morphing gooey blob search button with animated results",
+    "category": "Navbar & Docs",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "items",
+        "type": "string[]",
+        "default": "[]",
+        "description": "Strings to search through locally (case-insensitive substring match). Ignored when onSearch is provided."
+      },
+      {
+        "prop": "onSearch",
+        "type": "(query: string) => Promise<string[]> | string[]",
+        "default": "-",
+        "description": "Custom search function for external/async data sources. Overrides the local items filter when supplied."
+      },
+      {
+        "prop": "onSelect",
+        "type": "(item: string) => void",
+        "default": "-",
+        "description": "Called when a result item is clicked or activated with Enter."
+      },
+      {
+        "prop": "placeholder",
+        "type": "string",
+        "default": "'Type to search...'",
+        "description": "Placeholder text shown inside the expanded search input."
+      },
+      {
+        "prop": "buttonLabel",
+        "type": "string",
+        "default": "'Search'",
+        "description": "Label shown on the collapsed pill button before it expands."
+      },
+      {
+        "prop": "debounceMs",
+        "type": "number",
+        "default": "500",
+        "description": "Delay in milliseconds before the search runs after the last keystroke."
+      },
+      {
+        "prop": "maxResults",
+        "type": "number",
+        "default": "5",
+        "description": "Maximum number of result pills to render."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the outermost wrapper."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "SVG",
+      "Framer Motion"
+    ],
+    "url": "https://www.vengenceui.com/components/gooey-search"
+  },
+  {
+    "name": "Animated Footer",
+    "slug": "animated-footer",
+    "description": "Reveal-on-scroll footer with cursor-lit ASCII art and parallax",
+    "category": "Navbar & Docs",
+    "dependencies": "npm install gsap next-themes clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "leftImage",
+        "type": "string",
+        "default": "'/animated-footer/hand-left.jpg'",
+        "description": "Left image URL, sampled into ASCII art. Same-origin or CORS-enabled."
+      },
+      {
+        "prop": "rightImage",
+        "type": "string",
+        "default": "'/animated-footer/hand-right.jpg'",
+        "description": "Right image URL, sampled into ASCII art. Same-origin or CORS-enabled."
+      },
+      {
+        "prop": "background",
+        "type": "string",
+        "default": "undefined",
+        "description": "Footer background color. Defaults to tailwind classes."
+      },
+      {
+        "prop": "textColor",
+        "type": "string",
+        "default": "undefined",
+        "description": "Text color for headings. Defaults to tailwind classes."
+      },
+      {
+        "prop": "asciiChars",
+        "type": "string",
+        "default": "'........:::=+xX#0369'",
+        "description": "Character ramp, ordered dark → light, used to render the ASCII art."
+      },
+      {
+        "prop": "charColor",
+        "type": "string",
+        "default": "Adaptive",
+        "description": "Color of the ASCII glyphs. Adapts to dark/light mode by default."
+      },
+      {
+        "prop": "hoverColor",
+        "type": "string",
+        "default": "'#ff6a00'",
+        "description": "Fill color of a highlighted (hovered) cell."
+      },
+      {
+        "prop": "hoverCharColor",
+        "type": "string",
+        "default": "Adaptive",
+        "description": "Glyph color inside a highlighted cell. Adapts to dark/light mode by default."
+      },
+      {
+        "prop": "columns",
+        "type": "number",
+        "default": "80",
+        "description": "Number of columns each image is sampled to."
+      },
+      {
+        "prop": "cellSize",
+        "type": "number",
+        "default": "20",
+        "description": "Pixel size of each ASCII cell."
+      },
+      {
+        "prop": "fontSize",
+        "type": "number",
+        "default": "18",
+        "description": "Font size (px) of the ASCII glyphs."
+      },
+      {
+        "prop": "parallaxStrength",
+        "type": "number",
+        "default": "20",
+        "description": "Pointer parallax strength in px; set to 0 to disable."
+      },
+      {
+        "prop": "hoverRadius",
+        "type": "number",
+        "default": "8",
+        "description": "Cursor influence radius, in cells, for the hover highlight."
+      },
+      {
+        "prop": "revealOnScroll",
+        "type": "boolean",
+        "default": "true",
+        "description": "Play the reveal when the footer scrolls into view (else show immediately)."
+      },
+      {
+        "prop": "revealed",
+        "type": "boolean",
+        "default": "-",
+        "description": "Controlled reveal. When set, ignores the built-in observer and plays in (true) / out (false) to match — drive it from your own scroll trigger to reveal the footer from behind other content."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the root element."
+      }
+    ],
+    "packages": [
+      "gsap",
+      "next-themes",
+      "react"
+    ],
+    "primitives": [
+      "canvas",
+      "GSAP",
+      "pointer tracking",
+      "scroll observer"
+    ],
+    "url": "https://www.vengenceui.com/components/animated-footer"
+  },
+  {
+    "name": "Line Hover Link",
+    "slug": "line-hover-link",
+    "description": "Animated hover underline styles",
+    "category": "Collections",
+    "dependencies": "No extra dependencies required",
+    "props": [
+      {
+        "prop": "children",
+        "type": "React.ReactNode",
+        "default": "-",
+        "description": "The link text content."
+      },
+      {
+        "prop": "href",
+        "type": "string",
+        "default": "-",
+        "description": "The link URL."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "variant",
+        "type": "'slide' | 'double' | 'grow' | 'strike' | 'fade' | 'pulse' | 'swap' | 'sweep' | 'bounce' | 'arc' | 'scribble'",
+        "default": "'slide'",
+        "description": "The underline, stroke, or sweep animation style."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "SVG"
+    ],
+    "url": "https://www.vengenceui.com/components/line-hover-link"
+  },
+  {
+    "name": "Folder Preview",
+    "slug": "folder-preview",
+    "description": "Folder stack visual preview",
+    "category": "Collections",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "variant",
+        "type": "'devi' | 'rudras' | 'ardra' | 'shakti' | 'kubera' | 'hari' | 'ravi' | 'durga' | 'nandi'",
+        "default": "'devi'",
+        "description": "The folder animation and visual style."
+      },
+      {
+        "prop": "images",
+        "type": "string[]",
+        "default": "default avatars",
+        "description": "Images used by the image-preview folder variants."
+      },
+      {
+        "prop": "files",
+        "type": "{ name: string; type?: 'txt' | 'gif' | 'mp3' | 'default' }[]",
+        "default": "default files",
+        "description": "Files used by the file-list folder variants."
+      },
+      {
+        "prop": "label",
+        "type": "string",
+        "default": "-",
+        "description": "Optional label shown below the folder."
+      },
+      {
+        "prop": "size",
+        "type": "'sm' | 'md' | 'lg'",
+        "default": "'md'",
+        "description": "Folder size."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "onClick",
+        "type": "() => void",
+        "default": "-",
+        "description": "Optional click handler for the folder wrapper."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "SVG",
+      "Framer Motion",
+      "CSS 3D transforms"
+    ],
+    "url": "https://www.vengenceui.com/components/folder-preview"
+  },
+  {
+    "name": "Animated Tooltip",
+    "slug": "animated-tooltip",
+    "description": "Bouncy SVG-shaped tooltips with spring animations",
+    "category": "Collections",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "children",
+        "type": "React.ReactNode",
+        "default": "-",
+        "description": "The trigger label shown inline (usually a word or short phrase)."
+      },
+      {
+        "prop": "content",
+        "type": "React.ReactNode",
+        "default": "-",
+        "description": "The tooltip body revealed on hover or focus."
+      },
+      {
+        "prop": "accentColor",
+        "type": "string",
+        "default": "'#6fbb95'",
+        "description": "Trigger text color while the tooltip is open."
+      },
+      {
+        "prop": "shapeColor",
+        "type": "string",
+        "default": "'var(--foreground)'",
+        "description": "Fill color of the tooltip bubble."
+      },
+      {
+        "prop": "textColor",
+        "type": "string",
+        "default": "'var(--background)'",
+        "description": "Color of the tooltip text."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the inline wrapper."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "SVG",
+      "Framer Motion"
+    ],
+    "url": "https://www.vengenceui.com/components/animated-tooltip"
+  },
+  {
+    "name": "Wave Grid",
+    "slug": "wave-grid-background",
+    "description": "Interactive 3D grid of cubes rippling with cursor-driven waves",
+    "category": "Backgrounds",
+    "dependencies": "npm install three clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "children",
+        "type": "React.ReactNode",
+        "default": "-",
+        "description": "Content rendered on top of the animated background."
+      },
+      {
+        "prop": "gridSize",
+        "type": "number",
+        "default": "40",
+        "description": "Grid resolution (N×N cubes)."
+      },
+      {
+        "prop": "colorBase",
+        "type": "string",
+        "default": "'#ffffff'",
+        "description": "Base cube color and scene tint."
+      },
+      {
+        "prop": "colorHigh",
+        "type": "string",
+        "default": "'#0055ff'",
+        "description": "Color of the wave peaks."
+      },
+      {
+        "prop": "waveAmplitude",
+        "type": "number",
+        "default": "0.4",
+        "description": "Peak displacement multiplier."
+      },
+      {
+        "prop": "waveSpeed",
+        "type": "number",
+        "default": "6.0",
+        "description": "Wavefront expansion speed (world units/sec)."
+      },
+      {
+        "prop": "waveFrequency",
+        "type": "number",
+        "default": "1.2",
+        "description": "Spatial oscillation frequency."
+      },
+      {
+        "prop": "waveWidth",
+        "type": "number",
+        "default": "3.0",
+        "description": "Gaussian half-width of the wave ring."
+      },
+      {
+        "prop": "waveMaxHeight",
+        "type": "number",
+        "default": "0.4",
+        "description": "Hard clamp on displacement height."
+      },
+      {
+        "prop": "waveJitter",
+        "type": "number",
+        "default": "0.2",
+        "description": "Per-cube positional jitter."
+      },
+      {
+        "prop": "autoAnimate",
+        "type": "boolean",
+        "default": "true",
+        "description": "Emit gentle random ripples while the cursor is idle."
+      },
+      {
+        "prop": "vignette",
+        "type": "boolean",
+        "default": "true",
+        "description": "Apply the vignette + RGB-shift post-processing pass."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional classes for the wrapper element."
+      }
+    ],
+    "packages": [
+      "react",
+      "three",
+      "three/addons/postprocessing/EffectComposer.js",
+      "three/addons/postprocessing/OutputPass.js",
+      "three/addons/postprocessing/RenderPass.js",
+      "three/addons/postprocessing/ShaderPass.js"
+    ],
+    "primitives": [
+      "canvas",
+      "pointer tracking"
+    ],
+    "url": "https://www.vengenceui.com/components/wave-grid-background"
+  },
+  {
+    "name": "Aurora Hero",
+    "slug": "aurora-hero",
+    "description": "Fluted glass dynamic hero with interactive switch",
+    "category": "Backgrounds",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the container."
+      },
+      {
+        "prop": "title",
+        "type": "string",
+        "default": "'An awesome title'",
+        "description": "The text to display with the fluted glass effect."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "SVG"
+    ],
+    "url": "https://www.vengenceui.com/components/aurora-hero"
+  },
+  {
+    "name": "Fluid Morph Background",
+    "slug": "fluid-morph-bg",
+    "description": "Organic fluid shape morphing animation",
+    "category": "Backgrounds",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the container."
+      },
+      {
+        "prop": "duration",
+        "type": "number",
+        "default": "4",
+        "description": "The duration of the morphing animation in seconds."
+      },
+      {
+        "prop": "colors",
+        "type": "string[]",
+        "default": "['#4f4fea', '#0c27cf', ...]",
+        "description": "The base color palette to use for the morphing shapes."
+      },
+      {
+        "prop": "backgroundColor",
+        "type": "string",
+        "default": "'#282886'",
+        "description": "Background color for the scene container."
+      }
+    ],
+    "packages": [
+      "framer-motion",
+      "react"
+    ],
+    "primitives": [
+      "SVG",
+      "Framer Motion"
+    ],
+    "url": "https://www.vengenceui.com/components/fluid-morph-bg"
+  },
+  {
+    "name": "Twisting Ribbon",
+    "slug": "twisting-ribbon",
+    "description": "3D waving neon ribbon animation",
+    "category": "Backgrounds",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the container."
+      },
+      {
+        "prop": "segments",
+        "type": "number",
+        "default": "400",
+        "description": "Number of geometric segments along the ribbon."
+      },
+      {
+        "prop": "waveSpeed",
+        "type": "number",
+        "default": "0.018",
+        "description": "Speed of the ribbon motion."
+      },
+      {
+        "prop": "waveAmplitude",
+        "type": "number",
+        "default": "1",
+        "description": "Scale multiplier for the wave height."
+      },
+      {
+        "prop": "twistCycles",
+        "type": "number",
+        "default": "6",
+        "description": "Number of full twists across the ribbon length."
+      },
+      {
+        "prop": "lightColors",
+        "type": "RibbonColors",
+        "default": "-",
+        "description": "Object containing hex colors (face, foldA, foldB, foldC) for light mode."
+      },
+      {
+        "prop": "darkColors",
+        "type": "RibbonColors",
+        "default": "-",
+        "description": "Object containing hex colors (face, foldA, foldB, foldC) for dark mode."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "canvas"
+    ],
+    "url": "https://www.vengenceui.com/components/twisting-ribbon"
+  },
+  {
+    "name": "Animated Rays",
+    "slug": "animated-rays",
+    "description": "Hero with animated heading",
+    "category": "Backgrounds",
+    "dependencies": "npm install framer-motion clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "headline",
+        "type": "string",
+        "default": "-",
+        "description": "The main heading text for the hero section."
+      },
+      {
+        "prop": "subtext",
+        "type": "string",
+        "default": "-",
+        "description": "Secondary text displayed below the headline."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes for the container."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [],
+    "url": "https://www.vengenceui.com/components/animated-rays"
+  },
+  {
+    "name": "Perspective Grid",
+    "slug": "perspective-grid",
+    "description": "3D perspective matrix background",
+    "category": "Backgrounds",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "rows",
+        "type": "number",
+        "default": "20",
+        "description": "Number of rows in the grid."
+      },
+      {
+        "prop": "cols",
+        "type": "number",
+        "default": "20",
+        "description": "Number of columns in the grid."
+      },
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "CSS 3D transforms"
+    ],
+    "url": "https://www.vengenceui.com/components/perspective-grid"
+  },
+  {
+    "name": "Light Lines",
+    "slug": "light-lines",
+    "description": "Animated flowing line background",
+    "category": "Backgrounds",
+    "dependencies": "npm install clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "lineCount",
+        "type": "number",
+        "default": "5",
+        "description": "Number of animated lines."
+      },
+      {
+        "prop": "speed",
+        "type": "number",
+        "default": "1",
+        "description": "Speed of the line animation."
+      }
+    ],
+    "packages": [
+      "react"
+    ],
+    "primitives": [
+      "SVG",
+      "scroll observer"
+    ],
+    "url": "https://www.vengenceui.com/components/light-lines"
+  },
+  {
+    "name": "Liquid Ocean",
+    "slug": "liquid-ocean",
+    "description": "Animated ocean wave field",
+    "category": "Backgrounds",
+    "dependencies": "npm install @paper-design/shaders-react clsx tailwind-merge",
+    "props": [
+      {
+        "prop": "className",
+        "type": "string",
+        "default": "-",
+        "description": "Additional CSS classes."
+      },
+      {
+        "prop": "speed",
+        "type": "number",
+        "default": "0.5",
+        "description": "Speed of the ocean wave animation."
+      },
+      {
+        "prop": "color1",
+        "type": "string",
+        "default": "'#0066ff'",
+        "description": "Primary ocean color."
+      },
+      {
+        "prop": "color2",
+        "type": "string",
+        "default": "'#00ccff'",
+        "description": "Secondary ocean color."
+      }
+    ],
+    "packages": [
+      "@react-three/fiber",
+      "react",
+      "three",
+      "three/examples/jsm/lights/RectAreaLightUniformsLib.js"
+    ],
+    "primitives": [
+      "canvas",
+      "React Three Fiber",
+      "scroll observer"
+    ],
+    "url": "https://www.vengenceui.com/components/liquid-ocean"
+  }
+]
